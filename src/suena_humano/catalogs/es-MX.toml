@@ -1,0 +1,124 @@
+# Variante de México: hereda el catálogo base y marca formas de España
+# que los modelos usan por defecto y que en México suenan ajenas.
+
+[meta]
+lang = "es-MX"
+name = "Español de México"
+extends = ["es"]
+
+[[patterns]]
+id = "es-mx-vosotros"
+category = "variante"
+severity = 3
+pattern = '''\b(vosotr[oa]s|vuestr[oa]s?|habéis|tenéis|podéis|queréis|sabéis|sois|estáis|haced|venid)\b'''
+why = "En México no se usa 'vosotros'; se dice 'ustedes'."
+example = "¿Vosotros sabéis dónde queda?"
+better = "¿Ustedes saben dónde queda?"
+
+[[patterns]]
+id = "es-mx-ordenador"
+category = "variante"
+severity = 2
+pattern = '''\bordenador(es)?( portátil(es)?)?\b'''
+why = "En México se dice 'computadora' o 'compu'."
+example = "Reinicia el ordenador."
+better = "Reinicia la computadora."
+
+[[patterns]]
+id = "es-mx-movil"
+category = "variante"
+severity = 2
+pattern = '''\b(el|tu|su|del|al|un|mi) móvil\b'''
+why = "En México se dice 'celular' o 'cel'."
+example = "Te mando el enlace al móvil."
+better = "Te mando el enlace al celular."
+
+[[patterns]]
+id = "es-mx-coche"
+category = "variante"
+severity = 1
+pattern = '''\bcoches?\b'''
+why = "En México es más común 'carro' o 'auto'."
+example = "Lavé el coche el domingo."
+better = "Lavé el carro el domingo."
+
+[[patterns]]
+id = "es-mx-conducir"
+category = "variante"
+severity = 1
+pattern = '''\bconduc(ir|e|es|en|iendo)\b'''
+why = "En México es más natural 'manejar'."
+example = "Aprendí a conducir a los 18."
+better = "Aprendí a manejar a los 18."
+
+[[patterns]]
+id = "es-mx-aparcar"
+category = "variante"
+severity = 2
+pattern = '''\b(aparca|aparcar|aparcamiento|aparcado)\b'''
+why = "En México se dice 'estacionar'."
+example = "El aparcamiento está lleno."
+better = "El estacionamiento está lleno."
+
+[[patterns]]
+id = "es-mx-zumo"
+category = "variante"
+severity = 2
+pattern = '''\bzumos?\b'''
+why = "En México se dice 'jugo'."
+example = "Un zumo verde para empezar el día."
+better = "Un jugo verde para empezar el día."
+
+[[patterns]]
+id = "es-mx-patata"
+category = "variante"
+severity = 2
+pattern = '''\bpatatas?\b'''
+why = "En México se dice 'papa'."
+example = "Unas patatas fritas, por favor."
+better = "Unas papas a la francesa, por favor."
+
+[[patterns]]
+id = "es-mx-piso"
+category = "variante"
+severity = 1
+pattern = '''\b(alquilar|alquilo|comprar|compré|mi|un) piso\b'''
+why = "En México se dice 'departamento' o 'depa'."
+example = "Busco un piso en la Roma."
+better = "Busco un depa en la Roma."
+
+[[patterns]]
+id = "es-mx-alquilar"
+category = "variante"
+severity = 1
+pattern = '''\balquil(ar|o|amos|é|er|eres)\b'''
+why = "En México se dice más 'rentar'."
+example = "Vamos a alquilar una casa en la playa."
+better = "Vamos a rentar una casa en la playa."
+
+[[patterns]]
+id = "es-mx-billete"
+category = "variante"
+severity = 2
+pattern = '''\bbillete(s)? de (avión|tren|autobús|bus|metro)\b'''
+why = "En México se dice 'boleto'."
+example = "Ya tengo el billete de autobús."
+better = "Ya tengo el boleto de camión."
+
+[[patterns]]
+id = "es-mx-nevera"
+category = "variante"
+severity = 1
+pattern = '''\bneveras?\b'''
+why = "En México se dice 'refri' o 'refrigerador'."
+example = "Guarda la leche en la nevera."
+better = "Guarda la leche en el refri."
+
+[[patterns]]
+id = "es-mx-vale-guay"
+category = "variante"
+severity = 2
+pattern = '''(^|[.!?¡]\s*)(vale|guay|mola|tío|tía)[,.!]'''
+why = "Interjecciones de España que en México suenan importadas."
+example = "¡Guay, me encanta!"
+better = "¡Qué padre, me encanta!"

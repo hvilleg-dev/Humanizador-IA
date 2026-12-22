@@ -1,0 +1,29 @@
+name: "Falso positivo / False positive"
+description: "Una frase natural que suena-humano marcó como tic de IA"
+labels: ["falso positivo", "good first issue"]
+body:
+  - type: input
+    id: pattern
+    attributes:
+      label: "Patrón (id)"
+      description: "El id que mostró el linter, por ejemplo es-conector-por-otro-lado"
+    validations:
+      required: true
+  - type: dropdown
+    id: lang
+    attributes:
+      label: "Variante"
+      options: ["es", "es-PE", "es-MX", "pt-BR", "otra"]
+    validations:
+      required: true
+  - type: textarea
+    id: sentence
+    attributes:
+      label: "Frase"
+      description: "La frase marcada, sin datos personales"
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: "¿Por qué es natural?"

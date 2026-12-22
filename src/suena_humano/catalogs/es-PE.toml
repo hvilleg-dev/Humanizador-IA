@@ -1,0 +1,115 @@
+# Variante de Perú: hereda el catálogo base y marca formas de España
+# que los modelos usan por defecto y que en Perú suenan ajenas.
+
+[meta]
+lang = "es-PE"
+name = "Español de Perú"
+extends = ["es"]
+
+[[patterns]]
+id = "es-pe-vosotros"
+category = "variante"
+severity = 3
+pattern = '''\b(vosotr[oa]s|vuestr[oa]s?|habéis|tenéis|podéis|queréis|sabéis|sois|estáis|haced|venid)\b'''
+why = "En Perú no se usa 'vosotros'; se dice 'ustedes'."
+example = "¿Vosotros habéis probado la app?"
+better = "¿Ustedes ya probaron la app?"
+
+[[patterns]]
+id = "es-pe-ordenador"
+category = "variante"
+severity = 2
+pattern = '''\bordenador(es)?( portátil(es)?)?\b'''
+why = "En Perú se dice 'computadora' o 'laptop'."
+example = "Abre el ordenador y entra al correo."
+better = "Abre la computadora y entra al correo."
+
+[[patterns]]
+id = "es-pe-movil"
+category = "variante"
+severity = 2
+pattern = '''\b(el|tu|su|del|al|un|mi) móvil\b'''
+why = "En Perú se dice 'celular'."
+example = "Descarga la app en tu móvil."
+better = "Descarga la app en tu celular."
+
+[[patterns]]
+id = "es-pe-coche"
+category = "variante"
+severity = 2
+pattern = '''\b(coche|coches)\b'''
+why = "En Perú se dice 'carro' o 'auto'."
+example = "Deja el coche en la cochera."
+better = "Deja el carro en la cochera."
+
+[[patterns]]
+id = "es-pe-conducir"
+category = "variante"
+severity = 1
+pattern = '''\bconduc(ir|e|es|en|iendo)\b'''
+why = "En Perú es más natural 'manejar'."
+example = "No es bueno conducir de noche por la carretera."
+better = "No es bueno manejar de noche por la carretera."
+
+[[patterns]]
+id = "es-pe-aparcar"
+category = "variante"
+severity = 2
+pattern = '''\b(aparca|aparcar|aparcamiento|aparcado)\b'''
+why = "En Perú se dice 'estacionar' o 'cuadrar'."
+example = "No hay donde aparcar cerca del mercado."
+better = "No hay donde estacionar cerca del mercado."
+
+[[patterns]]
+id = "es-pe-zumo"
+category = "variante"
+severity = 2
+pattern = '''\bzumos?\b'''
+why = "En Perú se dice 'jugo'."
+example = "Un zumo de naranja, por favor."
+better = "Un jugo de naranja, por favor."
+
+[[patterns]]
+id = "es-pe-patata"
+category = "variante"
+severity = 3
+pattern = '''\bpatatas?\b'''
+why = "En Perú, tierra de la papa, nadie dice 'patata'."
+example = "Pela las patatas y córtalas en cubos."
+better = "Pela las papas y córtalas en cubos."
+
+[[patterns]]
+id = "es-pe-piso"
+category = "variante"
+severity = 1
+pattern = '''\b(alquilar|alquilo|comprar|compré|mi|un) piso\b'''
+why = "En Perú se dice 'departamento' para la vivienda."
+example = "Quiero alquilar un piso en Miraflores."
+better = "Quiero alquilar un departamento en Miraflores."
+
+[[patterns]]
+id = "es-pe-billete-avion"
+category = "variante"
+severity = 2
+pattern = '''\bbillete(s)? de (avión|tren|autobús|bus)\b'''
+why = "En Perú se dice 'pasaje'."
+example = "Compré el billete de avión a Cusco."
+better = "Compré el pasaje a Cusco."
+
+[[patterns]]
+id = "es-pe-gafas"
+category = "variante"
+severity = 1
+pattern = '''\bgafas\b'''
+why = "En Perú se dice 'lentes'."
+example = "Olvidé mis gafas de sol."
+better = "Olvidé mis lentes de sol."
+
+[[patterns]]
+id = "es-pe-vale-guay"
+category = "variante"
+severity = 2
+pattern = '''(^|[.!?¡]\s*)(vale|guay|mola|tío|tía)[,.!]'''
+why = "Interjecciones de España que en Perú suenan importadas."
+example = "¡Vale, nos vemos mañana!"
+better = "¡Ya, nos vemos mañana!"

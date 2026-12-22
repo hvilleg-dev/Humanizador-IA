@@ -1,0 +1,872 @@
+# Catálogo de português do Brasil.
+# Campos: id, category, severity (1 leve, 2 média, 3 forte), pattern (regex do Python),
+# why, example (precisa casar), better (não pode casar), case_sensitive (opcional).
+
+[meta]
+lang = "pt-BR"
+name = "Português do Brasil"
+extends = []
+
+# ---------------------------------------------------------------- aberturas
+[[patterns]]
+id = "pt-abertura-mundo-atual"
+category = "abertura"
+severity = 2
+pattern = '''\bno mundo (atual|de hoje|moderno|globalizado)\b'''
+why = "Abertura de enchimento que não diz nada do assunto."
+example = "No mundo atual, toda empresa precisa de um site."
+better = "Toda empresa precisa de um site."
+
+[[patterns]]
+id = "pt-abertura-era-digital"
+category = "abertura"
+severity = 2
+pattern = '''\bn(a|esta) era (digital|atual|moderna|da informação|tecnológica)\b'''
+why = "Fórmula de época genérica."
+example = "Na era digital, tudo acontece pelo celular."
+better = "Quase tudo acontece pelo celular."
+
+[[patterns]]
+id = "pt-abertura-mundo-cada-vez-mais"
+category = "abertura"
+severity = 2
+pattern = '''\bem um mundo (cada vez mais|em constante (mudança|evolução)|que muda)'''
+why = "Muleta de abertura que adia a ideia principal."
+example = "Em um mundo cada vez mais conectado, a privacidade importa."
+better = "A privacidade importa, ainda mais agora que tudo está conectado."
+
+[[patterns]]
+id = "pt-abertura-hoje-em-dia"
+category = "abertura"
+severity = 1
+pattern = '''(^|[.!?]\s+)(hoje em dia|atualmente|nos dias de hoje),'''
+why = "Começo temporal vago."
+example = "Hoje em dia, ninguém lê manual."
+better = "Quase ninguém lê o manual que vem na caixa."
+
+[[patterns]]
+id = "pt-abertura-imagine"
+category = "abertura"
+severity = 2
+pattern = '''\bimagine (um mundo|por um momento|só|se você pudesse)\b'''
+why = "Gancho publicitário muito repetido."
+example = "Imagine um mundo onde seu e-mail se organiza sozinho."
+better = "Seu e-mail pode se organizar sozinho com duas regras."
+
+[[patterns]]
+id = "pt-abertura-ja-se-perguntou"
+category = "abertura"
+severity = 2
+pattern = '''(você )?já se perguntou'''
+why = "Pergunta retórica de manual para abrir texto."
+example = "Você já se perguntou por que o pão endurece?"
+better = "O pão endurece porque o amido perde água."
+
+[[patterns]]
+id = "pt-abertura-neste-artigo"
+category = "abertura"
+severity = 2
+pattern = '''\bneste (artigo|post|texto|guia|conteúdo),? (vamos|iremos|exploraremos|veremos|você vai|você irá|mostraremos)'''
+why = "Anuncia o que vem em vez de dizer."
+example = "Neste artigo, vamos explorar cinco formas de economizar."
+better = "Há cinco formas simples de economizar."
+
+[[patterns]]
+id = "pt-abertura-ao-longo"
+category = "abertura"
+severity = 1
+pattern = '''\bao longo deste (artigo|texto|post|guia)\b'''
+why = "Metatexto que alonga sem acrescentar."
+example = "Ao longo deste artigo você verá exemplos reais."
+better = "Abaixo há exemplos reais."
+
+[[patterns]]
+id = "pt-abertura-sem-mais-delongas"
+category = "abertura"
+severity = 2
+pattern = '''\bsem mais (delongas|rodeios|enrolação)\b'''
+why = "Anuncia que vai direto ao ponto, que é justamente o que não faz."
+example = "Sem mais delongas, vamos começar."
+better = "Primeiro passo: abra o app."
+
+[[patterns]]
+id = "pt-abertura-mergulhar"
+category = "abertura"
+severity = 3
+pattern = '''\b(mergulh(ar|e|emos|ando)|vamos mergulhar|mergulho profundo)\b'''
+why = "Calque de 'let's dive in'; uma das marcas mais reconhecíveis."
+example = "Vamos mergulhar no universo das finanças pessoais."
+better = "Vamos começar pelo seu orçamento do mês."
+
+[[patterns]]
+id = "pt-abertura-aprofundar"
+category = "abertura"
+severity = 1
+pattern = '''\b(vamos nos aprofundar|aprofundaremos|vamos aprofundar)\b'''
+why = "Promessa de profundidade que vira enchimento."
+example = "Agora vamos nos aprofundar no tema."
+better = "O ponto principal é o prazo."
+
+# ---------------------------------------------------------- restos de chat
+[[patterns]]
+id = "pt-chat-claro"
+category = "restos de chat"
+severity = 3
+pattern = '''^\s*(claro|com certeza|perfeito|certamente)[!,.]'''
+why = "Resposta de assistente que ficou grudada no começo do texto."
+example = "Claro! Aqui vai o resumo."
+better = "Resumo da reunião:"
+
+[[patterns]]
+id = "pt-chat-otima-pergunta"
+category = "restos de chat"
+severity = 3
+pattern = '''\b(ótima|excelente|boa|grande) pergunta[!.]'''
+why = "Elogio automático de chatbot."
+example = "Ótima pergunta! Depende do clima."
+better = "Depende do clima."
+
+[[patterns]]
+id = "pt-chat-como-ia"
+category = "restos de chat"
+severity = 3
+pattern = '''\bcomo (um )?(modelo de linguagem|inteligência artificial|assistente de ia|uma ia)\b'''
+why = "Ressalva do modelo que não pertence ao texto final."
+example = "Como modelo de linguagem, não tenho opiniões."
+better = "Não tenho posição sobre isso."
+
+[[patterns]]
+id = "pt-chat-espero-que-ajude"
+category = "restos de chat"
+severity = 3
+pattern = '''\bespero que (isso|isto|essas informações|este (texto|resumo|artigo)) (te |lhe )?(ajude|seja útil|sejam úteis|tenha ajudado)'''
+why = "Fechamento de chatbot."
+example = "Espero que isso ajude!"
+better = "Qualquer ajuste, me fala."
+
+[[patterns]]
+id = "pt-chat-nao-hesite"
+category = "restos de chat"
+severity = 2
+pattern = '''\bnão hesite em\b'''
+why = "Fórmula de atendimento; soa impessoal e traduzida."
+example = "Não hesite em entrar em contato."
+better = "Se algo não ficar claro, escreva para a gente."
+
+[[patterns]]
+id = "pt-chat-aqui-esta"
+category = "restos de chat"
+severity = 2
+pattern = '''^\s*(aqui está|aqui estão|segue|aqui vai)\b.{0,40}:'''
+why = "Entrega de assistente ('Aqui está...:') no começo."
+example = "Aqui está uma versão melhorada do texto:"
+better = "Versão revisada do texto:"
+
+[[patterns]]
+id = "pt-chat-se-tiver-duvidas"
+category = "restos de chat"
+severity = 2
+pattern = '''\bse (você )?tiver (mais |alguma |outras )?(dúvidas?|perguntas?)'''
+why = "Fechamento padrão de chatbot."
+example = "Se tiver mais dúvidas, estou aqui."
+better = "Qualquer coisa, me avisa."
+
+[[patterns]]
+id = "pt-chat-sinta-se-a-vontade"
+category = "restos de chat"
+severity = 1
+pattern = '''\bsinta-se à vontade para\b'''
+why = "Natural em português, mas virou fechamento de chatbot."
+example = "Sinta-se à vontade para comentar."
+better = "Comente aí embaixo."
+
+# ---------------------------------------------------------------- conectivos
+[[patterns]]
+id = "pt-conectivo-vale-destacar"
+category = "conectivo"
+severity = 2
+pattern = '''\bvale (a pena )?(destacar|ressaltar|mencionar|lembrar|notar) que\b'''
+why = "Enchimento: se vale destacar, só diga."
+example = "Vale destacar que o prazo termina sexta."
+better = "O prazo termina sexta."
+
+[[patterns]]
+id = "pt-conectivo-e-importante"
+category = "conectivo"
+severity = 2
+pattern = '''\bé (importante|fundamental|crucial|essencial|vital) (destacar|ressaltar|mencionar|lembrar|notar|entender|compreender|ter em mente) que\b'''
+why = "Avisa que algo é importante em vez de mostrar."
+example = "É importante lembrar que o seguro não cobre roubo."
+better = "Atenção: o seguro não cobre roubo."
+
+[[patterns]]
+id = "pt-conectivo-cabe-ressaltar"
+category = "conectivo"
+severity = 2
+pattern = '''\bcabe (destacar|ressaltar|mencionar|salientar) que\b'''
+why = "Muleta de transição."
+example = "Cabe ressaltar que há estacionamento."
+better = "Tem estacionamento."
+
+[[patterns]]
+id = "pt-conectivo-em-resumo"
+category = "conectivo"
+severity = 1
+pattern = '''(^|[.!?]\s+)em (resumo|suma|conclusão|síntese),'''
+why = "Fechamento escolar; em texto curto, sobra."
+example = "Em resumo, o plano funciona."
+better = "O plano funciona, e os números mostram isso."
+
+[[patterns]]
+id = "pt-conectivo-em-ultima-analise"
+category = "conectivo"
+severity = 2
+pattern = '''\bem última (análise|instância)\b'''
+why = "Calque frequente de 'ultimately'."
+example = "Em última análise, a decisão é sua."
+better = "No fim, quem decide é você."
+
+[[patterns]]
+id = "pt-conectivo-dito-isso"
+category = "conectivo"
+severity = 2
+pattern = '''\b(dito isso|dito isto|isso posto),'''
+why = "Transição calcada de 'that said'."
+example = "Dito isso, o produto tem falhas."
+better = "Mesmo assim, o produto tem falhas."
+
+[[patterns]]
+id = "pt-conectivo-nesse-sentido"
+category = "conectivo"
+severity = 1
+pattern = '''\bnes(s|t)e sentido,'''
+why = "Conectivo coringa que não explica a relação entre as ideias."
+example = "Nesse sentido, a empresa investiu em treinamento."
+better = "Por isso a empresa investiu em treinamento."
+
+[[patterns]]
+id = "pt-conectivo-dessa-forma"
+category = "conectivo"
+severity = 1
+pattern = '''(^|[.!?]\s+)(dessa|desta) (forma|maneira),'''
+why = "Usado como cola entre frases sem relação clara."
+example = "Dessa forma, alcançamos melhores resultados."
+better = "Assim vendemos 20% a mais."
+
+[[patterns]]
+id = "pt-conectivo-por-outro-lado"
+category = "conectivo"
+severity = 1
+pattern = '''(^|[.!?]\s+)por outro lado,'''
+why = "Válido, mas repetido sem haver um 'lado' oposto."
+example = "Por outro lado, a equipe cresceu."
+better = "A equipe também cresceu."
+
+[[patterns]]
+id = "pt-conectivo-alem-disso"
+category = "conectivo"
+severity = 1
+pattern = '''(^|[.!?]\s+)(além disso|ademais),'''
+why = "Repetido no início de cada parágrafo denuncia texto gerado."
+example = "Além disso, o app é gratuito."
+better = "E o app é gratuito."
+
+[[patterns]]
+id = "pt-conectivo-diante-disso"
+category = "conectivo"
+severity = 1
+pattern = '''\b(diante disso|tendo isso em vista|levando isso em consideração),'''
+why = "Transição longa que raramente faz falta."
+example = "Diante disso, escolhemos a opção B."
+better = "Por isso escolhemos a opção B."
+
+[[patterns]]
+id = "pt-conectivo-em-poucas-palavras"
+category = "conectivo"
+severity = 1
+pattern = '''\bem poucas palavras,'''
+why = "Promete brevidade em vez de praticar."
+example = "Em poucas palavras, funciona."
+better = "Funciona."
+
+# ------------------------------------------------------- vocabulário inflado
+[[patterns]]
+id = "pt-vocab-jornada"
+category = "vocabulário inflado"
+severity = 3
+pattern = '''\b(uma jornada (fascinante|incrível|emocionante|transformadora)|embarc(ar|ue|amos) (nessa|nesta|em uma) jornada)\b'''
+why = "Metáfora da jornada usada para qualquer tema."
+example = "Aprender Excel é uma jornada fascinante."
+better = "Aprender Excel leva algumas semanas de prática."
+
+[[patterns]]
+id = "pt-vocab-fascinante-mundo"
+category = "vocabulário inflado"
+severity = 2
+pattern = '''\b(o|ao|do|no) (fascinante|maravilhoso|incrível|vasto) (mundo|universo) d(e|o|a|os|as)\b'''
+why = "Enfeite vazio antes do tema."
+example = "Bem-vindo ao fascinante mundo da fotografia."
+better = "Este guia é para quem está começando na fotografia."
+
+[[patterns]]
+id = "pt-vocab-tapecaria"
+category = "vocabulário inflado"
+severity = 3
+pattern = '''\b(rica|vibrante|complexa) tapeçaria\b|\btapeçaria (rica|vibrante|de)\b'''
+why = "Calque de 'rich tapestry', muito típico de modelos."
+example = "A cidade é uma rica tapeçaria de culturas."
+better = "Na cidade convivem japoneses, italianos e nordestinos."
+
+[[patterns]]
+id = "pt-vocab-papel-crucial"
+category = "vocabulário inflado"
+severity = 2
+pattern = '''\b(desempenha|desempenham|tem|têm|exerce|exercem|cumpre) um papel (crucial|fundamental|essencial|vital|chave|importante|determinante)\b'''
+why = "Fórmula inchada; diga o que faz exatamente."
+example = "A água desempenha um papel crucial na saúde."
+better = "Sem água, o corpo não regula a temperatura."
+
+[[patterns]]
+id = "pt-vocab-cenario"
+category = "vocabulário inflado"
+severity = 2
+pattern = '''\bcenário (atual|digital|competitivo|em constante (evolução|mudança))\b'''
+why = "Calque de 'landscape'; vago."
+example = "O cenário digital muda todo ano."
+better = "As redes sociais mudam as regras todo ano."
+
+[[patterns]]
+id = "pt-vocab-constante-evolucao"
+category = "vocabulário inflado"
+severity = 2
+pattern = '''\bem constante (evolução|transformação|mudança)\b'''
+why = "Frase feita que não informa."
+example = "A tecnologia está em constante evolução."
+better = "Seu celular de três anos atrás já não recebe atualizações."
+
+[[patterns]]
+id = "pt-vocab-potencial"
+category = "vocabulário inflado"
+severity = 3
+pattern = '''\b(desbloqueie|desbloquear|libere|liberar|destrave|destravar|maximize|maximizar)( todo)? (o )?(seu )?(verdadeiro )?potencial\b'''
+why = "Linguagem de autoajuda publicitária."
+example = "Desbloqueie todo o seu potencial com este curso."
+better = "Este curso ensina Python em oito semanas."
+
+[[patterns]]
+id = "pt-vocab-proximo-nivel"
+category = "vocabulário inflado"
+severity = 2
+pattern = '''\b(ao|para o) (próximo|outro) nível\b'''
+why = "Promessa vaga calcada do inglês."
+example = "Leve seu negócio ao próximo nível."
+better = "Conquiste seus primeiros cem clientes."
+
+[[patterns]]
+id = "pt-vocab-alavancar"
+category = "vocabulário inflado"
+severity = 2
+pattern = '''\b(alavanc(ar|a|ou|e|ando)|potencializ(ar|a|e|ando))\b'''
+why = "Jargão de marketing que substitui o verbo concreto."
+example = "Use dados para alavancar suas vendas."
+better = "Use dados para vender mais."
+
+[[patterns]]
+id = "pt-vocab-revolucionar"
+category = "vocabulário inflado"
+severity = 2
+pattern = '''\brevolucion(a|ar|ará|ando|ou) (a forma|o modo|a maneira|o jeito)\b'''
+why = "Exagero em que o leitor já não acredita."
+example = "Este app vai revolucionar a forma como você cozinha."
+better = "Este app monta a lista do mercado com as suas receitas."
+
+[[patterns]]
+id = "pt-vocab-sem-precedentes"
+category = "vocabulário inflado"
+severity = 2
+pattern = '''\bsem precedentes\b'''
+why = "Superlativo gasto."
+example = "Vivemos uma mudança sem precedentes."
+better = "Em dois anos mudou o jeito como buscamos informação."
+
+[[patterns]]
+id = "pt-vocab-de-ponta"
+category = "vocabulário inflado"
+severity = 1
+pattern = '''\b(de ponta|de última geração|de vanguarda)\b'''
+why = "Adjetivo de folheto; nomeie a característica."
+example = "Usamos tecnologia de ponta."
+better = "Usamos sensores que medem a cada 5 segundos."
+
+[[patterns]]
+id = "pt-vocab-divisor-de-aguas"
+category = "vocabulário inflado"
+severity = 3
+pattern = '''\b(divisor de águas|virada de jogo|game changer|mudança de paradigma)\b'''
+why = "Clichê de consultoria."
+example = "Esta ferramenta é um divisor de águas."
+better = "Esta ferramenta economiza uma hora por dia."
+
+[[patterns]]
+id = "pt-vocab-holistico"
+category = "vocabulário inflado"
+severity = 2
+pattern = '''\bhol[íi]stic(o|a|os|as)\b|\bsinergias?\b'''
+why = "Jargão de consultoria que soa genérico."
+example = "Oferecemos uma abordagem holística."
+better = "Olhamos sua alimentação, seu sono e seus treinos."
+
+[[patterns]]
+id = "pt-vocab-navegar"
+category = "vocabulário inflado"
+severity = 2
+pattern = '''\bnaveg(ar|a|amos|ando) (pelos|pelas|os|as|por) (desafios|complexidades|incertezas|águas)'''
+why = "Calque de 'navigate the challenges'."
+example = "Ajudamos você a navegar pelos desafios do mercado."
+better = "Ajudamos você a vender quando o mercado está fraco."
+
+[[patterns]]
+id = "pt-vocab-no-coracao"
+category = "vocabulário inflado"
+severity = 2
+pattern = '''\bno (coração|cerne) d(e|o|a|os|as)\b'''
+why = "Metáfora de folheto."
+example = "A inovação está no coração da nossa empresa."
+better = "Lançamos dois produtos novos por ano."
+
+[[patterns]]
+id = "pt-vocab-testemunho"
+category = "vocabulário inflado"
+severity = 3
+pattern = '''\bé (um|uma) (verdadeiro |claro )?(testemunho|testamento|prova viva) d(e|o|a)\b'''
+why = "Calque de 'is a testament to'."
+example = "Este prédio é um testemunho da habilidade dos construtores."
+better = "Este prédio continua de pé depois de três terremotos."
+
+[[patterns]]
+id = "pt-vocab-meticuloso"
+category = "vocabulário inflado"
+severity = 1
+pattern = '''\bmeticulos(o|a|os|as|amente)\b'''
+why = "Adjetivo favorito dos modelos; mostre o cuidado com um dado."
+example = "Um trabalho meticuloso e detalhado."
+better = "Conferimos as 400 notas uma a uma."
+
+[[patterns]]
+id = "pt-vocab-ressoar"
+category = "vocabulário inflado"
+severity = 2
+pattern = '''\bressoa(m|r)? (com|em|profundamente)\b'''
+why = "Calque de 'resonates with'."
+example = "Esta mensagem ressoa com os jovens."
+better = "Os jovens gostaram da mensagem: compartilharam mil vezes."
+
+[[patterns]]
+id = "pt-vocab-ampla-gama"
+category = "vocabulário inflado"
+severity = 1
+pattern = '''\buma (ampla|vasta) (gama|variedade|diversidade) de\b|\buma infinidade de\b'''
+why = "Quantificador vago; dê o número ou dois exemplos."
+example = "Oferecemos uma ampla gama de serviços."
+better = "Fazemos auditoria, folha de pagamento e imposto de renda."
+
+[[patterns]]
+id = "pt-vocab-transformador"
+category = "vocabulário inflado"
+severity = 1
+pattern = '''\b(transformador(a|es|as)?|inovador(a|es|as)?|disruptiv(o|a|os|as))\b'''
+why = "Adjetivos de propaganda que não descrevem nada."
+example = "Uma solução inovadora e transformadora."
+better = "Um app que avisa quando sua planta precisa de água."
+
+[[patterns]]
+id = "pt-vocab-sem-sombra-de-duvida"
+category = "vocabulário inflado"
+severity = 1
+pattern = '''\bsem (sombra de )?dúvidas?\b'''
+why = "Ênfase que enfraquece a afirmação."
+example = "É, sem sombra de dúvida, o melhor plano."
+better = "É o plano mais barato e o mais rápido."
+
+[[patterns]]
+id = "pt-vocab-de-forma-eficaz"
+category = "vocabulário inflado"
+severity = 1
+pattern = '''\bde (forma|maneira|modo) (eficaz|eficiente|efetiva|significativa|integral|otimizada)\b'''
+why = "Advérbio longo de enchimento."
+example = "Gerencie seu tempo de forma eficaz."
+better = "Faça primeiro a tarefa mais difícil do dia."
+
+[[patterns]]
+id = "pt-vocab-significativamente"
+category = "vocabulário inflado"
+severity = 1
+pattern = '''\bsignificativamente\b'''
+why = "Vago: quanto? Dê o número."
+example = "As vendas aumentaram significativamente."
+better = "As vendas subiram 30%."
+
+[[patterns]]
+id = "pt-vocab-aproveitar-ao-maximo"
+category = "vocabulário inflado"
+severity = 1
+pattern = '''\b(aproveit(ar|e|em)|tir(ar|e|em)) (ao máximo|o máximo (de )?proveito)\b'''
+why = "Frase feita de folheto."
+example = "Aproveite ao máximo sua assinatura."
+better = "Sua assinatura inclui frete grátis: use."
+
+# ---------------------------------------------------------------- estrutura
+[[patterns]]
+id = "pt-estrutura-nao-so-mas-tambem"
+category = "estrutura"
+severity = 1
+pattern = '''\bnão (só|apenas|somente) [^.!?]{1,80}?\bmas (também|ainda)\b'''
+why = "Correto, mas os modelos usam em todo parágrafo."
+example = "Não só economiza tempo, mas também dinheiro."
+better = "Economiza tempo e dinheiro."
+
+[[patterns]]
+id = "pt-estrutura-nao-se-trata-de"
+category = "estrutura"
+severity = 2
+pattern = '''\bnão se trata (apenas |só |somente )?de [^.!?]{1,80}?,? mas (sim )?de\b'''
+why = "Contraste dramático ('não é X, é Y') que virou marca de IA."
+example = "Não se trata de trabalhar mais, mas sim de trabalhar melhor."
+better = "Trabalhe menos horas e escolha melhor onde gastá-las."
+
+[[patterns]]
+id = "pt-estrutura-nao-e-so-e"
+category = "estrutura"
+severity = 2
+pattern = '''\bnão é (só|apenas|simplesmente) (um|uma) [^.!?]{1,50}?[,;:—-]\s*é (um|uma)\b'''
+why = "Fórmula 'não é só um X, é um Y'."
+example = "Não é só um app, é um estilo de vida."
+better = "O app lembra você de beber água a cada hora."
+
+[[patterns]]
+id = "pt-estrutura-aqui-esta-o-segredo"
+category = "estrutura"
+severity = 2
+pattern = '''\b(mas )?aqui (está|vem|é que está) (o pulo do gato|o segredo|a questão|o truque|a mágica|o detalhe)\b'''
+why = "Suspense artificial antes do dado."
+example = "Mas aqui está o pulo do gato: ninguém revisa."
+better = "Ninguém revisa."
+
+[[patterns]]
+id = "pt-estrutura-e-aqui-que-entra"
+category = "estrutura"
+severity = 2
+pattern = '''\b(é )?aqui (que|onde) (entra|entram)\b'''
+why = "Calque de 'this is where X comes in'."
+example = "É aqui que entra a automação."
+better = "A automação resolve exatamente isso."
+
+[[patterns]]
+id = "pt-estrutura-a-chave-esta"
+category = "estrutura"
+severity = 1
+pattern = '''\ba chave (está|é|reside) (em|na|no)\b'''
+why = "Muleta para apresentar a ideia principal."
+example = "A chave está na constância."
+better = "Pratique dez minutos por dia."
+
+[[patterns]]
+id = "pt-estrutura-pergunta-resposta"
+category = "estrutura"
+severity = 2
+pattern = '''(^|[.!?]\s+)(o resultado|a resposta|o segredo|o melhor|o motivo|o problema)\?'''
+why = "Pergunta retórica que se responde sozinha na frase seguinte."
+example = "O resultado? Vendas recordes."
+better = "Vendemos o dobro de março."
+
+[[patterns]]
+id = "pt-estrutura-spoiler"
+category = "estrutura"
+severity = 1
+pattern = '''\bspoiler:'''
+why = "Recurso de rede social calcado do inglês."
+example = "Spoiler: não funcionou."
+better = "Não funcionou."
+
+[[patterns]]
+id = "pt-estrutura-nao-e-coincidencia"
+category = "estrutura"
+severity = 1
+pattern = '''\b(isso|isto) não é (coincidência|por acaso|à toa)\b'''
+why = "Dramatiza uma relação causal sem provar."
+example = "Isso não é coincidência."
+better = "Planejamos assim desde janeiro."
+
+[[patterns]]
+id = "pt-estrutura-a-medida-que-avancamos"
+category = "estrutura"
+severity = 1
+pattern = '''\bà medida que (avançamos|nos aprofundamos|exploramos)\b'''
+why = "Metatexto de percurso."
+example = "À medida que avançamos, veremos mais exemplos."
+better = "Mais abaixo há mais exemplos."
+
+[[patterns]]
+id = "pt-estrutura-pronto-para"
+category = "estrutura"
+severity = 2
+pattern = '''\b(está |estão )?(pronto|pronta|prontos|prontas|preparado|preparada) para [^.!?]{1,60}\?'''
+why = "Chamada para ação de modelo."
+example = "Está pronto para transformar sua vida?"
+better = "As inscrições fecham na sexta."
+
+[[patterns]]
+id = "pt-estrutura-lembre-se"
+category = "estrutura"
+severity = 1
+pattern = '''(^|[.!?]\s+)lembre-se(:| de que| que)'''
+why = "Fechamento moralizante típico."
+example = "Lembre-se: a prática leva à perfeição."
+better = "Pratique todos os dias."
+
+[[patterns]]
+id = "pt-estrutura-otima-maneira"
+category = "estrutura"
+severity = 1
+pattern = '''\bé (uma|um) (ótima|excelente|grande|boa|fantástica) (maneira|forma|jeito|opção) de\b'''
+why = "Avaliação genérica sem motivo."
+example = "Caminhar é uma ótima maneira de relaxar."
+better = "Caminhar vinte minutos baixa o estresse."
+
+[[patterns]]
+id = "pt-estrutura-vamos-la"
+category = "estrutura"
+severity = 1
+pattern = '''\bvamos (lá|nessa|juntos)[!.]'''
+why = "Empolgação de modelo no fim da introdução."
+example = "Vamos lá!"
+better = "Primeiro, abra o app."
+
+# ---------------------------------------------------------------- formato
+[[patterns]]
+id = "pt-formato-travessao-com-espacos"
+category = "formato"
+severity = 2
+pattern = ''' — '''
+why = "Travessão usado como pausa dramática a cada frase, ao estilo do inglês gerado; prefira vírgula ou ponto."
+example = "O plano é simples — e funciona."
+better = "O plano é simples. E funciona."
+
+[[patterns]]
+id = "pt-formato-rotulo-em-negrito"
+category = "formato"
+severity = 1
+pattern = '''\*\*[^*\n]{1,40}:\*\*'''
+why = "Rótulos em negrito em cada linha ('**Vantagem:**') fazem o texto parecer gerado."
+example = "**Vantagem:** é barato."
+better = "É barato."
+
+[[patterns]]
+id = "pt-formato-marcador-emoji"
+category = "formato"
+severity = 2
+pattern = '''(?m)^\s*(✅|🚀|💡|👉|📌|✨|🔥|🎯|⭐|📈|🔑|💪|🌟)'''
+why = "Listas com emoji como marcador, muito típicas de texto gerado."
+example = "🚀 Lance sua loja em um dia"
+better = "- Lance sua loja em um dia"
+
+[[patterns]]
+id = "pt-formato-titulo-em-maiusculas"
+category = "formato"
+severity = 1
+case_sensitive = true
+pattern = '''(?m)^#{1,6} (\w+ )*[A-ZÁÉÍÓÚÂÊÔÃÕÇ]\w+ [A-ZÁÉÍÓÚÂÊÔÃÕÇ]\w+ [A-ZÁÉÍÓÚÂÊÔÃÕÇ]\w+'''
+why = "Títulos Com Cada Palavra Em Maiúscula seguem a norma inglesa."
+example = "## Como Melhorar Sua Produtividade"
+better = "## Como melhorar sua produtividade"
+
+[[patterns]]
+id = "pt-formato-exclamacoes-duplas"
+category = "formato"
+severity = 1
+pattern = '''!{2,}'''
+why = "Entusiasmo forçado."
+example = "Não perca!!"
+better = "Não perca!"
+
+# ------------------------------------------------------------ calques do inglês
+[[patterns]]
+id = "pt-calque-sinta-se-livre"
+category = "calque do inglês"
+severity = 3
+pattern = '''\bsinta-se livre (para|de)\b'''
+why = "Calque literal de 'feel free to'."
+example = "Sinta-se livre para compartilhar."
+better = "Pode compartilhar à vontade."
+
+[[patterns]]
+id = "pt-calque-seja-voce"
+category = "calque do inglês"
+severity = 2
+pattern = '''\bseja você (um|uma|iniciante|experiente)\b'''
+why = "Calque de 'whether you are...'."
+example = "Seja você iniciante ou experiente, este guia é para você."
+better = "Este guia serve para quem começa e para quem já tem experiência."
+
+[[patterns]]
+id = "pt-calque-no-final-do-dia"
+category = "calque do inglês"
+severity = 2
+pattern = '''\bno final do dia,'''
+why = "Calque de 'at the end of the day' (quando não fala do dia)."
+example = "No final do dia, o que importa é o cliente."
+better = "No fim das contas, o que importa é o cliente."
+
+[[patterns]]
+id = "pt-calque-aplicar-para"
+category = "calque do inglês"
+severity = 2
+pattern = '''\baplic(ar|o|ou|amos|aram) (para|a) (uma|a|o|um|essa|esta) (vaga|emprego|bolsa|visto|posição)\b'''
+why = "Calque de 'apply for'; em português: 'candidatar-se a'."
+example = "Quero aplicar para uma vaga em São Paulo."
+better = "Quero me candidatar a uma vaga em São Paulo."
+
+[[patterns]]
+id = "pt-calque-tomar-vantagem"
+category = "calque do inglês"
+severity = 2
+pattern = '''\btom(ar|e|em|ou) vantagem d(e|a|o|essa|esta)\b'''
+why = "Calque de 'take advantage of'; em português: 'aproveitar'."
+example = "Tome vantagem desta oferta."
+better = "Aproveite esta oferta."
+
+[[patterns]]
+id = "pt-calque-interessantemente"
+category = "calque do inglês"
+severity = 2
+pattern = '''\b(interessantemente|notavelmente|honestamente),'''
+why = "Advérbio de opinião calcado do inglês ('Interestingly,')."
+example = "Interessantemente, ninguém reclamou."
+better = "O curioso é que ninguém reclamou."
+
+[[patterns]]
+id = "pt-calque-a-nivel-de"
+category = "calque do inglês"
+severity = 1
+pattern = '''\ba nível de\b'''
+why = "Muleta burocrática; a norma prefere 'em nível de' ou só 'em'."
+example = "A nível de vendas, foi um bom mês."
+better = "Em vendas, foi um bom mês."
+
+[[patterns]]
+id = "pt-calque-em-termos-de"
+category = "calque do inglês"
+severity = 1
+pattern = '''\bem termos de\b'''
+why = "Calque de 'in terms of'."
+example = "Em termos de preço, é a melhor."
+better = "É a mais barata."
+
+[[patterns]]
+id = "pt-calque-permite-que-os-usuarios"
+category = "calque do inglês"
+severity = 1
+pattern = '''\bpermit(e|em|irá) (que )?(os|as|seus|suas) (usuários|clientes|equipes|pessoas)\b'''
+why = "Estrutura de ficha de produto traduzida."
+example = "O app permite que os usuários criem listas."
+better = "Com o app você cria listas."
+
+[[patterns]]
+id = "pt-calque-certifique-se"
+category = "calque do inglês"
+severity = 1
+pattern = '''\bcertifique-se de\b'''
+why = "Calque frequente de 'make sure to'; às vezes basta o imperativo."
+example = "Certifique-se de salvar as alterações."
+better = "Salve as alterações."
+
+[[patterns]]
+id = "pt-calque-passiva"
+category = "calque do inglês"
+severity = 1
+pattern = '''\b(é|foi|são|foram|será|serão) (utilizad|realizad|implementad|desenvolvid|projetad)(o|a|os|as) por\b'''
+why = "Passiva com 'ser' calcada do inglês; prefira a ativa."
+example = "O sistema foi desenvolvido por nossa equipe."
+better = "Nossa equipe desenvolveu o sistema."
+
+[[patterns]]
+id = "pt-calque-eventualmente"
+category = "calque do inglês"
+severity = 1
+pattern = '''\beventualmente,'''
+why = "Em português 'eventualmente' é 'de vez em quando', não 'no fim'."
+example = "Eventualmente, todos vamos migrar para a nuvem."
+better = "Mais cedo ou mais tarde, todos vamos migrar para a nuvem."
+
+[[patterns]]
+id = "pt-calque-gerundismo"
+category = "calque do inglês"
+severity = 2
+pattern = '''\b(vou|vamos|vai|vão|irei|iremos|estarei|estaremos) (estar|ficar) \w+ndo\b'''
+why = "Gerundismo ('vou estar enviando'), calque de 'will be sending'."
+example = "Vou estar enviando o relatório amanhã."
+better = "Envio o relatório amanhã."
+
+# ---------------------------------------------------------------- variante
+[[patterns]]
+id = "pt-br-progressivo-europeu"
+category = "variante"
+severity = 2
+pattern = '''\b(estou|está|estamos|estão|estava|estavam|estive) a (\w+(ar|er|ir))\b'''
+why = "'Estou a fazer' é português europeu; no Brasil: 'estou fazendo'."
+example = "Estou a preparar o relatório."
+better = "Estou preparando o relatório."
+
+[[patterns]]
+id = "pt-br-telemovel"
+category = "variante"
+severity = 3
+pattern = '''\btelemóve(l|is)\b'''
+why = "No Brasil se diz 'celular'."
+example = "Ligue para o meu telemóvel."
+better = "Ligue para o meu celular."
+
+[[patterns]]
+id = "pt-br-ecra"
+category = "variante"
+severity = 3
+pattern = '''\becrã(s)?\b'''
+why = "No Brasil se diz 'tela'."
+example = "Toque no ecrã para continuar."
+better = "Toque na tela para continuar."
+
+[[patterns]]
+id = "pt-br-utilizador"
+category = "variante"
+severity = 2
+pattern = '''\butilizador(es|a|as)?\b'''
+why = "No Brasil se diz 'usuário'."
+example = "Cada utilizador tem uma senha."
+better = "Cada usuário tem uma senha."
+
+[[patterns]]
+id = "pt-br-equipa"
+category = "variante"
+severity = 2
+pattern = '''\bequipas?\b'''
+why = "No Brasil se diz 'equipe' ou 'time'."
+example = "A nossa equipa cresceu."
+better = "Nossa equipe cresceu."
+
+[[patterns]]
+id = "pt-br-autocarro"
+category = "variante"
+severity = 3
+pattern = '''\b(autocarros?|comboios?|pequeno-almoço|casa de banho)\b'''
+why = "Palavras de Portugal; no Brasil: ônibus, trem, café da manhã, banheiro."
+example = "Fui de autocarro ao trabalho."
+better = "Fui de ônibus para o trabalho."
+
+[[patterns]]
+id = "pt-br-ortografia-europeia"
+category = "variante"
+severity = 1
+pattern = '''\b(facto|factos|contacto|contactos|registo|registos|receção|direção-geral|actual|acção|óptimo)\b'''
+why = "Grafia de Portugal; no Brasil: fato, contato, registro, recepção, atual, ação, ótimo."
+example = "Entre em contacto pelo formulário."
+better = "Entre em contato pelo formulário."

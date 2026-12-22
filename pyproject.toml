@@ -1,0 +1,53 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "suena-humano"
+version = "0.1.0"
+description = "AI humanizer for Spanish and Portuguese: style linter and Claude Code skill that removes AI writing tics / Humanizador de IA: editor de estilo para español y portugués"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "hvilleg-dev" }]
+keywords = [
+  "ai-humanizer", "humanizer", "humanizador", "spanish", "español", "portuguese",
+  "português", "linter", "style", "writing", "claude-code", "llm",
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Intended Audience :: End Users/Desktop",
+  "Natural Language :: Spanish",
+  "Natural Language :: Portuguese (Brazilian)",
+  "Programming Language :: Python :: 3",
+  "Topic :: Text Processing :: Linguistic",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/hvilleg-dev/ai-humanizer-humanizador-ia"
+Issues = "https://github.com/hvilleg-dev/ai-humanizer-humanizador-ia/issues"
+Changelog = "https://github.com/hvilleg-dev/ai-humanizer-humanizador-ia/blob/main/CHANGELOG.md"
+
+[project.scripts]
+suena-humano = "suena_humano.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/suena_humano"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "RUF"]
+ignore = ["RUF001", "RUF002", "RUF003"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
