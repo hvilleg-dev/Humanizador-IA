@@ -1,0 +1,24 @@
+name: "New variant / Nueva variante"
+description: "Propose a new language variant (es-AR, es-CO, es-CL, pt-PT…) / Propón una variante nueva"
+labels: ["new-variant", "catalog", "help wanted"]
+body:
+  - type: input
+    id: code
+    attributes:
+      label: "Variant code / Código de la variante"
+      placeholder: "es-AR"
+    validations:
+      required: true
+  - type: textarea
+    id: forms
+    attributes:
+      label: "Forms that sound foreign there / Formas que allí suenan ajenas"
+      description: "Words or structures AI uses by default that people in that country wouldn't, with the local alternative / con la alternativa local"
+    validations:
+      required: true
+  - type: checkboxes
+    id: help
+    attributes:
+      label: "Contribution / Aporte"
+      options:
+        - label: "I can send the PR with the catalog / Puedo mandar el PR con el catálogo"

@@ -11,7 +11,7 @@ Versiones con [SemVer](https://semver.org/lang/es/). Lo hecho queda en el [CHANG
 
 ## v0.2 (siguiente)
 
-- GIF de demo de 20 segundos en el README.
+- GIF de demo de 20 segundos en el README (hecho, sin publicar).
 - Comentario `<!-- suena-humano: ignore -->` para saltar un párrafo o un patrón.
 - Archivo de configuración (`.suena-humano.toml`) para desactivar patrones por proyecto.
 - Detectores de estructura que no caben en una regex: tríadas repetidas, párrafos con el mismo arranque y exceso de frases de igual largo.

@@ -4,6 +4,16 @@ Todos los cambios notables. Formato basado en [Keep a Changelog](https://keepach
 
 ## [Sin publicar]
 
+### Cambiado
+
+- README con el inglés primero y el español como complemento; la sección en inglés ahora tiene toda la documentación.
+- Plantillas de issue en inglés y español, con sus etiquetas.
+
+### Agregado
+
+- GIF de demo (`docs/demo.gif`) generado con `scripts/make_demo_gif.py` a partir de la salida real del CLI.
+- Plantilla de issue "Nueva variante" y etiquetas: `falso positivo`, `patrón nuevo`, `new-variant`, una por catálogo y una por área.
+
 ## [0.1.0] - 2026-12-22
 
 ### Agregado

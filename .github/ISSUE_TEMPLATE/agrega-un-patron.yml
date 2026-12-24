@@ -1,28 +1,28 @@
-name: "Agrega un patrón de tu país / Add a pattern"
-description: "Un tic de IA que ves en textos de tu país o variante"
-labels: ["patrón nuevo", "good first issue"]
+name: "Add a pattern / Agrega un patrón de tu país"
+description: "An AI tic you see in texts from your country or variant / Un tic de IA que ves en tu país"
+labels: ["patrón nuevo", "catalog", "good first issue"]
 body:
   - type: input
     id: country
     attributes:
-      label: "País o variante"
+      label: "Country or variant / País o variante"
       placeholder: "es-PE, es-MX, pt-BR, es-AR…"
     validations:
       required: true
   - type: textarea
     id: example
     attributes:
-      label: "Ejemplo del tic"
-      description: "Una frase que suena a IA (escrita por ti)"
+      label: "Example of the tic / Ejemplo del tic"
+      description: "A sentence that sounds like AI, written by you / escrita por ti"
     validations:
       required: true
   - type: textarea
     id: better
     attributes:
-      label: "Cómo lo diría una persona"
+      label: "How a person would say it / Cómo lo diría una persona"
     validations:
       required: true
   - type: textarea
     id: why
     attributes:
-      label: "Por qué delata texto generado"
+      label: "Why it gives away generated text / Por qué delata texto generado"

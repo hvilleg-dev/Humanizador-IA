@@ -9,9 +9,87 @@
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)
 ![es-PE · es-MX · pt-BR](https://img.shields.io/badge/idiomas-es--PE%20%C2%B7%20es--MX%20%C2%B7%20pt--BR-orange)
 
-<!-- TODO: GIF de demo de 20 segundos (check → reescritura con la skill → compare). -->
+![Demo: suena-humano scores a text before and after](docs/demo.gif)
 
-[Español](#español) · [English](#english)
+[English](#english) · [Español](#español)
+
+---
+
+## English
+
+`suena-humano` flags the tics that give away AI-generated Spanish and Portuguese ("En el mundo actual…", "Cabe destacar que…", "Sumerjámonos…", "¿El resultado?", spaced em dashes, emoji bullets, English calques) and tells you how to write it better. It ships 80+ patterns per variant, each with an example and an alternative, plus a score per 1000 words to measure before and after.
+
+### Install (one line)
+
+```bash
+uv tool install git+https://github.com/hvilleg-dev/ai-humanizer-humanizador-ia
+```
+
+With pipx: `pipx install git+https://github.com/hvilleg-dev/ai-humanizer-humanizador-ia`. Without installing: `uvx --from git+https://github.com/hvilleg-dev/ai-humanizer-humanizador-ia suena-humano check text.md`.
+
+### Use
+
+```bash
+suena-humano check text.md                  # detects Spanish or Portuguese
+suena-humano check text.md --lang es-PE     # Peruvian Spanish
+suena-humano check text.md --format json    # for scripts and CI
+suena-humano check docs/*.md --max-score 20 # fail CI if any file scores above 20
+suena-humano compare before.md after.md     # before and after score
+suena-humano catalog --lang pt-BR           # browse the catalog
+suena-humano langs                          # available variants
+```
+
+Example with [examples/antes.md](examples/antes.md):
+
+```text
+examples/antes.md:3:1: [media] es-apertura-mundo-actual: «En el mundo actual»
+examples/antes.md:3:87: [media] es-conector-cabe-destacar: «Cabe destacar que»
+examples/antes.md:5:1: [fuerte] es-apertura-vamos-a-sumergirnos: «Sumerjámonos»
+...
+examples/antes.md: 97 palabras, 17 hallazgos, puntaje 175.0 por 1000 palabras (suena a IA / sounds like AI)
+
+$ suena-humano compare examples/antes.md examples/despues.md
+antes / before:    175.0 por 1000 palabras, 17 hallazgos (suena a IA)
+después / after:     0.0 por 1000 palabras, 0 hallazgos (suena humano)
+```
+
+### Claude Code skill
+
+```text
+/plugin marketplace add hvilleg-dev/ai-humanizer-humanizador-ia
+/plugin install suena-humano@ai-humanizer-humanizador-ia
+```
+
+Then ask, for example, "make this Spanish text for Peru sound less like AI". The skill scores the text, rewrites it with the catalog while keeping every fact, and reports the before and after score. To install it by hand, copy `claude-plugin/skills/suena-humano` into `~/.claude/skills/`.
+
+### What it does and doesn't do
+
+| Does | Doesn't |
+| --- | --- |
+| Flags filler, English calques, chatbot formatting and Spain-only words in Peruvian or Mexican text | Rewrite on its own: the CLI points and suggests; you or the skill rewrite |
+| Scores per 1000 words for before/after comparison | Tell whether an AI wrote a text: it measures style, not authorship |
+| Runs 100% locally, offline, no telemetry | Help you fool AI detectors or submit work where AI use is not allowed |
+| Skips code blocks, inline code and URLs | Check grammar or spelling in general |
+| Explains every pattern with an example and an alternative | Promise zero false positives; please report them |
+
+### Scoring
+
+Each finding weighs 1 (mild), 2 (medium) or 3 (strong). The score is total weight per 1000 words, with a 200-word floor so a single finding in a short text doesn't blow up the number. Bands: under 8 sounds human, under 20 a few tics, under 40 AI shows, 40 and up sounds like AI.
+
+### Variants
+
+| Code | Patterns | Notes |
+| --- | --- | --- |
+| `es` | 88 | Shared Spanish base |
+| `es-PE` | 100 | Base + Spain-only forms that sound foreign in Peru (móvil, ordenador, vosotros…) |
+| `es-MX` | 101 | Base + Spain-only forms that sound foreign in Mexico (zumo, aparcar, alquilar…) |
+| `pt-BR` | 95 | Brazilian Portuguese, including gerundismo and European Portuguese forms |
+
+Is your country missing? Open an "Add a pattern" or "New variant" issue, or send a PR: each pattern is an 8-line block in `src/suena_humano/catalogs/`. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+### Privacy
+
+Nothing leaves your machine: no runtime dependencies, no network calls, no telemetry.
 
 ---
 
@@ -87,7 +165,7 @@ Cada hallazgo pesa según su severidad (1 leve, 2 media, 3 fuerte). El puntaje e
 | `es-MX` | 101 | Base + formas de España que en México suenan ajenas (zumo, aparcar, alquilar…) |
 | `pt-BR` | 95 | Portugués de Brasil, incluido el gerundismo y formas de Portugal |
 
-¿Tu país no está? Abre un issue "Agrega un patrón de tu país" o manda un PR: cada patrón es un bloque de 8 líneas en `src/suena_humano/catalogs/`. Ver [CONTRIBUTING.md](CONTRIBUTING.md).
+¿Tu país no está? Abre un issue "Agrega un patrón de tu país" o "Nueva variante", o manda un PR: cada patrón es un bloque de 8 líneas en `src/suena_humano/catalogs/`. Ver [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ### Privacidad
 
@@ -95,57 +173,7 @@ Nada sale de tu máquina. El paquete no tiene dependencias de ejecución, no hac
 
 ---
 
-## English
-
-`suena-humano` flags the tics that give away AI-generated Spanish and Portuguese ("En el mundo actual…", "Cabe destacar que…", "Sumerjámonos…", "¿El resultado?", spaced em dashes, emoji bullets, English calques) and tells you how to write it better. It ships 80+ patterns per variant, each with an example and an alternative, plus a score per 1000 words to measure before and after.
-
-### Install (one line)
-
-```bash
-uv tool install git+https://github.com/hvilleg-dev/ai-humanizer-humanizador-ia
-```
-
-Or `pipx install git+https://github.com/hvilleg-dev/ai-humanizer-humanizador-ia`.
-
-### Use
-
-```bash
-suena-humano check text.md --lang es-MX
-suena-humano check text.md --format json --max-score 20
-suena-humano compare before.md after.md
-suena-humano catalog --lang pt-BR --format json
-```
-
-### Claude Code skill
-
-```text
-/plugin marketplace add hvilleg-dev/ai-humanizer-humanizador-ia
-/plugin install suena-humano@ai-humanizer-humanizador-ia
-```
-
-Then ask "make this Spanish text sound less like AI". The skill scores the text, rewrites it with the catalog while keeping every fact, and reports the before and after score.
-
-### What it does and doesn't do
-
-| Does | Doesn't |
-| --- | --- |
-| Flags filler, English calques, chatbot formatting and Spain-only words in Peruvian or Mexican text | Rewrite on its own: the CLI points and suggests; you or the skill rewrite |
-| Scores per 1000 words for before/after comparison | Tell whether an AI wrote a text: it measures style, not authorship |
-| Runs 100% locally, offline, no telemetry | Help you fool AI detectors or submit work where AI use is not allowed |
-| Skips code blocks, inline code and URLs | Check grammar or spelling in general |
-| Explains every pattern with an example and an alternative | Promise zero false positives; please report them |
-
-### Scoring
-
-Each finding weighs 1 (mild), 2 (medium) or 3 (strong). The score is total weight per 1000 words, with a 200-word floor for short texts. Bands: under 8 sounds human, under 20 a few tics, under 40 AI shows, 40 and up sounds like AI.
-
-### Privacy
-
-Nothing leaves your machine: no runtime dependencies, no network calls, no telemetry.
-
----
-
-## Proyecto / Project
+## Project / Proyecto
 
 - [Resumen ejecutivo](docs/resumen-ejecutivo.md) · [Roadmap](docs/roadmap.md) · [Contexto del portafolio](docs/contexto-portafolio.md)
 - [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [SECURITY](SECURITY.md)

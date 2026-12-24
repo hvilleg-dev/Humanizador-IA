@@ -32,6 +32,17 @@ Los ejemplos y alternativas deben ser tuyos (no copies texto de otros proyectos 
 
 Usa la plantilla "Falso positivo" con la frase, la variante y por qué es natural.
 
+## Etiquetas
+
+- `falso positivo`, `patrón nuevo` y `new-variant` dicen de qué trata el issue.
+- `es`, `es-PE`, `es-MX` y `pt-BR` dicen a qué catálogo afecta.
+- `catalog`, `cli` y `claude-skill` dicen qué parte del código toca.
+- `good first issue` marca lo que se puede resolver sin conocer el proyecto.
+
+## GIF de demo
+
+Si cambias la salida del CLI o los ejemplos, regenera `docs/demo.gif` con `uv run --with pillow python scripts/make_demo_gif.py`.
+
 ## Código
 
 - Python 3.11+, sin dependencias de ejecución. Nada de red ni telemetría.
@@ -40,4 +51,4 @@ Usa la plantilla "Falso positivo" con la frase, la variante y por qué es natura
 
 ---
 
-**EN:** Add a pattern block to the right catalog file (each needs an `example` that matches and a `better` that does not), run `scripts/gen_skill_refs.py`, then `pytest` and `ruff`. Use the issue templates for false positives and new country patterns.
+**EN:** Add a pattern block to the right catalog file (each needs an `example` that matches and a `better` that does not), run `scripts/gen_skill_refs.py`, then `pytest` and `ruff`. Use the issue templates for false positives, new country patterns and new variants; labels: `falso positivo`, `patrón nuevo`, `new-variant`, one per catalog (`es`, `es-PE`, `es-MX`, `pt-BR`) and one per area (`catalog`, `cli`, `claude-skill`).
