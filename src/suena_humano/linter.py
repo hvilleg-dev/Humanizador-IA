@@ -17,11 +17,12 @@ URL_RE = re.compile(r"https?://\S+")
 MIN_WORDS = 200
 
 # Bandas del puntaje (peso por cada 1000 palabras).
+# Cada banda: límite, nombre en español, nombre en portugués.
 BANDS: tuple[tuple[float, str, str], ...] = (
-    (8.0, "suena humano", "sounds human"),
-    (20.0, "algunos tics", "a few tics"),
-    (40.0, "se nota la IA", "AI shows"),
-    (float("inf"), "suena a IA", "sounds like AI"),
+    (8.0, "suena humano", "soa humano"),
+    (20.0, "algunos tics", "alguns tiques"),
+    (40.0, "se nota la IA", "dá para notar a IA"),
+    (float("inf"), "suena a IA", "soa como IA"),
 )
 
 
@@ -68,9 +69,10 @@ class Report:
 
     @property
     def band(self) -> tuple[str, str]:
-        for limit, es, en in BANDS:
+        """Nombre de la banda en español y en portugués."""
+        for limit, es, pt in BANDS:
             if self.score < limit:
-                return es, en
+                return es, pt
         return BANDS[-1][1], BANDS[-1][2]  # pragma: no cover
 
     def to_dict(self) -> dict[str, object]:
@@ -80,7 +82,7 @@ class Report:
             "hits": len(self.findings),
             "weight": self.weight,
             "score_per_1000": self.score,
-            "band": self.band[0],
+            "band": self.band[1] if self.lang.startswith("pt") else self.band[0],
             "findings": [f.to_dict() for f in self.findings],
         }
 

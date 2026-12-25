@@ -1,0 +1,142 @@
+# Variante de Argentina: hereda el catálogo base y marca el tuteo y las formas
+# de España que los modelos usan por defecto y que en Argentina suenan ajenas.
+
+[meta]
+lang = "es-AR"
+name = "Español de Argentina"
+extends = ["es"]
+
+[[patterns]]
+id = "es-ar-tuteo"
+category = "variante"
+severity = 2
+pattern = '''\b(tienes|puedes|quieres|sabes|eres|debes|necesitas|vienes|piensas|prefieres|sientes|entiendes|vuelves)\b'''
+why = "En Argentina se usa el voseo: tenés, podés, querés, sabés, sos."
+example = "Si tienes dudas, escribinos."
+better = "Si tenés dudas, escribinos."
+
+[[patterns]]
+id = "es-ar-tu-pronombre"
+category = "variante"
+severity = 1
+pattern = '''\btú\b'''
+why = "En Argentina el pronombre es 'vos'."
+example = "¿Y tú qué opinás?"
+better = "¿Y vos qué opinás?"
+
+[[patterns]]
+id = "es-ar-vosotros"
+category = "variante"
+severity = 3
+pattern = '''\b(vosotr[oa]s|vuestr[oa]s?|habéis|tenéis|podéis|queréis|sabéis|sois|estáis|haced|venid)\b'''
+why = "En Argentina no se usa 'vosotros'; se dice 'ustedes'."
+example = "¿Vosotros sabéis a qué hora abre?"
+better = "¿Ustedes saben a qué hora abre?"
+
+[[patterns]]
+id = "es-ar-ordenador"
+category = "variante"
+severity = 2
+pattern = '''\bordenador(es)?( portátil(es)?)?\b'''
+why = "En Argentina se dice 'computadora', 'compu' o 'notebook'."
+example = "Reiniciá el ordenador."
+better = "Reiniciá la compu."
+
+[[patterns]]
+id = "es-ar-movil"
+category = "variante"
+severity = 2
+pattern = '''\b(el|tu|su|del|al|un|mi) móvil\b'''
+why = "En Argentina se dice 'celular' o 'cel'."
+example = "Te paso el link al móvil."
+better = "Te paso el link al celular."
+
+[[patterns]]
+id = "es-ar-coche"
+category = "variante"
+severity = 2
+pattern = '''\bcoches?\b'''
+why = "En Argentina se dice 'auto'."
+example = "Vamos en coche hasta Mar del Plata."
+better = "Vamos en auto hasta Mar del Plata."
+
+[[patterns]]
+id = "es-ar-conducir"
+category = "variante"
+severity = 1
+pattern = '''\bconduc(ir|e|es|en|iendo)\b'''
+why = "En Argentina es más natural 'manejar'."
+example = "Aprendí a conducir con mi viejo."
+better = "Aprendí a manejar con mi viejo."
+
+[[patterns]]
+id = "es-ar-aparcar"
+category = "variante"
+severity = 2
+pattern = '''\b(aparca|aparcar|aparcamiento|aparcado)\b'''
+why = "En Argentina se dice 'estacionar' y 'estacionamiento'."
+example = "No hay donde aparcar en Palermo."
+better = "No hay donde estacionar en Palermo."
+
+[[patterns]]
+id = "es-ar-zumo"
+category = "variante"
+severity = 2
+pattern = '''\bzumos?\b'''
+why = "En Argentina se dice 'jugo'."
+example = "Un zumo de naranja exprimido."
+better = "Un jugo de naranja exprimido."
+
+[[patterns]]
+id = "es-ar-patata"
+category = "variante"
+severity = 2
+pattern = '''\bpatatas?\b'''
+why = "En Argentina se dice 'papa'."
+example = "Milanesa con patatas fritas."
+better = "Milanesa con papas fritas."
+
+[[patterns]]
+id = "es-ar-piso"
+category = "variante"
+severity = 1
+pattern = '''\b(alquilar|alquilo|comprar|compré|mi|un) piso\b'''
+why = "En Argentina se dice 'departamento' o 'depto'."
+example = "Busco un piso de dos ambientes."
+better = "Busco un depto de dos ambientes."
+
+[[patterns]]
+id = "es-ar-autobus"
+category = "variante"
+severity = 2
+pattern = '''\b(autobús|autobuses|billete(s)? de (avión|tren|autobús|bus))\b'''
+why = "En Argentina se dice 'colectivo' y 'pasaje'."
+example = "Tomé el autobús en Corrientes."
+better = "Tomé el colectivo en Corrientes."
+
+[[patterns]]
+id = "es-ar-nevera-gafas"
+category = "variante"
+severity = 2
+pattern = '''\b(neveras?|frigorífico|gafas|camarer(o|a|os|as))\b'''
+why = "En Argentina se dice 'heladera', 'anteojos' y 'mozo'."
+example = "Dejé el agua en la nevera."
+better = "Dejé el agua en la heladera."
+
+[[patterns]]
+id = "es-ar-cacahuete"
+category = "variante"
+severity = 2
+pattern = '''\b(cacahuetes?|melocotón|melocotones|judías verdes|fresas?)\b'''
+why = "Palabras de España; en Argentina: maní, durazno, chauchas, frutillas."
+example = "Un licuado de fresa."
+better = "Un licuado de frutilla."
+
+[[patterns]]
+id = "es-ar-vale-guay"
+category = "variante"
+severity = 2
+pattern = '''(^|[.!?¡]\s*)(vale|guay|mola|tío|tía)[,.!]'''
+why = "Interjecciones de España que en Argentina suenan importadas."
+example = "¡Vale, nos vemos el sábado!"
+better = "¡Dale, nos vemos el sábado!"

@@ -9,10 +9,10 @@ ALL = [(lang, p) for lang in LANGS for p in load_catalog(lang) if p.lang == lang
 
 
 def test_expected_langs():
-    assert {"es", "es-PE", "es-MX", "pt-BR"} <= set(LANGS)
+    assert {"es", "es-PE", "es-MX", "es-CO", "es-AR", "pt-BR"} <= set(LANGS)
 
 
-@pytest.mark.parametrize("lang", ["es-PE", "es-MX", "pt-BR"])
+@pytest.mark.parametrize("lang", ["es-PE", "es-MX", "es-CO", "es-AR", "pt-BR"])
 def test_about_eighty_patterns_per_variant(lang):
     assert len(load_catalog(lang)) >= 75
 
@@ -42,5 +42,5 @@ def test_fields_are_filled(lang, pattern):
 
 def test_variants_inherit_base():
     base = {p.id for p in load_catalog("es")}
-    for lang in ("es-PE", "es-MX"):
+    for lang in ("es-PE", "es-MX", "es-CO", "es-AR"):
         assert base <= {p.id for p in load_catalog(lang)}

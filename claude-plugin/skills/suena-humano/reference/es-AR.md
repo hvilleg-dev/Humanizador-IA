@@ -1,0 +1,330 @@
+# Catálogo suena-humano: es-AR
+
+103 patrones. Severidad: 1 leve, 2 media, 3 fuerte.
+Archivo generado con `suena-humano catalog --lang es-AR`; no lo edites a mano.
+
+## apertura
+
+- **es-apertura-mundo-actual** (2): Abre con una frase de relleno que no dice nada del tema.
+  - Ejemplo: En el mundo actual, las pymes necesitan presencia en línea.
+  - Mejor: Las pymes necesitan presencia en línea.
+- **es-apertura-era-digital** (2): Fórmula de época genérica; casi siempre se puede borrar.
+  - Ejemplo: En la era digital, todos llevamos una cámara en el bolsillo.
+  - Mejor: Todos llevamos una cámara en el bolsillo.
+- **es-apertura-mundo-cada-vez-mas** (2): Muletilla de apertura que pospone la idea principal.
+  - Ejemplo: En un mundo cada vez más conectado, la privacidad importa.
+  - Mejor: La privacidad importa, sobre todo ahora que todo está conectado.
+- **es-apertura-hoy-en-dia** (1): Arranque temporal vago; di cuándo o qué cambió.
+  - Ejemplo: Hoy en día, nadie lee manuales.
+  - Mejor: Casi nadie lee los manuales que vienen en la caja.
+- **es-apertura-imagina** (2): Gancho publicitario muy repetido por los modelos.
+  - Ejemplo: Imagina un mundo donde tu correo se ordena solo.
+  - Mejor: Tu correo puede ordenarse solo con dos reglas.
+- **es-apertura-te-has-preguntado** (2): Pregunta retórica de manual para abrir un texto.
+  - Ejemplo: ¿Alguna vez te has preguntado por qué el pan se pone duro?
+  - Mejor: El pan se pone duro porque el almidón pierde agua.
+- **es-apertura-en-este-articulo** (2): Anuncia lo que viene en lugar de decirlo.
+  - Ejemplo: En este artículo exploraremos cinco formas de ahorrar.
+  - Mejor: Hay cinco formas sencillas de ahorrar.
+- **es-apertura-a-lo-largo** (1): Metatexto que alarga sin aportar.
+  - Ejemplo: A lo largo de este artículo verás ejemplos reales.
+  - Mejor: Abajo hay ejemplos reales.
+- **es-apertura-sin-mas-preambulos** (2): Anuncia que va a ir al grano, que es justo lo que no hace.
+  - Ejemplo: Sin más preámbulos, empecemos.
+  - Mejor: Primer paso: abre la app.
+- **es-apertura-vamos-a-sumergirnos** (3): Calco de 'let's dive in'; es una de las marcas más reconocibles.
+  - Ejemplo: Sumerjámonos en el mundo de las finanzas personales.
+  - Mejor: Empecemos por tu presupuesto mensual.
+## restos de chat
+
+- **es-chat-claro** (3): Respuesta de asistente que quedó pegada al inicio del texto.
+  - Ejemplo: ¡Claro! Aquí va el resumen.
+  - Mejor: Resumen de la reunión:
+- **es-chat-excelente-pregunta** (3): Halago automático típico de chatbot.
+  - Ejemplo: ¡Excelente pregunta! La respuesta depende del clima.
+  - Mejor: Depende del clima.
+- **es-chat-como-ia** (3): Descargo del modelo que no pertenece al texto final.
+  - Ejemplo: Como modelo de lenguaje, no tengo opiniones personales.
+  - Mejor: No tengo una postura sobre esto.
+- **es-chat-espero-te-sea-util** (3): Cierre de chatbot.
+  - Ejemplo: Espero que esta información te sea útil.
+  - Mejor: Cualquier cambio, me escribes.
+- **es-chat-no-dudes** (2): Fórmula de servicio al cliente; suena impersonal.
+  - Ejemplo: No dudes en contactarnos si tienes dudas.
+  - Mejor: Si algo no queda claro, escríbenos.
+- **es-chat-aqui-tienes** (2): Entrega de asistente ('Aquí tienes...:') al comienzo.
+  - Ejemplo: Aquí tienes una versión mejorada del texto:
+  - Mejor: Versión corregida del texto:
+- **es-chat-si-tienes-preguntas** (2): Cierre estándar de chatbot.
+  - Ejemplo: Si tienes más preguntas, aquí estoy.
+  - Mejor: Cualquier cosa, me avisas.
+## conector
+
+- **es-conector-cabe-destacar** (2): Relleno: si cabe destacarlo, solo dilo.
+  - Ejemplo: Cabe destacar que el plazo vence el viernes.
+  - Mejor: El plazo vence el viernes.
+- **es-conector-es-importante** (2): Avisa que algo es importante en vez de mostrarlo.
+  - Ejemplo: Es importante tener en cuenta que el seguro no cubre robos.
+  - Mejor: Ojo: el seguro no cubre robos.
+- **es-conector-vale-la-pena-mencionar** (2): Muletilla de transición.
+  - Ejemplo: Vale la pena mencionar que hay estacionamiento.
+  - Mejor: Hay estacionamiento.
+- **es-conector-en-conclusion** (1): Cierre escolar; si el texto es corto, sobra.
+  - Ejemplo: En conclusión, el plan funciona.
+  - Mejor: El plan funciona, y los números lo muestran.
+- **es-conector-en-ultima-instancia** (2): Calco frecuente de 'ultimately'.
+  - Ejemplo: En última instancia, la decisión es tuya.
+  - Mejor: Al final, decides tú.
+- **es-conector-dicho-esto** (2): Transición calcada de 'that said'.
+  - Ejemplo: Dicho esto, el producto tiene fallas.
+  - Mejor: Aun así, el producto tiene fallas.
+- **es-conector-teniendo-en-cuenta** (1): Transición larga que rara vez hace falta.
+  - Ejemplo: Teniendo esto en cuenta, elegimos la opción B.
+  - Mejor: Por eso elegimos la opción B.
+- **es-conector-en-este-sentido** (1): Conector comodín que no aclara la relación entre ideas.
+  - Ejemplo: En este sentido, la empresa invirtió en capacitación.
+  - Mejor: Por eso la empresa invirtió en capacitación.
+- **es-conector-de-esta-manera** (1): Se usa como pegamento entre frases sin relación clara.
+  - Ejemplo: De esta manera, logramos mejores resultados.
+  - Mejor: Así vendimos un 20 % más.
+- **es-conector-por-otro-lado** (1): Válido, pero los modelos lo repiten sin que haya un 'lado' opuesto.
+  - Ejemplo: Por otro lado, el equipo creció.
+  - Mejor: El equipo, además, creció.
+- **es-conector-asimismo** (1): Conector formal que en textos breves suena a plantilla.
+  - Ejemplo: Asimismo, se revisó el presupuesto.
+  - Mejor: También revisamos el presupuesto.
+- **es-conector-ademas-inicio** (1): Repetido al inicio de cada párrafo delata texto generado.
+  - Ejemplo: Además, la app es gratuita.
+  - Mejor: Y la app es gratuita.
+- **es-conector-a-su-vez** (1): Conector de relleno.
+  - Ejemplo: Esto, a su vez, mejora la retención.
+  - Mejor: Eso mejora la retención.
+- **es-conector-en-pocas-palabras** (1): Promete brevedad en vez de practicarla.
+  - Ejemplo: En pocas palabras, funciona.
+  - Mejor: Funciona.
+## vocabulario inflado
+
+- **es-vocab-viaje** (3): Metáfora del viaje usada para cualquier tema.
+  - Ejemplo: Aprender Excel es un viaje fascinante.
+  - Mejor: Aprender Excel lleva unas semanas de práctica.
+- **es-vocab-fascinante-mundo** (2): Adorno vacío antes del tema.
+  - Ejemplo: Bienvenido al fascinante mundo de la fotografía.
+  - Mejor: Esta guía es para quien empieza en fotografía.
+- **es-vocab-tapiz** (3): Calco de 'rich tapestry', muy característico de modelos.
+  - Ejemplo: La ciudad es un rico tapiz de culturas.
+  - Mejor: En la ciudad conviven quechuas, chinos y afroperuanos.
+- **es-vocab-papel-crucial** (2): Fórmula hinchada; di qué hace exactamente.
+  - Ejemplo: El agua juega un papel crucial en la salud.
+  - Mejor: Sin agua, el cuerpo no regula su temperatura.
+- **es-vocab-panorama** (2): Calco de 'landscape'; vago.
+  - Ejemplo: El panorama digital cambia cada año.
+  - Mejor: Las redes sociales cambian sus reglas cada año.
+- **es-vocab-constante-evolucion** (2): Frase hecha que no informa.
+  - Ejemplo: La tecnología está en constante evolución.
+  - Mejor: Tu teléfono de hace tres años ya no recibe actualizaciones.
+- **es-vocab-potencial** (3): Lenguaje de autoayuda publicitaria.
+  - Ejemplo: Desbloquea todo tu potencial con este curso.
+  - Mejor: Este curso te enseña a programar en Python en ocho semanas.
+- **es-vocab-siguiente-nivel** (2): Promesa vaga calcada del inglés.
+  - Ejemplo: Lleva tu negocio al siguiente nivel.
+  - Mejor: Consigue tus primeros cien clientes.
+- **es-vocab-revolucionar** (2): Exageración que el lector ya no cree.
+  - Ejemplo: Esta app revolucionará la forma en que cocinas.
+  - Mejor: Esta app te arma la lista del súper con tus recetas.
+- **es-vocab-sin-precedentes** (2): Superlativo gastado; casi nunca es literal.
+  - Ejemplo: Vivimos un cambio sin precedentes.
+  - Mejor: En dos años cambió cómo buscamos información.
+- **es-vocab-vanguardia** (1): Adjetivo de folleto; nombra la característica concreta.
+  - Ejemplo: Usamos tecnología de vanguardia.
+  - Mejor: Usamos sensores que miden cada 5 segundos.
+- **es-vocab-cambio-de-juego** (3): Calco de 'game changer' y cliché de consultoría.
+  - Ejemplo: Esta herramienta es un cambio de juego.
+  - Mejor: Esta herramienta te ahorra una hora diaria.
+- **es-vocab-holistico** (2): Jerga de consultoría que suena genérica.
+  - Ejemplo: Ofrecemos un enfoque holístico.
+  - Mejor: Revisamos tu alimentación, tu sueño y tu ejercicio.
+- **es-vocab-navegar** (2): Calco de 'navigate the challenges'.
+  - Ejemplo: Te ayudamos a navegar los desafíos del mercado.
+  - Mejor: Te ayudamos a vender cuando el mercado está flojo.
+- **es-vocab-en-el-corazon** (2): Metáfora de folleto (muy usada fuera de la geografía).
+  - Ejemplo: La innovación está en el corazón de nuestra empresa.
+  - Mejor: Cada año lanzamos dos productos nuevos.
+- **es-vocab-testimonio** (3): Calco de 'is a testament to'.
+  - Ejemplo: Este edificio es un testimonio de la habilidad de sus constructores.
+  - Mejor: Este edificio sigue en pie tras tres terremotos.
+- **es-vocab-meticuloso** (1): Adjetivo favorito de los modelos; muestra el cuidado con un dato.
+  - Ejemplo: Un trabajo meticuloso y detallado.
+  - Mejor: Revisamos las 400 facturas una por una.
+- **es-vocab-resonar** (2): Calco de 'resonates with'.
+  - Ejemplo: Este mensaje resuena con los jóvenes.
+  - Mejor: A los jóvenes les gustó este mensaje: lo compartieron mil veces.
+- **es-vocab-amplia-gama** (1): Cuantificador vago; da el número o dos ejemplos.
+  - Ejemplo: Ofrecemos una amplia gama de servicios.
+  - Mejor: Hacemos auditorías, planillas y declaraciones de impuestos.
+- **es-vocab-vertiginoso** (2): Cliché de apertura.
+  - Ejemplo: En el vertiginoso mundo del marketing, todo cambia.
+  - Mejor: En marketing, lo que funcionó el año pasado ya no sirve.
+- **es-vocab-transformador** (1): Adjetivos de promoción que no describen nada.
+  - Ejemplo: Una solución innovadora y transformadora.
+  - Mejor: Una app que avisa cuando tu planta necesita agua.
+- **es-vocab-sin-lugar-a-dudas** (1): Énfasis que debilita la afirmación.
+  - Ejemplo: Es, sin lugar a dudas, el mejor plan.
+  - Mejor: Es el plan más barato y el más rápido.
+- **es-vocab-de-manera-efectiva** (1): Adverbio largo de relleno.
+  - Ejemplo: Gestiona tu tiempo de manera efectiva.
+  - Mejor: Haz primero la tarea más difícil del día.
+- **es-vocab-significativamente** (1): Vago: ¿cuánto? Da el número.
+  - Ejemplo: Las ventas aumentaron significativamente.
+  - Mejor: Las ventas subieron 30 %.
+- **es-vocab-aprovechar-al-maximo** (1): Frase hecha de folleto.
+  - Ejemplo: Aprovecha al máximo tu suscripción.
+  - Mejor: Tu suscripción incluye envíos gratis: úsalos.
+## estructura
+
+- **es-estructura-no-solo-sino** (1): Correcto, pero los modelos lo usan en cada párrafo.
+  - Ejemplo: No solo ahorras tiempo, sino también dinero.
+  - Mejor: Ahorras tiempo y dinero.
+- **es-estructura-no-se-trata-de** (2): Contraste dramático ('no es X, es Y') que se volvió marca de IA.
+  - Ejemplo: No se trata de trabajar más, sino de trabajar mejor.
+  - Mejor: Trabaja menos horas y elige mejor en qué.
+- **es-estructura-no-es-solo-es** (2): Fórmula 'no es solo un X, es un Y'.
+  - Ejemplo: No es solo una app, es un estilo de vida.
+  - Mejor: La app te recuerda tomar agua cada hora.
+- **es-estructura-aqui-esta-el-truco** (2): Suspenso artificial antes del dato.
+  - Ejemplo: Pero aquí está el truco: nadie lo revisa.
+  - Mejor: Nadie lo revisa.
+- **es-estructura-aqui-entra-en-juego** (2): Calco de 'this is where X comes in'.
+  - Ejemplo: Aquí es donde entra en juego la automatización.
+  - Mejor: La automatización resuelve justo eso.
+- **es-estructura-la-clave-esta** (1): Muletilla para presentar la idea principal.
+  - Ejemplo: La clave está en la constancia.
+  - Mejor: Practica diez minutos cada día.
+- **es-estructura-pregunta-respuesta** (2): Pregunta retórica que se contesta sola en la frase siguiente.
+  - Ejemplo: ¿El resultado? Ventas récord.
+  - Mejor: Vendimos el doble que en marzo.
+- **es-estructura-spoiler** (1): Recurso de redes calcado del inglés.
+  - Ejemplo: Spoiler: no funcionó.
+  - Mejor: No funcionó.
+- **es-estructura-no-es-casualidad** (1): Dramatiza una relación causal sin probarla.
+  - Ejemplo: Esto no es casualidad.
+  - Mejor: Lo planeamos así desde enero.
+- **es-estructura-a-medida-que-avanzamos** (1): Metatexto de recorrido.
+  - Ejemplo: A medida que avanzamos, veremos más ejemplos.
+  - Mejor: Más abajo hay más ejemplos.
+- **es-estructura-estas-listo** (2): Llamada a la acción de plantilla.
+  - Ejemplo: ¿Estás listo para transformar tu vida?
+  - Mejor: La inscripción cierra el viernes.
+- **es-estructura-recuerda** (1): Cierre aleccionador típico.
+  - Ejemplo: Recuerda: la práctica hace al maestro.
+  - Mejor: Practica todos los días.
+- **es-estructura-gran-manera** (1): Valoración genérica sin razón.
+  - Ejemplo: Caminar es una excelente manera de relajarse.
+  - Mejor: Caminar veinte minutos baja el estrés.
+## formato
+
+- **es-formato-raya-con-espacios** (2): Raya con espacios a ambos lados, al estilo inglés. En español el inciso va pegado: 'texto —inciso— texto'; mejor aún, usa comas.
+  - Ejemplo: El plan es simple — y funciona.
+  - Mejor: El plan es simple, y funciona.
+- **es-formato-etiqueta-en-negrita** (1): Etiquetas en negrita en cada línea ('**Ventaja:**') hacen que el texto parezca generado.
+  - Ejemplo: **Ventaja:** es barato.
+  - Mejor: Es barato.
+- **es-formato-viñeta-emoji** (2): Listas con emoji como viñeta, muy típicas de texto generado.
+  - Ejemplo: 🚀 Lanza tu tienda en un día
+  - Mejor: - Lanza tu tienda en un día
+- **es-formato-titulo-en-mayusculas** (1): Títulos con Cada Palabra En Mayúscula siguen la norma inglesa, no la española.
+  - Ejemplo: ## Cómo Mejorar Tu Productividad
+  - Mejor: ## Cómo mejorar tu productividad
+- **es-formato-exclamaciones-dobles** (1): Entusiasmo forzado.
+  - Ejemplo: ¡No te lo pierdas!!
+  - Mejor: ¡No te lo pierdas!
+## calco del inglés
+
+- **es-calco-sientete-libre** (3): Calco literal de 'feel free to'.
+  - Ejemplo: Siéntete libre de compartir este artículo.
+  - Mejor: Puedes compartir este artículo.
+- **es-calco-ya-sea-que** (2): Calco de 'whether you...'.
+  - Ejemplo: Ya sea que estés empezando o seas experto, esta guía es para ti.
+  - Mejor: Esta guía sirve si empiezas y también si ya tienes experiencia.
+- **es-calco-al-final-del-dia** (2): Calco de 'at the end of the day' (cuando no habla del día).
+  - Ejemplo: Al final del día, lo que importa es el cliente.
+  - Mejor: Al final, lo que importa es el cliente.
+- **es-calco-hacer-sentido** (2): Calco de 'make sense'; en español: 'tener sentido'.
+  - Ejemplo: Esto hace sentido para nosotros.
+  - Mejor: Esto tiene sentido para nosotros.
+- **es-calco-aplicar-para** (2): Calco de 'apply for'; mejor 'postular a' o 'solicitar'.
+  - Ejemplo: Quiero aplicar para un trabajo en Lima.
+  - Mejor: Quiero postular a un trabajo en Lima.
+- **es-calco-tomar-ventaja** (2): Calco de 'take advantage of'; mejor 'aprovechar'.
+  - Ejemplo: Toma ventaja de esta oferta.
+  - Mejor: Aprovecha esta oferta.
+- **es-calco-en-orden-de** (2): Calco de 'in order to'; en español: 'para'.
+  - Ejemplo: Lo hicimos en orden de mejorar el servicio.
+  - Mejor: Lo hicimos para mejorar el servicio.
+- **es-calco-interesantemente** (2): Adverbio de opinión calcado del inglés ('Interestingly,').
+  - Ejemplo: Interesantemente, nadie se quejó.
+  - Mejor: Lo curioso es que nadie se quejó.
+- **es-calco-a-nivel-de** (1): Muletilla burocrática; casi siempre sobra o basta 'en'.
+  - Ejemplo: A nivel de ventas, fue un buen mes.
+  - Mejor: En ventas fue un buen mes.
+- **es-calco-en-terminos-de** (1): Calco de 'in terms of'.
+  - Ejemplo: En términos de precio, es la mejor.
+  - Mejor: Es la más barata.
+- **es-calco-permite-a-los-usuarios** (1): Estructura de ficha de producto traducida.
+  - Ejemplo: La app permite a los usuarios crear listas.
+  - Mejor: Con la app creas listas.
+- **es-calco-asegurate-de** (1): Calco frecuente de 'make sure to'; a veces basta el imperativo.
+  - Ejemplo: Asegúrate de guardar los cambios.
+  - Mejor: Guarda los cambios.
+- **es-calco-pasiva** (1): Pasiva con 'ser' calcada del inglés; el español prefiere la activa.
+  - Ejemplo: El sistema fue desarrollado por nuestro equipo.
+  - Mejor: Nuestro equipo desarrolló el sistema.
+- **es-calco-eventualmente** (1): En español 'eventualmente' es 'quizá, ocasionalmente', no 'al final'.
+  - Ejemplo: Eventualmente, todos migraremos a la nube.
+  - Mejor: Tarde o temprano, todos migraremos a la nube.
+## variante
+
+- **es-ar-tuteo** (2): En Argentina se usa el voseo: tenés, podés, querés, sabés, sos.
+  - Ejemplo: Si tienes dudas, escribinos.
+  - Mejor: Si tenés dudas, escribinos.
+- **es-ar-tu-pronombre** (1): En Argentina el pronombre es 'vos'.
+  - Ejemplo: ¿Y tú qué opinás?
+  - Mejor: ¿Y vos qué opinás?
+- **es-ar-vosotros** (3): En Argentina no se usa 'vosotros'; se dice 'ustedes'.
+  - Ejemplo: ¿Vosotros sabéis a qué hora abre?
+  - Mejor: ¿Ustedes saben a qué hora abre?
+- **es-ar-ordenador** (2): En Argentina se dice 'computadora', 'compu' o 'notebook'.
+  - Ejemplo: Reiniciá el ordenador.
+  - Mejor: Reiniciá la compu.
+- **es-ar-movil** (2): En Argentina se dice 'celular' o 'cel'.
+  - Ejemplo: Te paso el link al móvil.
+  - Mejor: Te paso el link al celular.
+- **es-ar-coche** (2): En Argentina se dice 'auto'.
+  - Ejemplo: Vamos en coche hasta Mar del Plata.
+  - Mejor: Vamos en auto hasta Mar del Plata.
+- **es-ar-conducir** (1): En Argentina es más natural 'manejar'.
+  - Ejemplo: Aprendí a conducir con mi viejo.
+  - Mejor: Aprendí a manejar con mi viejo.
+- **es-ar-aparcar** (2): En Argentina se dice 'estacionar' y 'estacionamiento'.
+  - Ejemplo: No hay donde aparcar en Palermo.
+  - Mejor: No hay donde estacionar en Palermo.
+- **es-ar-zumo** (2): En Argentina se dice 'jugo'.
+  - Ejemplo: Un zumo de naranja exprimido.
+  - Mejor: Un jugo de naranja exprimido.
+- **es-ar-patata** (2): En Argentina se dice 'papa'.
+  - Ejemplo: Milanesa con patatas fritas.
+  - Mejor: Milanesa con papas fritas.
+- **es-ar-piso** (1): En Argentina se dice 'departamento' o 'depto'.
+  - Ejemplo: Busco un piso de dos ambientes.
+  - Mejor: Busco un depto de dos ambientes.
+- **es-ar-autobus** (2): En Argentina se dice 'colectivo' y 'pasaje'.
+  - Ejemplo: Tomé el autobús en Corrientes.
+  - Mejor: Tomé el colectivo en Corrientes.
+- **es-ar-nevera-gafas** (2): En Argentina se dice 'heladera', 'anteojos' y 'mozo'.
+  - Ejemplo: Dejé el agua en la nevera.
+  - Mejor: Dejé el agua en la heladera.
+- **es-ar-cacahuete** (2): Palabras de España; en Argentina: maní, durazno, chauchas, frutillas.
+  - Ejemplo: Un licuado de fresa.
+  - Mejor: Un licuado de frutilla.
+- **es-ar-vale-guay** (2): Interjecciones de España que en Argentina suenan importadas.
+  - Ejemplo: ¡Vale, nos vemos el sábado!
+  - Mejor: ¡Dale, nos vemos el sábado!

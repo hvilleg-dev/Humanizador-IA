@@ -72,6 +72,17 @@ def test_variant_flags_spain_words():
     assert lint("Descárgala en tu móvil.", "es").findings == []
 
 
+def test_argentina_flags_tuteo_not_voseo():
+    ids = {f.pattern.id for f in lint("Si tienes tiempo, pasá por la oficina.", "es-AR").findings}
+    assert "es-ar-tuteo" in ids
+    assert lint("Si tenés tiempo, pasá por la oficina.", "es-AR").findings == []
+
+
+def test_colombia_flags_spain_words():
+    ids = {f.pattern.id for f in lint("Deja el coche en el aparcamiento.", "es-CO").findings}
+    assert {"es-co-coche", "es-co-aparcar"} <= ids
+
+
 def test_guess_lang():
     assert guess_lang(AI_PT) == "pt-BR"
     assert guess_lang(AI_ES) == "es"

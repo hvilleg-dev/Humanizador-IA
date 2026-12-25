@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "suena-humano"
 version = "0.1.0"
-description = "AI humanizer for Spanish and Portuguese: style linter and Claude Code skill that removes AI writing tics / Humanizador de IA: editor de estilo para español y portugués"
+description = "Humanizador de IA para español y portugués: linter de estilo, catálogo de patrones y skill de Claude Code / Humanizador de IA para espanhol e português"
 readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT"

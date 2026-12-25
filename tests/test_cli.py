@@ -48,8 +48,21 @@ def test_skill_references_are_in_sync():
     from pathlib import Path
 
     ref = Path(__file__).parent.parent / "claude-plugin" / "skills" / "suena-humano" / "reference"
-    for lang in ("es", "es-PE", "es-MX", "pt-BR"):
+    from suena_humano import available_langs
+
+    for lang in available_langs():
         path = ref / f"{lang}.md"
         assert path.read_text(encoding="utf-8") == catalog_markdown(lang), (
             f"{path} está desactualizado: corre `python scripts/gen_skill_refs.py`"
         )
+
+
+def test_portuguese_output(tmp_path, capsys):
+    f = tmp_path / "pt.md"
+    f.write_text("Vou estar enviando o relatório amanhã. Espero que isso ajude!", encoding="utf-8")
+    assert main(["check", str(f), "-q"]) == 0
+    out = capsys.readouterr().out
+    assert "ocorrências" in out and "por 1000 palavras" in out
+    assert "[forte]" in out
+    assert main(["check", str(f), "--format", "json"]) == 0
+    assert json.loads(capsys.readouterr().out)["band"] == "dá para notar a IA"

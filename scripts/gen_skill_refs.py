@@ -2,11 +2,12 @@
 
 from pathlib import Path
 
+from suena_humano import available_langs
 from suena_humano.cli import catalog_markdown
 
 OUT = Path(__file__).resolve().parent.parent / "claude-plugin" / "skills" / "suena-humano" / "reference"
 
-for lang in ("es", "es-PE", "es-MX", "pt-BR"):
+for lang in available_langs():
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / f"{lang}.md").write_text(catalog_markdown(lang), encoding="utf-8")
     print(f"escrito {OUT / (lang + '.md')}")

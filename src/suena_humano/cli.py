@@ -12,7 +12,40 @@ from .catalog import CatalogError, available_langs, load_catalog
 from .detect import guess_lang
 from .linter import Report, lint
 
-SEVERITY_LABEL = {1: "leve", 2: "media", 3: "fuerte"}
+# Textos de la interfaz: la salida sigue el idioma del texto analizado.
+MESSAGES = {
+    "es": {
+        "severity": {1: "leve", 2: "media", 3: "fuerte"},
+        "why": "por qué",
+        "better": "mejor",
+        "summary": "{name}: {words} palabras, {hits} hallazgos, puntaje {score} por 1000 palabras ({band}) [{lang}]",
+        "before": "antes:  ",
+        "after": "después:",
+        "line": "{label}  {score:>6} por 1000 palabras, {hits} hallazgos ({band})",
+        "change": "cambio:   {delta:+}",
+        "remaining": "  queda: {where} {id}: «{text}»",
+        "too_high": "El puntaje {worst} supera el máximo {max}.",
+    },
+    "pt": {
+        "severity": {1: "leve", 2: "média", 3: "forte"},
+        "why": "por quê",
+        "better": "melhor",
+        "summary": (
+            "{name}: {words} palavras, {hits} ocorrências, pontuação {score} por 1000 palavras ({band}) [{lang}]"
+        ),
+        "before": "antes: ",
+        "after": "depois:",
+        "line": "{label}  {score:>6} por 1000 palavras, {hits} ocorrências ({band})",
+        "change": "mudança: {delta:+}",
+        "remaining": "  resta: {where} {id}: «{text}»",
+        "too_high": "A pontuação {worst} passa do máximo {max}.",
+    },
+}
+
+
+def _ui(lang: str) -> tuple[dict, int]:
+    """Textos y posición de la banda (0 español, 1 portugués) para un idioma."""
+    return (MESSAGES["pt"], 1) if lang.startswith("pt") else (MESSAGES["es"], 0)
 
 
 def _read(path: str) -> str:
@@ -26,27 +59,35 @@ def _resolve_lang(lang: str, text: str) -> str:
 
 
 def _print_report(name: str, report: Report, show_hints: bool) -> None:
+    msg, band = _ui(report.lang)
     for f in report.findings:
-        sev = SEVERITY_LABEL[f.pattern.severity]
+        sev = msg["severity"][f.pattern.severity]
         print(f"{name}:{f.line}:{f.column}: [{sev}] {f.pattern.id}: «{f.text}»")
         if show_hints:
-            print(f"    por qué: {f.pattern.why}")
-            print(f"    mejor:   {f.pattern.better}")
-    es, en = report.band
+            print(f"    {msg['why']}: {f.pattern.why}")
+            print(f"    {msg['better']}: {f.pattern.better}")
     print(
-        f"{name}: {report.words} palabras, {len(report.findings)} hallazgos, "
-        f"puntaje {report.score} por 1000 palabras ({es} / {en}) [{report.lang}]"
+        msg["summary"].format(
+            name=name,
+            words=report.words,
+            hits=len(report.findings),
+            score=report.score,
+            band=report.band[band],
+            lang=report.lang,
+        )
     )
 
 
 def cmd_check(args: argparse.Namespace) -> int:
     worst = 0.0
+    worst_lang = "es"
     payload = []
     for path in args.files:
         text = _read(path)
         lang = _resolve_lang(args.lang, text)
         report = lint(text, lang)
-        worst = max(worst, report.score)
+        if report.score >= worst:
+            worst, worst_lang = report.score, lang
         if args.format == "json":
             payload.append({"file": path, **report.to_dict()})
         else:
@@ -54,10 +95,7 @@ def cmd_check(args: argparse.Namespace) -> int:
     if args.format == "json":
         print(json.dumps(payload if len(payload) != 1 else payload[0], ensure_ascii=False, indent=2))
     if args.max_score is not None and worst > args.max_score:
-        print(
-            f"El puntaje {worst} supera el máximo {args.max_score}. / Score {worst} is above {args.max_score}.",
-            file=sys.stderr,
-        )
+        print(_ui(worst_lang)[0]["too_high"].format(worst=worst, max=args.max_score), file=sys.stderr)
         return 1
     return 0
 
@@ -84,11 +122,13 @@ def cmd_compare(args: argparse.Namespace) -> int:
             )
         )
     else:
-        for label, rep in (("antes / before: ", before), ("después / after:", after)):
-            print(f"{label}  {rep.score:>6} por 1000 palabras, {len(rep.findings)} hallazgos ({rep.band[0]})")
-        print(f"cambio / change:  {delta:+}")
+        msg, band = _ui(lang)
+        for label, rep in ((msg["before"], before), (msg["after"], after)):
+            print(msg["line"].format(label=label, score=rep.score, hits=len(rep.findings), band=rep.band[band]))
+        print(msg["change"].format(delta=delta))
         for f in after.findings:
-            print(f"  queda: {args.after}:{f.line}:{f.column} {f.pattern.id}: «{f.text}»")
+            where = f"{args.after}:{f.line}:{f.column}"
+            print(msg["remaining"].format(where=where, id=f.pattern.id, text=f.text))
     return 0
 
 
@@ -132,39 +172,39 @@ def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="suena-humano",
         description="Editor de estilo: detecta tics de texto generado por IA en español y portugués. "
-        "/ Style editor: flags AI writing tics in Spanish and Portuguese.",
+        "/ Editor de estilo: detecta tiques de texto gerado por IA em espanhol e português.",
     )
     parser.add_argument("--version", action="version", version=f"suena-humano {__version__}")
     sub = parser.add_subparsers(dest="command", required=True)
 
     langs = ["auto", *available_langs()]
 
-    p_check = sub.add_parser("check", help="analiza archivos (o - para stdin) / lint files")
+    p_check = sub.add_parser("check", help="analiza archivos (o - para stdin) / analisa arquivos")
     p_check.add_argument("files", nargs="+")
     p_check.add_argument("--lang", "-l", default="auto", choices=langs)
     p_check.add_argument("--format", "-f", default="text", choices=["text", "json"])
-    p_check.add_argument("--quiet", "-q", action="store_true", help="sin explicaciones / no hints")
+    p_check.add_argument("--quiet", "-q", action="store_true", help="sin explicaciones / sem explicações")
     p_check.add_argument(
         "--max-score",
         type=float,
         default=None,
-        help="sale con código 1 si el puntaje lo supera / exit 1 above this score",
+        help="sale con código 1 si el puntaje lo supera / sai com código 1 acima desta pontuação",
     )
     p_check.set_defaults(func=cmd_check)
 
-    p_cmp = sub.add_parser("compare", help="puntaje antes y después / before vs after score")
+    p_cmp = sub.add_parser("compare", help="puntaje antes y después / pontuação antes e depois")
     p_cmp.add_argument("before")
     p_cmp.add_argument("after")
     p_cmp.add_argument("--lang", "-l", default="auto", choices=langs)
     p_cmp.add_argument("--format", "-f", default="text", choices=["text", "json"])
     p_cmp.set_defaults(func=cmd_compare)
 
-    p_cat = sub.add_parser("catalog", help="muestra el catálogo / print the catalog")
+    p_cat = sub.add_parser("catalog", help="muestra el catálogo / mostra o catálogo")
     p_cat.add_argument("--lang", "-l", default="es", choices=available_langs())
     p_cat.add_argument("--format", "-f", default="md", choices=["md", "json"])
     p_cat.set_defaults(func=cmd_catalog)
 
-    p_langs = sub.add_parser("langs", help="idiomas disponibles / available languages")
+    p_langs = sub.add_parser("langs", help="idiomas disponibles / idiomas disponíveis")
     p_langs.set_defaults(func=cmd_langs)
     return parser
 

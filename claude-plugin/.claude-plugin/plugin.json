@@ -1,9 +1,17 @@
 {
   "name": "suena-humano",
   "version": "0.1.0",
-  "description": "Rewrites Spanish and Portuguese text to remove AI writing tics, using an open pattern catalog / Reescribe texto en español y portugués para quitar los tics de IA",
-  "author": { "name": "hvilleg-dev" },
+  "description": "Reescribe textos en español y portugués para quitar los tics de IA con un catálogo abierto / Reescreve textos em espanhol e português para tirar os tiques de IA",
+  "author": {
+    "name": "hvilleg-dev"
+  },
   "homepage": "https://github.com/hvilleg-dev/ai-humanizer-humanizador-ia",
   "license": "MIT",
-  "keywords": ["humanizer", "humanizador", "spanish", "portuguese", "writing"]
+  "keywords": [
+    "humanizador",
+    "humanizer",
+    "español",
+    "português",
+    "escritura"
+  ]
 }

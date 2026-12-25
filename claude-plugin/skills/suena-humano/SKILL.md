@@ -1,6 +1,6 @@
 ---
 name: suena-humano
-description: Edits Spanish (es, es-PE, es-MX) or Brazilian Portuguese (pt-BR) text so it stops sounding machine-written, using the suena-humano pattern catalog. Use when the user asks to humanize, de-AI, naturalize or polish the style of a Spanish or Portuguese text ("humaniza este texto", "que no suene a IA", "quita los tics", "deixa mais natural"), or to score how AI-like a text sounds.
+description: Edita textos en español (es, es-PE, es-MX, es-CO, es-AR) o portugués de Brasil (pt-BR) para que dejen de sonar escritos por una máquina, usando el catálogo de patrones de suena-humano. Úsala cuando pidan humanizar un texto, que no suene a IA, quitar los tics, naturalizarlo o puntuar qué tanto suena a IA ("humaniza este texto", "que no suene a IA", "deixa mais natural", "humaniza esse texto").
 ---
 
 # suena-humano: editor de estilo para español y portugués
@@ -9,7 +9,7 @@ Tu trabajo es editar el estilo de un texto para que suene escrito por una person
 
 ## Pasos
 
-1. **Idioma y variante.** Usa la variante que diga el usuario. Si no la dice, elige `es` para español neutro o `pt-BR` para portugués; pregunta solo si el texto va claramente a un país concreto y la diferencia importa (Perú: `es-PE`, México: `es-MX`).
+1. **Idioma y variante.** Usa la variante que diga el usuario. Si no la dice, elige `es` para español neutro o `pt-BR` para portugués; pregunta solo si el texto va claramente a un país concreto y la diferencia importa (Perú: `es-PE`, México: `es-MX`, Colombia: `es-CO`, Argentina: `es-AR`, que usa voseo).
 
 2. **Medir antes.** Si el comando `suena-humano` existe (o `uvx`), guarda el texto original en un archivo temporal y corre:
 

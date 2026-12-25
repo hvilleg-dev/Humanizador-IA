@@ -12,6 +12,8 @@ Versiones con [SemVer](https://semver.org/lang/es/). Lo hecho queda en el [CHANG
 ## v0.2 (siguiente)
 
 - GIF de demo de 20 segundos en el README (hecho, sin publicar).
+- Variantes es-CO (101 patrones) y es-AR (103, con voseo) (hecho, sin publicar).
+- README y plantillas en español y portugués; salida del linter en el idioma del texto (hecho, sin publicar).
 - Comentario `<!-- suena-humano: ignore -->` para saltar un párrafo o un patrón.
 - Archivo de configuración (`.suena-humano.toml`) para desactivar patrones por proyecto.
 - Detectores de estructura que no caben en una regex: tríadas repetidas, párrafos con el mismo arranque y exceso de frases de igual largo.
@@ -19,7 +21,7 @@ Versiones con [SemVer](https://semver.org/lang/es/). Lo hecho queda en el [CHANG
 
 ## v0.3
 
-- Más variantes: es-AR (voseo), es-CO, es-CL y pt-PT.
+- Más variantes: es-CL, es-VE, es-EC y pt-PT.
 - Acción de GitHub que comenta en el PR los tics de los archivos Markdown cambiados.
 - Corpus pequeño de textos humanos para medir falsos positivos en CI.
 

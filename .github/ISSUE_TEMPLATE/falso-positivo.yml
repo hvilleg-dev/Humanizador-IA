@@ -1,29 +1,29 @@
-name: "False positive / Falso positivo"
-description: "A natural phrase that suena-humano flagged as an AI tic / Una frase natural marcada como tic de IA"
+name: "Falso positivo"
+description: "Una frase natural marcada como tic de IA / Uma frase natural marcada como tique de IA"
 labels: ["falso positivo", "catalog", "good first issue"]
 body:
   - type: input
     id: pattern
     attributes:
-      label: "Pattern id / Patrón (id)"
-      description: "The id the linter printed, e.g. es-conector-por-otro-lado"
+      label: "Patrón (id) / Padrão (id)"
+      description: "El id que mostró el linter / O id que o linter mostrou, ej. es-conector-por-otro-lado"
     validations:
       required: true
   - type: dropdown
     id: lang
     attributes:
-      label: "Variant / Variante"
-      options: ["es", "es-PE", "es-MX", "pt-BR", "other / otra"]
+      label: "Variante"
+      options: ["es", "es-PE", "es-MX", "es-CO", "es-AR", "pt-BR", "otra / outra"]
     validations:
       required: true
   - type: textarea
     id: sentence
     attributes:
-      label: "Sentence / Frase"
-      description: "The flagged sentence, without personal data / sin datos personales"
+      label: "Frase"
+      description: "La frase marcada, sin datos personales / A frase marcada, sem dados pessoais"
     validations:
       required: true
   - type: textarea
     id: why
     attributes:
-      label: "Why is it natural? / ¿Por qué es natural?"
+      label: "¿Por qué es natural? / Por que é natural?"

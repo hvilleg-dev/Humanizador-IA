@@ -70,7 +70,7 @@ def colorize(line: str) -> list[tuple[str, tuple[int, int, int]]]:
     if "por 1000 palabras" in line:
         color = GREEN if "suena humano" in line else RED
         return [(line, color)]
-    if line.startswith(("cambio", "  queda")):
+    if line.startswith(("cambio", "mudança", "  queda", "  resta")):
         return [(line, GREEN)]
     if line.startswith("#"):
         return [(line, DIM)]
@@ -125,21 +125,21 @@ def build() -> tuple[list[Image.Image], list[int]]:
         add([*screen, "$ "], hold, cursor=True)
         return screen
 
-    intro = ["# 1. Score an AI-sounding Spanish text / Puntúa un texto que suena a IA"]
+    intro = ["# 1. Puntúa un texto que suena a IA / Pontua um texto que soa como IA"]
     add([*intro, "$ "], 1200, cursor=True)
     s = type_cmd(intro, "suena-humano check examples/antes.md -q")
     show_output(s, run("check", "examples/antes.md", "-q"), 3200)
 
     intro = [
-        "# 2. The rewritten version (by hand or with the Claude Code skill)",
-        "#    La versión reescrita (a mano o con la skill de Claude Code)",
+        "# 2. La versión reescrita, a mano o con la skill de Claude Code",
+        "#    A versão reescrita, à mão ou com a skill do Claude Code",
     ]
     add([*intro, "$ "], 900, cursor=True)
     s = type_cmd(intro, "cat examples/despues.md")
     text = (ROOT / "examples" / "despues.md").read_text(encoding="utf-8").rstrip("\n").splitlines()
     show_output(s, text, 2600)
 
-    intro = ["# 3. Before and after / Antes y después"]
+    intro = ["# 3. Antes y después / Antes e depois"]
     add([*intro, "$ "], 900, cursor=True)
     s = type_cmd(intro, "suena-humano compare examples/antes.md examples/despues.md")
     show_output(s, run("compare", "examples/antes.md", "examples/despues.md"), 4500)

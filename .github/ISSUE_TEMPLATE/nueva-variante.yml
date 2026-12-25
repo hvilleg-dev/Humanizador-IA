@@ -1,24 +1,24 @@
-name: "New variant / Nueva variante"
-description: "Propose a new language variant (es-AR, es-CO, es-CL, pt-PT…) / Propón una variante nueva"
+name: "Nueva variante / Nova variante"
+description: "Propón una variante nueva (es-CL, es-VE, pt-PT…) / Proponha uma variante nova"
 labels: ["new-variant", "catalog", "help wanted"]
 body:
   - type: input
     id: code
     attributes:
-      label: "Variant code / Código de la variante"
-      placeholder: "es-AR"
+      label: "Código de la variante / Código da variante"
+      placeholder: "es-CL"
     validations:
       required: true
   - type: textarea
     id: forms
     attributes:
-      label: "Forms that sound foreign there / Formas que allí suenan ajenas"
-      description: "Words or structures AI uses by default that people in that country wouldn't, with the local alternative / con la alternativa local"
+      label: "Formas que allí suenan ajenas / Formas que lá soam estranhas"
+      description: "Palabras o estructuras que la IA usa por defecto y que allí nadie diría, con la alternativa local / com a alternativa local"
     validations:
       required: true
   - type: checkboxes
     id: help
     attributes:
-      label: "Contribution / Aporte"
+      label: "Aporte / Contribuição"
       options:
-        - label: "I can send the PR with the catalog / Puedo mandar el PR con el catálogo"
+        - label: "Puedo mandar el PR con el catálogo / Posso mandar o PR com o catálogo"

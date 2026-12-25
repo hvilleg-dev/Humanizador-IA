@@ -6,13 +6,14 @@ Todos los cambios notables. Formato basado en [Keep a Changelog](https://keepach
 
 ### Cambiado
 
-- README con el inglés primero y el español como complemento; la sección en inglés ahora tiene toda la documentación.
-- Plantillas de issue en inglés y español, con sus etiquetas.
+- El proyecto pasa a español y portugués: README con el español primero y el portugués después, sin inglés; lo mismo en CONTRIBUTING, SECURITY y las plantillas de issue y PR.
+- La salida del linter sale en español o en portugués según el idioma del texto (antes mezclaba español e inglés). El campo `band` del JSON sigue el idioma del texto.
 
 ### Agregado
 
+- Variantes `es-CO` (Colombia, 101 patrones) y `es-AR` (Argentina, 103 patrones, marca el tuteo donde se espera voseo).
 - GIF de demo (`docs/demo.gif`) generado con `scripts/make_demo_gif.py` a partir de la salida real del CLI.
-- Plantilla de issue "Nueva variante" y etiquetas: `falso positivo`, `patrón nuevo`, `new-variant`, una por catálogo y una por área.
+- Plantilla de issue "Nueva variante" y etiquetas: `falso positivo`, `patrón nuevo`, `new-variant`, una por catálogo (ahora también `es-CO` y `es-AR`) y una por área.
 
 ## [0.1.0] - 2026-12-22
 

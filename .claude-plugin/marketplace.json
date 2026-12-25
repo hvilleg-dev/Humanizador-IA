@@ -1,17 +1,26 @@
 {
   "name": "ai-humanizer-humanizador-ia",
-  "owner": { "name": "hvilleg-dev" },
+  "owner": {
+    "name": "hvilleg-dev"
+  },
   "metadata": {
-    "description": "AI humanizer for Spanish and Portuguese / Humanizador de IA para español y portugués"
+    "description": "Humanizador de IA para español y portugués / Humanizador de IA para espanhol e português"
   },
   "plugins": [
     {
       "name": "suena-humano",
       "source": "./claude-plugin",
-      "description": "Rewrites Spanish and Portuguese text to remove AI writing tics, using an open pattern catalog / Reescribe texto en español y portugués para quitar los tics de IA",
+      "description": "Reescribe textos en español y portugués para quitar los tics de IA con un catálogo abierto / Reescreve textos em espanhol e português para tirar os tiques de IA",
       "version": "0.1.0",
       "license": "MIT",
-      "keywords": ["humanizer", "spanish", "portuguese", "writing", "style"]
+      "keywords": [
+        "humanizador",
+        "humanizer",
+        "español",
+        "português",
+        "escritura",
+        "estilo"
+      ]
     }
   ]
 }

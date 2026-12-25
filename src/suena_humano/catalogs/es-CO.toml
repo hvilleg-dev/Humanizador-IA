@@ -1,0 +1,124 @@
+# Variante de Colombia: hereda el catálogo base y marca formas de España
+# que los modelos usan por defecto y que en Colombia suenan ajenas.
+
+[meta]
+lang = "es-CO"
+name = "Español de Colombia"
+extends = ["es"]
+
+[[patterns]]
+id = "es-co-vosotros"
+category = "variante"
+severity = 3
+pattern = '''\b(vosotr[oa]s|vuestr[oa]s?|habéis|tenéis|podéis|queréis|sabéis|sois|estáis|haced|venid)\b'''
+why = "En Colombia no se usa 'vosotros'; se dice 'ustedes'."
+example = "¿Vosotros ya tenéis la invitación?"
+better = "¿Ustedes ya tienen la invitación?"
+
+[[patterns]]
+id = "es-co-ordenador"
+category = "variante"
+severity = 2
+pattern = '''\bordenador(es)?\b'''
+why = "En Colombia se dice 'computador' o 'portátil'."
+example = "Prende el ordenador y abre el correo."
+better = "Prende el computador y abre el correo."
+
+[[patterns]]
+id = "es-co-movil"
+category = "variante"
+severity = 2
+pattern = '''\b(el|tu|su|del|al|un|mi) móvil\b'''
+why = "En Colombia se dice 'celular'."
+example = "Te mando el código al móvil."
+better = "Te mando el código al celular."
+
+[[patterns]]
+id = "es-co-coche"
+category = "variante"
+severity = 2
+pattern = '''\bcoches?\b'''
+why = "En Colombia se dice 'carro'."
+example = "Dejé el coche en el centro comercial."
+better = "Dejé el carro en el centro comercial."
+
+[[patterns]]
+id = "es-co-aparcar"
+category = "variante"
+severity = 2
+pattern = '''\b(aparca|aparcar|aparcamiento|aparcado)\b'''
+why = "En Colombia se dice 'parquear' y 'parqueadero'."
+example = "No encontré aparcamiento cerca de la oficina."
+better = "No encontré parqueadero cerca de la oficina."
+
+[[patterns]]
+id = "es-co-conducir"
+category = "variante"
+severity = 1
+pattern = '''\bconduc(ir|e|es|en|iendo)\b'''
+why = "En Colombia es más natural 'manejar'."
+example = "Me da miedo conducir en la autopista."
+better = "Me da miedo manejar en la autopista."
+
+[[patterns]]
+id = "es-co-zumo"
+category = "variante"
+severity = 2
+pattern = '''\bzumos?\b'''
+why = "En Colombia se dice 'jugo'."
+example = "Un zumo de lulo, por favor."
+better = "Un jugo de lulo, por favor."
+
+[[patterns]]
+id = "es-co-patata"
+category = "variante"
+severity = 2
+pattern = '''\bpatatas?\b'''
+why = "En Colombia se dice 'papa' (y 'papas criollas')."
+example = "El ajiaco lleva tres tipos de patata."
+better = "El ajiaco lleva tres tipos de papa."
+
+[[patterns]]
+id = "es-co-piso"
+category = "variante"
+severity = 1
+pattern = '''\b(alquilar|alquilo|comprar|compré|mi|un) piso\b'''
+why = "En Colombia se dice 'apartamento' o 'apto'."
+example = "Estamos buscando un piso en Chapinero."
+better = "Estamos buscando un apartamento en Chapinero."
+
+[[patterns]]
+id = "es-co-billete-avion"
+category = "variante"
+severity = 2
+pattern = '''\bbillete(s)? de (avión|tren|autobús|bus)\b'''
+why = "En Colombia se dice 'tiquete' o 'pasaje'."
+example = "Ya compré el billete de avión a Cartagena."
+better = "Ya compré el tiquete a Cartagena."
+
+[[patterns]]
+id = "es-co-camarero"
+category = "variante"
+severity = 2
+pattern = '''\bcamarer(o|a|os|as)\b'''
+why = "En Colombia se dice 'mesero'."
+example = "Le pedimos la cuenta al camarero."
+better = "Le pedimos la cuenta al mesero."
+
+[[patterns]]
+id = "es-co-cacahuete"
+category = "variante"
+severity = 2
+pattern = '''\b(cacahuetes?|melocotón|melocotones|judías verdes)\b'''
+why = "Palabras de España; en Colombia: maní, durazno, habichuelas."
+example = "La ensalada lleva judías verdes."
+better = "La ensalada lleva habichuelas."
+
+[[patterns]]
+id = "es-co-vale-guay"
+category = "variante"
+severity = 2
+pattern = '''(^|[.!?¡]\s*)(vale|guay|mola|tío|tía)[,.!]'''
+why = "Interjecciones de España que en Colombia suenan importadas."
+example = "¡Vale, quedamos a las ocho!"
+better = "¡Listo, quedamos a las ocho!"

@@ -1,10 +1,10 @@
-# Contribuir / Contributing
+# Contribuir / Contribuir (PT)
 
 ¡Gracias! La forma más útil de ayudar es aportar patrones de tu país o avisar de falsos positivos.
 
 ## Agregar un patrón
 
-1. Elige el archivo: `src/suena_humano/catalogs/es.toml` (todo el español), `es-PE.toml`, `es-MX.toml` o `pt-BR.toml`. Para un país nuevo, crea `es-XX.toml` con `extends = ["es"]`.
+1. Elige el archivo: `src/suena_humano/catalogs/es.toml` (todo el español), `es-PE.toml`, `es-MX.toml`, `es-CO.toml`, `es-AR.toml` o `pt-BR.toml`. Para un país nuevo, crea `es-XX.toml` con `extends = ["es"]`.
 2. Agrega un bloque:
 
    ```toml
@@ -35,7 +35,7 @@ Usa la plantilla "Falso positivo" con la frase, la variante y por qué es natura
 ## Etiquetas
 
 - `falso positivo`, `patrón nuevo` y `new-variant` dicen de qué trata el issue.
-- `es`, `es-PE`, `es-MX` y `pt-BR` dicen a qué catálogo afecta.
+- `es`, `es-PE`, `es-MX`, `es-CO`, `es-AR` y `pt-BR` dicen a qué catálogo afecta.
 - `catalog`, `cli` y `claude-skill` dicen qué parte del código toca.
 - `good first issue` marca lo que se puede resolver sin conocer el proyecto.
 
@@ -51,4 +51,11 @@ Si cambias la salida del CLI o los ejemplos, regenera `docs/demo.gif` con `uv ru
 
 ---
 
-**EN:** Add a pattern block to the right catalog file (each needs an `example` that matches and a `better` that does not), run `scripts/gen_skill_refs.py`, then `pytest` and `ruff`. Use the issue templates for false positives, new country patterns and new variants; labels: `falso positivo`, `patrón nuevo`, `new-variant`, one per catalog (`es`, `es-PE`, `es-MX`, `pt-BR`) and one per area (`catalog`, `cli`, `claude-skill`).
+## Português
+
+Obrigado! O jeito mais útil de ajudar é contribuir com padrões do seu país ou avisar sobre falsos positivos.
+
+- **Novo padrão:** adicione um bloco `[[patterns]]` em `src/suena_humano/catalogs/pt-BR.toml` (ou crie `pt-PT.toml`). Cada padrão precisa de um `example` que case com a regex e um `better` que não case. Os exemplos devem ser seus, sem copiar textos de outros projetos.
+- **Depois:** rode `uv run python scripts/gen_skill_refs.py`, `uv run pytest` e `uv run ruff check .`.
+- **Falso positivo:** use o modelo de issue "Falso positivo" com a frase, a variante e por que ela é natural.
+- **Etiquetas:** `falso positivo`, `patrón nuevo` e `new-variant` dizem do que trata a issue; `pt-BR` e as de espanhol dizem qual catálogo; `catalog`, `cli` e `claude-skill` dizem qual parte do código.
