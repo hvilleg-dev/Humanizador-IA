@@ -1,6 +1,6 @@
-from suena_humano import lint, score_text
-from suena_humano.detect import guess_lang
-from suena_humano.linter import count_words, mask_code
+from humanizador_ia import lint, score_text
+from humanizador_ia.detect import guess_lang
+from humanizador_ia.linter import count_words, mask_code
 
 AI_ES = (
     "¡Claro! En el mundo actual, la tecnología juega un papel crucial. "

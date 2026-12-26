@@ -8,7 +8,7 @@ Las herramientas abiertas más populares para "humanizar" texto trabajan en otro
 
 ## La solución
 
-Humanizador IA (comando `suena-humano`) es un editor de estilo con tres piezas:
+Humanizador IA (comando `humanizador-ia`) es un editor de estilo con tres piezas:
 
 1. **Catálogo abierto** de unos 100 patrones por variante (es-PE, es-MX, es-CO, es-AR, pt-BR), cada uno con su explicación, un ejemplo y una alternativa. Está en archivos TOML fáciles de leer y de ampliar.
 2. **Linter de línea de comandos** que marca cada tic con su línea y columna y da un puntaje por cada 1000 palabras para comparar el antes y el después. Sirve en la terminal, en scripts (JSON) y en CI (`--max-score`).

@@ -2,7 +2,7 @@
 
 import pytest
 
-from suena_humano import available_langs, load_catalog
+from humanizador_ia import available_langs, load_catalog
 
 LANGS = available_langs()
 ALL = [(lang, p) for lang in LANGS for p in load_catalog(lang) if p.lang == lang]

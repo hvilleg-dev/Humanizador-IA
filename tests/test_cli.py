@@ -1,6 +1,6 @@
 import json
 
-from suena_humano.cli import catalog_markdown, main
+from humanizador_ia.cli import catalog_markdown, main
 
 
 def test_check_text(tmp_path, capsys):
@@ -48,7 +48,7 @@ def test_skill_references_are_in_sync():
     from pathlib import Path
 
     ref = Path(__file__).parent.parent / "claude-plugin" / "skills" / "humanizador-ia" / "reference"
-    from suena_humano import available_langs
+    from humanizador_ia import available_langs
 
     for lang in available_langs():
         path = ref / f"{lang}.md"

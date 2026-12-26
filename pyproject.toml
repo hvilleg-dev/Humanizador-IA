@@ -3,7 +3,7 @@ requires = ["hatchling>=1.24"]
 build-backend = "hatchling.build"
 
 [project]
-name = "suena-humano"
+name = "humanizador-ia"
 version = "0.1.0"
 description = "Humanizador IA: humanizador de IA para español y portugués con linter de estilo, catálogo de patrones y skill de Claude Code / Humanizador de IA para espanhol e português"
 readme = "README.md"
@@ -33,13 +33,13 @@ Issues = "https://github.com/hvilleg-dev/Humanizador-IA/issues"
 Changelog = "https://github.com/hvilleg-dev/Humanizador-IA/blob/main/CHANGELOG.md"
 
 [project.scripts]
-suena-humano = "suena_humano.cli:main"
+humanizador-ia = "humanizador_ia.cli:main"
 
 [dependency-groups]
 dev = ["pytest>=8", "ruff>=0.6"]
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/suena_humano"]
+packages = ["src/humanizador_ia"]
 
 [tool.ruff]
 line-length = 120

@@ -1,4 +1,4 @@
-"""Interfaz de línea de comandos de suena-humano."""
+"""Interfaz de línea de comandos de humanizador-ia."""
 
 from __future__ import annotations
 
@@ -148,7 +148,7 @@ def catalog_markdown(lang: str) -> str:
         f"# Catálogo de Humanizador IA: {lang}",
         "",
         f"{len(patterns)} patrones. Severidad: 1 leve, 2 media, 3 fuerte.",
-        "Archivo generado con `suena-humano catalog --lang " + lang + "`; no lo edites a mano.",
+        "Archivo generado con `humanizador-ia catalog --lang " + lang + "`; no lo edites a mano.",
         "",
     ]
     current = None
@@ -170,11 +170,11 @@ def cmd_langs(_: argparse.Namespace) -> int:
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        prog="suena-humano",
+        prog="humanizador-ia",
         description="Editor de estilo: detecta tics de texto generado por IA en español y portugués. "
         "/ Editor de estilo: detecta tiques de texto gerado por IA em espanhol e português.",
     )
-    parser.add_argument("--version", action="version", version=f"suena-humano {__version__}")
+    parser.add_argument("--version", action="version", version=f"humanizador-ia {__version__}")
     sub = parser.add_subparsers(dest="command", required=True)
 
     langs = ["auto", *available_langs()]

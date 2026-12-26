@@ -2,8 +2,8 @@
 
 from pathlib import Path
 
-from suena_humano import available_langs
-from suena_humano.cli import catalog_markdown
+from humanizador_ia import available_langs
+from humanizador_ia.cli import catalog_markdown
 
 OUT = Path(__file__).resolve().parent.parent / "claude-plugin" / "skills" / "humanizador-ia" / "reference"
 

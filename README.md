@@ -2,7 +2,7 @@
 
 **Español** · [Português](README.pt.md)
 
-Humanizador IA es un humanizador de IA de código abierto para español y portugués: linter de estilo, catálogo de patrones de escritura de IA y skill de Claude Code para que el texto escrito con IA suene humano. Cubre Perú, México, Colombia, Argentina y Brasil. Su comando es `suena-humano`.
+Humanizador IA es un humanizador de IA de código abierto para español y portugués: linter de estilo, catálogo de patrones de escritura de IA y skill de Claude Code para que el texto escrito con IA suene humano. Cubre Perú, México, Colombia, Argentina y Brasil. Su comando es `humanizador-ia`.
 
 [![CI](https://github.com/hvilleg-dev/Humanizador-IA/actions/workflows/ci.yml/badge.svg)](https://github.com/hvilleg-dev/Humanizador-IA/actions/workflows/ci.yml)
 ![Licencia: MIT](https://img.shields.io/badge/licencia-MIT-green)
@@ -11,7 +11,7 @@ Humanizador IA es un humanizador de IA de código abierto para español y portug
 
 ![Demostración de Humanizador IA: puntaje de un texto antes y después](docs/demo.gif)
 
-`suena-humano` detecta los tics que delatan un texto generado por IA ("En el mundo actual…", "Cabe destacar que…", "Sumerjámonos…", "¿El resultado?", rayas con espacios, viñetas con emoji, anglicismos, palabras de España en textos latinoamericanos) y te dice cómo escribirlo mejor. Trae unos 100 patrones por variante, cada uno con ejemplo y alternativa, y un puntaje por cada 1000 palabras para medir el antes y el después.
+`humanizador-ia` detecta los tics que delatan un texto generado por IA ("En el mundo actual…", "Cabe destacar que…", "Sumerjámonos…", "¿El resultado?", rayas con espacios, viñetas con emoji, anglicismos, palabras de España en textos latinoamericanos) y te dice cómo escribirlo mejor. Trae unos 100 patrones por variante, cada uno con ejemplo y alternativa, y un puntaje por cada 1000 palabras para medir el antes y el después.
 
 ### Instalar (una línea)
 
@@ -19,18 +19,18 @@ Humanizador IA es un humanizador de IA de código abierto para español y portug
 uv tool install git+https://github.com/hvilleg-dev/Humanizador-IA
 ```
 
-Con pipx: `pipx install git+https://github.com/hvilleg-dev/Humanizador-IA`. Sin instalar nada: `uvx --from git+https://github.com/hvilleg-dev/Humanizador-IA suena-humano check texto.md`.
+Con pipx: `pipx install git+https://github.com/hvilleg-dev/Humanizador-IA`. Sin instalar nada: `uvx --from git+https://github.com/hvilleg-dev/Humanizador-IA humanizador-ia check texto.md`.
 
 ### Usar
 
 ```bash
-suena-humano check texto.md                  # detecta solo si es español o portugués
-suena-humano check texto.md --lang es-AR     # español de Argentina (voseo)
-suena-humano check texto.md --format json    # para scripts y CI
-suena-humano check docs/*.md --max-score 20  # falla en CI si algún archivo pasa de 20
-suena-humano compare antes.md despues.md     # puntaje antes y después
-suena-humano catalog --lang es-CO            # ver el catálogo
-suena-humano langs                           # variantes disponibles
+humanizador-ia check texto.md                  # detecta solo si es español o portugués
+humanizador-ia check texto.md --lang es-AR     # español de Argentina (voseo)
+humanizador-ia check texto.md --format json    # para scripts y CI
+humanizador-ia check docs/*.md --max-score 20  # falla en CI si algún archivo pasa de 20
+humanizador-ia compare antes.md despues.md     # puntaje antes y después
+humanizador-ia catalog --lang es-CO            # ver el catálogo
+humanizador-ia langs                           # variantes disponibles
 ```
 
 La salida sale en español o en portugués según el idioma del texto. Ejemplo con [examples/antes.md](examples/antes.md):
@@ -42,7 +42,7 @@ examples/antes.md:5:1: [fuerte] es-apertura-vamos-a-sumergirnos: «Sumerjámonos
 ...
 examples/antes.md: 97 palabras, 17 hallazgos, puntaje 175.0 por 1000 palabras (suena a IA) [es]
 
-$ suena-humano compare examples/antes.md examples/despues.md
+$ humanizador-ia compare examples/antes.md examples/despues.md
 antes:     175.0 por 1000 palabras, 17 hallazgos (suena a IA)
 después:     0.0 por 1000 palabras, 0 hallazgos (suena humano)
 cambio:   -175.0
@@ -84,7 +84,7 @@ Cada hallazgo pesa según su severidad (1 leve, 2 media, 3 fuerte). El puntaje e
 | `es-AR` | 103 | Tuteo en lugar de voseo (tienes, puedes, tú) y palabras de España (autobús, nevera, fresa…) |
 | `pt-BR` | 95 | Portugués de Brasil, incluido el gerundismo y formas de Portugal |
 
-¿Tu país no está? Abre un issue "Agrega un patrón de tu país" o "Nueva variante", o manda un PR: cada patrón es un bloque de 8 líneas en `src/suena_humano/catalogs/`. Ver [CONTRIBUTING.md](CONTRIBUTING.md).
+¿Tu país no está? Abre un issue "Agrega un patrón de tu país" o "Nueva variante", o manda un PR: cada patrón es un bloque de 8 líneas en `src/humanizador_ia/catalogs/`. Ver [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ### Privacidad
 

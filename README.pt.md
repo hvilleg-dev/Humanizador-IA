@@ -2,7 +2,7 @@
 
 [Español](README.md) · **Português**
 
-Humanizador IA é um humanizador de IA de código aberto para espanhol e português: linter de estilo, catálogo de padrões de escrita de IA e skill do Claude Code para que o texto escrito com IA soe humano. Cobre o português do Brasil e cinco variantes do espanhol. O comando é `suena-humano`.
+Humanizador IA é um humanizador de IA de código aberto para espanhol e português: linter de estilo, catálogo de padrões de escrita de IA e skill do Claude Code para que o texto escrito com IA soe humano. Cobre o português do Brasil e cinco variantes do espanhol. O comando é `humanizador-ia`.
 
 [![CI](https://github.com/hvilleg-dev/Humanizador-IA/actions/workflows/ci.yml/badge.svg)](https://github.com/hvilleg-dev/Humanizador-IA/actions/workflows/ci.yml)
 ![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-green)
@@ -11,7 +11,7 @@ Humanizador IA é um humanizador de IA de código aberto para espanhol e portugu
 
 ![Demonstração do Humanizador IA: pontuação de um texto antes e depois](docs/demo.pt.gif)
 
-`suena-humano` detecta os tiques que denunciam um texto gerado por IA ("No mundo atual…", "Vale destacar que…", "Vamos mergulhar…", "O resultado?", travessões dramáticos, marcadores com emoji, anglicismos, gerundismo e formas de Portugal em textos brasileiros) e mostra como escrever melhor. São cerca de 100 padrões por variante, cada um com exemplo e alternativa, e uma pontuação por 1000 palavras para medir o antes e o depois.
+`humanizador-ia` detecta os tiques que denunciam um texto gerado por IA ("No mundo atual…", "Vale destacar que…", "Vamos mergulhar…", "O resultado?", travessões dramáticos, marcadores com emoji, anglicismos, gerundismo e formas de Portugal em textos brasileiros) e mostra como escrever melhor. São cerca de 100 padrões por variante, cada um com exemplo e alternativa, e uma pontuação por 1000 palavras para medir o antes e o depois.
 
 ### Instalar (uma linha)
 
@@ -19,17 +19,17 @@ Humanizador IA é um humanizador de IA de código aberto para espanhol e portugu
 uv tool install git+https://github.com/hvilleg-dev/Humanizador-IA
 ```
 
-Com pipx: `pipx install git+https://github.com/hvilleg-dev/Humanizador-IA`. Sem instalar: `uvx --from git+https://github.com/hvilleg-dev/Humanizador-IA suena-humano check texto.md`.
+Com pipx: `pipx install git+https://github.com/hvilleg-dev/Humanizador-IA`. Sem instalar: `uvx --from git+https://github.com/hvilleg-dev/Humanizador-IA humanizador-ia check texto.md`.
 
 ### Usar
 
 ```bash
-suena-humano check texto.md                  # detecta sozinho espanhol ou português
-suena-humano check texto.md --lang pt-BR     # português do Brasil
-suena-humano check texto.md --format json    # para scripts e CI
-suena-humano check docs/*.md --max-score 20  # falha no CI se algum arquivo passar de 20
-suena-humano compare antes.md depois.md      # pontuação antes e depois
-suena-humano catalog --lang pt-BR            # ver o catálogo
+humanizador-ia check texto.md                  # detecta sozinho espanhol ou português
+humanizador-ia check texto.md --lang pt-BR     # português do Brasil
+humanizador-ia check texto.md --format json    # para scripts e CI
+humanizador-ia check docs/*.md --max-score 20  # falha no CI se algum arquivo passar de 20
+humanizador-ia compare antes.md depois.md      # pontuação antes e depois
+humanizador-ia catalog --lang pt-BR            # ver o catálogo
 ```
 
 Com um texto em português, a saída sai em português:

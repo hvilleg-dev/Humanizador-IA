@@ -74,7 +74,7 @@ W, H = COLS * CW + 2 * PAD, ROWS * LH + 2 * PAD + 28
 
 
 def run(*args: str) -> list[str]:
-    cmd = [sys.executable, "-m", "suena_humano", *args]
+    cmd = [sys.executable, "-m", "humanizador_ia", *args]
     out = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, check=False).stdout
     return out.rstrip("\n").splitlines()
 
@@ -148,7 +148,7 @@ def build(scene: dict) -> tuple[list[Image.Image], list[int]]:
     before, after = scene["before"], scene["after"]
     intro = scene["step1"]
     add([*intro, "$ "], 1200, cursor=True)
-    s = type_cmd(intro, f"suena-humano check {before} -q")
+    s = type_cmd(intro, f"humanizador-ia check {before} -q")
     show_output(s, run("check", before, "-q"), 3200)
 
     intro = scene["step2"]
@@ -159,7 +159,7 @@ def build(scene: dict) -> tuple[list[Image.Image], list[int]]:
 
     intro = scene["step3"]
     add([*intro, "$ "], 900, cursor=True)
-    s = type_cmd(intro, f"suena-humano compare {before} {after}")
+    s = type_cmd(intro, f"humanizador-ia compare {before} {after}")
     show_output(s, run("compare", before, after), 4500)
     return frames, durations
 

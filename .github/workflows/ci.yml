@@ -33,7 +33,7 @@ jobs:
           uv run python scripts/gen_skill_refs.py
           git diff --exit-code claude-plugin/
       - name: Demo
-        run: uv run suena-humano compare examples/antes.md examples/despues.md
+        run: uv run humanizador-ia compare examples/antes.md examples/despues.md
 
   secrets:
     runs-on: ubuntu-latest

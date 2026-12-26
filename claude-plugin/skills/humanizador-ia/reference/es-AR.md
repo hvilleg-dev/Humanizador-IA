@@ -1,7 +1,7 @@
 # Catálogo de Humanizador IA: es-AR
 
 103 patrones. Severidad: 1 leve, 2 media, 3 fuerte.
-Archivo generado con `suena-humano catalog --lang es-AR`; no lo edites a mano.
+Archivo generado con `humanizador-ia catalog --lang es-AR`; no lo edites a mano.
 
 ## apertura
 

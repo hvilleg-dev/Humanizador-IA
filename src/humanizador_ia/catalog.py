@@ -42,7 +42,7 @@ class Pattern:
 
 
 def _catalog_files() -> dict[str, str]:
-    root = resources.files("suena_humano") / "catalogs"
+    root = resources.files("humanizador_ia") / "catalogs"
     out: dict[str, str] = {}
     for entry in root.iterdir():
         if entry.name.endswith(".toml"):

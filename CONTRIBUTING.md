@@ -6,7 +6,7 @@
 
 ## Agregar un patrón
 
-1. Elige el archivo: `src/suena_humano/catalogs/es.toml` (todo el español), `es-PE.toml`, `es-MX.toml`, `es-CO.toml`, `es-AR.toml` o `pt-BR.toml`. Para un país nuevo, crea `es-XX.toml` con `extends = ["es"]`.
+1. Elige el archivo: `src/humanizador_ia/catalogs/es.toml` (todo el español), `es-PE.toml`, `es-MX.toml`, `es-CO.toml`, `es-AR.toml` o `pt-BR.toml`. Para un país nuevo, crea `es-XX.toml` con `extends = ["es"]`.
 2. Agrega un bloque:
 
    ```toml

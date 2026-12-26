@@ -1,7 +1,7 @@
 # Catálogo de Humanizador IA: pt-BR
 
 95 patrones. Severidad: 1 leve, 2 media, 3 fuerte.
-Archivo generado con `suena-humano catalog --lang pt-BR`; no lo edites a mano.
+Archivo generado con `humanizador-ia catalog --lang pt-BR`; no lo edites a mano.
 
 ## abertura
 

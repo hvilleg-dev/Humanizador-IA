@@ -1,4 +1,4 @@
-"""suena-humano: editor de estilo que detecta tics de texto generado por IA en español y portugués."""
+"""humanizador-ia: editor de estilo que detecta tics de texto generado por IA en español y portugués."""
 
 from .catalog import Pattern, available_langs, load_catalog
 from .linter import Finding, Report, lint, score_text

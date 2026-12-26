@@ -11,14 +11,14 @@ Tu trabajo es editar el estilo de un texto para que suene escrito por una person
 
 1. **Idioma y variante.** Usa la variante que diga el usuario. Si no la dice, elige `es` para español neutro o `pt-BR` para portugués; pregunta solo si el texto va claramente a un país concreto y la diferencia importa (Perú: `es-PE`, México: `es-MX`, Colombia: `es-CO`, Argentina: `es-AR`, que usa voseo).
 
-2. **Medir antes.** Si el comando `suena-humano` (el linter de Humanizador IA) existe (o `uvx`), guarda el texto original en un archivo temporal y corre:
+2. **Medir antes.** Si el comando `humanizador-ia` (el linter de Humanizador IA) existe (o `uvx`), guarda el texto original en un archivo temporal y corre:
 
    ```bash
-   suena-humano check original.md --lang es-PE --format json
+   humanizador-ia check original.md --lang es-PE --format json
    ```
 
    Si no está instalado, puedes usar
-   `uvx --from git+https://github.com/hvilleg-dev/Humanizador-IA suena-humano check original.md --format json`.
+   `uvx --from git+https://github.com/hvilleg-dev/Humanizador-IA humanizador-ia check original.md --format json`.
    Si no hay forma de correrlo, lee el catálogo de la variante en `reference/<variante>.md` (junto a este archivo) y búscalos a mano.
 
 3. **Reescribir.** Para cada hallazgo, aplica la idea de su campo `better`, no su texto literal. Además:
@@ -33,7 +33,7 @@ Tu trabajo es editar el estilo de un texto para que suene escrito por una person
 4. **Medir después.** Guarda tu versión y corre:
 
    ```bash
-   suena-humano compare original.md nuevo.md --lang es-PE
+   humanizador-ia compare original.md nuevo.md --lang es-PE
    ```
 
    Si quedan hallazgos que sí son tics, corrígelos y vuelve a medir. Un hallazgo puede ser un falso positivo (por ejemplo "por otro lado" con dos lados reales): déjalo y dilo.
