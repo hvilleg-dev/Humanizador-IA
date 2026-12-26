@@ -1,10 +1,12 @@
-# Humanizador de IA en español y portugués · Humanizador de IA em português (suena-humano)
+# Humanizador IA
 
-**ES:** Humanizador de IA de código abierto para español y portugués: linter de estilo, catálogo de patrones de escritura de IA y skill de Claude Code para que el texto escrito con IA suene humano. Cubre Perú, México, Colombia, Argentina y Brasil.
+Humanizador de IA en español y portugués · Humanizador de IA em português. Su comando es `suena-humano`.
 
-**PT:** Humanizador de IA de código aberto para espanhol e português: linter de estilo, catálogo de padrões de escrita de IA e skill do Claude Code para que o texto escrito com IA soe humano. Cobre o português do Brasil e cinco variantes do espanhol.
+**ES:** Humanizador IA es un humanizador de IA de código abierto para español y portugués: linter de estilo, catálogo de patrones de escritura de IA y skill de Claude Code para que el texto escrito con IA suene humano. Cubre Perú, México, Colombia, Argentina y Brasil.
 
-[![CI](https://github.com/hvilleg-dev/ai-humanizer-humanizador-ia/actions/workflows/ci.yml/badge.svg)](https://github.com/hvilleg-dev/ai-humanizer-humanizador-ia/actions/workflows/ci.yml)
+**PT:** Humanizador IA é um humanizador de IA de código aberto para espanhol e português: linter de estilo, catálogo de padrões de escrita de IA e skill do Claude Code para que o texto escrito com IA soe humano. Cobre o português do Brasil e cinco variantes do espanhol.
+
+[![CI](https://github.com/hvilleg-dev/Humanizador-IA/actions/workflows/ci.yml/badge.svg)](https://github.com/hvilleg-dev/Humanizador-IA/actions/workflows/ci.yml)
 ![Licencia: MIT](https://img.shields.io/badge/licencia-MIT-green)
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)
 ![es-PE · es-MX · es-CO · es-AR · pt-BR](https://img.shields.io/badge/variantes-es--PE%20%C2%B7%20es--MX%20%C2%B7%20es--CO%20%C2%B7%20es--AR%20%C2%B7%20pt--BR-orange)
@@ -22,10 +24,10 @@
 ### Instalar (una línea)
 
 ```bash
-uv tool install git+https://github.com/hvilleg-dev/ai-humanizer-humanizador-ia
+uv tool install git+https://github.com/hvilleg-dev/Humanizador-IA
 ```
 
-Con pipx: `pipx install git+https://github.com/hvilleg-dev/ai-humanizer-humanizador-ia`. Sin instalar nada: `uvx --from git+https://github.com/hvilleg-dev/ai-humanizer-humanizador-ia suena-humano check texto.md`.
+Con pipx: `pipx install git+https://github.com/hvilleg-dev/Humanizador-IA`. Sin instalar nada: `uvx --from git+https://github.com/hvilleg-dev/Humanizador-IA suena-humano check texto.md`.
 
 ### Usar
 
@@ -59,8 +61,8 @@ cambio:   -175.0
 En Claude Code:
 
 ```text
-/plugin marketplace add hvilleg-dev/ai-humanizer-humanizador-ia
-/plugin install suena-humano@ai-humanizer-humanizador-ia
+/plugin marketplace add hvilleg-dev/Humanizador-IA
+/plugin install suena-humano@humanizador-ia
 ```
 
 Luego pide, por ejemplo, "humaniza este texto para Colombia". La skill mide con el linter, reescribe siguiendo el catálogo sin cambiar los hechos y te muestra el puntaje antes y después. Para instalarla a mano, copia `claude-plugin/skills/suena-humano` en `~/.claude/skills/`.
@@ -105,10 +107,10 @@ Nada sale de tu máquina. El paquete no tiene dependencias de ejecución, no hac
 ### Instalar (uma linha)
 
 ```bash
-uv tool install git+https://github.com/hvilleg-dev/ai-humanizer-humanizador-ia
+uv tool install git+https://github.com/hvilleg-dev/Humanizador-IA
 ```
 
-Com pipx: `pipx install git+https://github.com/hvilleg-dev/ai-humanizer-humanizador-ia`. Sem instalar: `uvx --from git+https://github.com/hvilleg-dev/ai-humanizer-humanizador-ia suena-humano check texto.md`.
+Com pipx: `pipx install git+https://github.com/hvilleg-dev/Humanizador-IA`. Sem instalar: `uvx --from git+https://github.com/hvilleg-dev/Humanizador-IA suena-humano check texto.md`.
 
 ### Usar
 
@@ -132,8 +134,8 @@ Com um texto em português, a saída sai em português:
 ### Skill do Claude Code
 
 ```text
-/plugin marketplace add hvilleg-dev/ai-humanizer-humanizador-ia
-/plugin install suena-humano@ai-humanizer-humanizador-ia
+/plugin marketplace add hvilleg-dev/Humanizador-IA
+/plugin install suena-humano@humanizador-ia
 ```
 
 Depois peça, por exemplo, "deixa este texto mais natural". A skill mede o texto, reescreve com o catálogo sem mudar os fatos e mostra a pontuação antes e depois.

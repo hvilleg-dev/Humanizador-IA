@@ -5,15 +5,15 @@ build-backend = "hatchling.build"
 [project]
 name = "suena-humano"
 version = "0.1.0"
-description = "Humanizador de IA para español y portugués: linter de estilo, catálogo de patrones y skill de Claude Code / Humanizador de IA para espanhol e português"
+description = "Humanizador IA: humanizador de IA para español y portugués con linter de estilo, catálogo de patrones y skill de Claude Code / Humanizador de IA para espanhol e português"
 readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT"
 license-files = ["LICENSE"]
 authors = [{ name = "hvilleg-dev" }]
 keywords = [
-  "ai-humanizer", "humanizer", "humanizador", "spanish", "español", "portuguese",
-  "português", "linter", "style", "writing", "claude-code", "llm",
+  "humanizador-ia", "humanizador", "humanizer", "español", "português",
+  "linter", "estilo", "escritura", "claude-code", "llm",
 ]
 classifiers = [
   "Development Status :: 3 - Alpha",
@@ -28,9 +28,9 @@ classifiers = [
 dependencies = []
 
 [project.urls]
-Homepage = "https://github.com/hvilleg-dev/ai-humanizer-humanizador-ia"
-Issues = "https://github.com/hvilleg-dev/ai-humanizer-humanizador-ia/issues"
-Changelog = "https://github.com/hvilleg-dev/ai-humanizer-humanizador-ia/blob/main/CHANGELOG.md"
+Homepage = "https://github.com/hvilleg-dev/Humanizador-IA"
+Issues = "https://github.com/hvilleg-dev/Humanizador-IA/issues"
+Changelog = "https://github.com/hvilleg-dev/Humanizador-IA/blob/main/CHANGELOG.md"
 
 [project.scripts]
 suena-humano = "suena_humano.cli:main"

@@ -18,7 +18,7 @@ Tu trabajo es editar el estilo de un texto para que suene escrito por una person
    ```
 
    Si no está instalado, puedes usar
-   `uvx --from git+https://github.com/hvilleg-dev/ai-humanizer-humanizador-ia suena-humano check original.md --format json`.
+   `uvx --from git+https://github.com/hvilleg-dev/Humanizador-IA suena-humano check original.md --format json`.
    Si no hay forma de correrlo, lee el catálogo de la variante en `reference/<variante>.md` (junto a este archivo) y búscalos a mano.
 
 3. **Reescribir.** Para cada hallazgo, aplica la idea de su campo `better`, no su texto literal. Además:
