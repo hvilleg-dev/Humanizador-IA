@@ -1,10 +1,8 @@
 # Humanizador IA
 
-Humanizador de IA en español y portugués · Humanizador de IA em português. Su comando es `suena-humano`.
+**Español** · [Português](README.pt.md)
 
-**ES:** Humanizador IA es un humanizador de IA de código abierto para español y portugués: linter de estilo, catálogo de patrones de escritura de IA y skill de Claude Code para que el texto escrito con IA suene humano. Cubre Perú, México, Colombia, Argentina y Brasil.
-
-**PT:** Humanizador IA é um humanizador de IA de código aberto para espanhol e português: linter de estilo, catálogo de padrões de escrita de IA e skill do Claude Code para que o texto escrito com IA soe humano. Cobre o português do Brasil e cinco variantes do espanhol.
+Humanizador IA es un humanizador de IA de código abierto para español y portugués: linter de estilo, catálogo de patrones de escritura de IA y skill de Claude Code para que el texto escrito con IA suene humano. Cubre Perú, México, Colombia, Argentina y Brasil. Su comando es `suena-humano`.
 
 [![CI](https://github.com/hvilleg-dev/Humanizador-IA/actions/workflows/ci.yml/badge.svg)](https://github.com/hvilleg-dev/Humanizador-IA/actions/workflows/ci.yml)
 ![Licencia: MIT](https://img.shields.io/badge/licencia-MIT-green)
@@ -13,13 +11,7 @@ Humanizador de IA en español y portugués · Humanizador de IA em português. S
 
 ![Demo: suena-humano puntúa un texto antes y después](docs/demo.gif)
 
-[Español](#español) · [Português](#português)
-
----
-
-## Español
-
-`suena-humano` detecta los tics que delatan un texto generado por IA ("En el mundo actual…", "Cabe destacar que…", "Sumerjámonos…", "¿El resultado?", rayas con espacios, viñetas con emoji, calcos del inglés, palabras de España en textos latinoamericanos) y te dice cómo escribirlo mejor. Trae unos 100 patrones por variante, cada uno con ejemplo y alternativa, y un puntaje por cada 1000 palabras para medir el antes y el después.
+`suena-humano` detecta los tics que delatan un texto generado por IA ("En el mundo actual…", "Cabe destacar que…", "Sumerjámonos…", "¿El resultado?", rayas con espacios, viñetas con emoji, anglicismos, palabras de España en textos latinoamericanos) y te dice cómo escribirlo mejor. Trae unos 100 patrones por variante, cada uno con ejemplo y alternativa, y un puntaje por cada 1000 palabras para medir el antes y el después.
 
 ### Instalar (una línea)
 
@@ -71,7 +63,7 @@ Luego pide, por ejemplo, "humaniza este texto para Colombia". La skill mide con 
 
 | Hace | No hace |
 | --- | --- |
-| Marca muletillas, calcos del inglés, formato de chatbot, tuteo en textos para Argentina y palabras de España que suenan ajenas en Latinoamérica | No reescribe solo: el linter señala y sugiere; la reescritura la haces tú o la skill |
+| Marca muletillas, anglicismos, formato de chatbot, tuteo en textos para Argentina y palabras de España que suenan ajenas en Latinoamérica | No reescribe solo: el linter señala y sugiere; la reescritura la haces tú o la skill |
 | Da un puntaje por cada 1000 palabras para comparar antes y después | No dice si un texto lo escribió una IA: mide estilo, no autoría |
 | Corre 100 % local, sin red y sin telemetría | No sirve para engañar detectores ni para presentar como propio un trabajo que lo prohíbe |
 | Ignora bloques de código, código en línea y URLs | No revisa gramática ni ortografía en general (para eso, un corrector) |
@@ -98,74 +90,10 @@ Cada hallazgo pesa según su severidad (1 leve, 2 media, 3 fuerte). El puntaje e
 
 Nada sale de tu máquina. El paquete no tiene dependencias de ejecución, no hace llamadas de red y no tiene telemetría.
 
----
-
-## Português
-
-`suena-humano` detecta os tiques que denunciam um texto gerado por IA ("No mundo atual…", "Vale destacar que…", "Vamos mergulhar…", "O resultado?", travessões dramáticos, marcadores com emoji, calques do inglês, gerundismo e formas de Portugal em textos brasileiros) e mostra como escrever melhor. São cerca de 100 padrões por variante, cada um com exemplo e alternativa, e uma pontuação por 1000 palavras para medir o antes e o depois.
-
-### Instalar (uma linha)
-
-```bash
-uv tool install git+https://github.com/hvilleg-dev/Humanizador-IA
-```
-
-Com pipx: `pipx install git+https://github.com/hvilleg-dev/Humanizador-IA`. Sem instalar: `uvx --from git+https://github.com/hvilleg-dev/Humanizador-IA suena-humano check texto.md`.
-
-### Usar
-
-```bash
-suena-humano check texto.md                  # detecta sozinho espanhol ou português
-suena-humano check texto.md --lang pt-BR     # português do Brasil
-suena-humano check texto.md --format json    # para scripts e CI
-suena-humano check docs/*.md --max-score 20  # falha no CI se algum arquivo passar de 20
-suena-humano compare antes.md depois.md      # pontuação antes e depois
-suena-humano catalog --lang pt-BR            # ver o catálogo
-```
-
-Com um texto em português, a saída sai em português:
-
-```text
--:1:1: [média] pt-calque-gerundismo: «Vou estar enviando»
--:1:40: [forte] pt-chat-espero-que-ajude: «Espero que isso ajude»
--: 10 palavras, 2 ocorrências, pontuação 25.0 por 1000 palavras (dá para notar a IA) [pt-BR]
-```
-
-### Skill do Claude Code
-
-```text
-/plugin marketplace add hvilleg-dev/Humanizador-IA
-/plugin install suena-humano@humanizador-ia
-```
-
-Depois peça, por exemplo, "deixa este texto mais natural". A skill mede o texto, reescreve com o catálogo sem mudar os fatos e mostra a pontuação antes e depois.
-
-### O que faz e o que não faz
-
-| Faz | Não faz |
-| --- | --- |
-| Marca muletas, calques do inglês, formato de chatbot, gerundismo e formas de Portugal | Não reescreve sozinho: o linter aponta e sugere; quem reescreve é você ou a skill |
-| Dá uma pontuação por 1000 palavras para comparar antes e depois | Não diz se um texto foi escrito por IA: mede estilo, não autoria |
-| Roda 100% local, sem rede e sem telemetria | Não serve para enganar detectores nem para apresentar como seu um trabalho onde isso é proibido |
-| Ignora blocos de código, código em linha e URLs | Não revisa gramática nem ortografia em geral |
-| Explica cada padrão com exemplo e alternativa | Não é infalível: reporte os falsos positivos |
-
-### Pontuação
-
-Cada ocorrência pesa 1 (leve), 2 (média) ou 3 (forte). A pontuação é a soma dos pesos por 1000 palavras, com mínimo de 200 palavras para textos curtos. Faixas: abaixo de 8 "soa humano", abaixo de 20 "alguns tiques", abaixo de 40 "dá para notar a IA", e a partir de 40 "soa como IA".
-
-### Privacidade
-
-Nada sai da sua máquina: sem dependências em tempo de execução, sem chamadas de rede e sem telemetria.
-
-Quer contribuir com padrões do Brasil ou de Portugal? Veja [CONTRIBUTING.md](CONTRIBUTING.md).
-
----
-
-## Proyecto · Projeto
+## Proyecto
 
 - [Resumen ejecutivo](docs/resumen-ejecutivo.md) · [Roadmap](docs/roadmap.md) · [Contexto del portafolio](docs/contexto-portafolio.md)
-- [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [SECURITY](SECURITY.md)
-- Inspirado en la idea de los humanizadores para otros idiomas; el código y el catálogo de este repo son propios y no copian texto ni código de esos proyectos. / Inspirado na ideia dos humanizadores para outros idiomas; código e catálogo próprios.
+- [CHANGELOG](CHANGELOG.md) · [Cómo contribuir](CONTRIBUTING.md) · [Seguridad](SECURITY.md)
+- Inspirado en la idea de los humanizadores para otros idiomas; el código y el catálogo de este repo son propios y no copian texto ni código de esos proyectos.
 
-Licencia / Licença: [MIT](LICENSE).
+Licencia: [MIT](LICENSE).

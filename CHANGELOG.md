@@ -6,9 +6,11 @@ Todos los cambios notables. Formato basado en [Keep a Changelog](https://keepach
 
 ### Cambiado
 
-- El repositorio se llama ahora **Humanizador-IA** (antes `ai-humanizer-humanizador-ia`): enlaces, instalación y metadatos apuntan al nombre nuevo. El marketplace del plugin pasa a `humanizador-ia`. El comando y el paquete siguen llamándose `suena-humano`.
-- El proyecto pasa a español y portugués: README con el español primero y el portugués después, sin inglés; lo mismo en CONTRIBUTING, SECURITY y las plantillas de issue y PR.
-- La salida del linter sale en español o en portugués según el idioma del texto (antes mezclaba español e inglés). El campo `band` del JSON sigue el idioma del texto.
+- El repositorio se llama ahora **Humanizador-IA**: enlaces, instalación y metadatos apuntan al nombre nuevo. El marketplace del plugin pasa a `humanizador-ia`. El comando y el paquete siguen llamándose `suena-humano`.
+- Un README por idioma: `README.md` en español y `README.pt.md` en portugués, cada uno con un enlace al otro. Lo mismo con `CONTRIBUTING.md` y `CONTRIBUTING.pt.md`.
+- La categoría de calcos pasa a llamarse «anglicismo», y las explicaciones del catálogo ya no citan frases de otro idioma.
+- El proyecto es solo de español y portugués: README, CONTRIBUTING, SECURITY y plantillas de issue y PR en esos dos idiomas.
+- La salida del linter sale en español o en portugués según el idioma del texto. El campo `band` del JSON sigue el idioma del texto.
 
 ### Agregado
 

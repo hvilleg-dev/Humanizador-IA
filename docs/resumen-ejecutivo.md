@@ -2,9 +2,9 @@
 
 ## El problema
 
-El texto escrito con ayuda de IA tiene tics reconocibles: aperturas de relleno, conectores inflados, contrastes dramáticos ("no se trata de X, sino de Y"), viñetas con emoji, calcos del inglés y, en Latinoamérica, palabras de España que el modelo usa por defecto. Los lectores los notan y desconfían del mensaje.
+El texto escrito con ayuda de IA tiene tics reconocibles: aperturas de relleno, conectores inflados, contrastes dramáticos ("no se trata de X, sino de Y"), viñetas con emoji, anglicismos y, en Latinoamérica, palabras de España que el modelo usa por defecto. Los lectores los notan y desconfían del mensaje.
 
-Las herramientas abiertas más populares para "humanizar" texto trabajan en inglés o en chino. En español y portugués casi no hay alternativas abiertas, y ninguna distingue variantes como Perú, México, Colombia, Argentina o Brasil.
+Las herramientas abiertas más populares para "humanizar" texto trabajan en otros idiomas. En español y portugués casi no hay alternativas abiertas, y ninguna distingue variantes como Perú, México, Colombia, Argentina o Brasil.
 
 ## La solución
 

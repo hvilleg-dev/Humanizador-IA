@@ -81,7 +81,7 @@ Archivo generado con `suena-humano catalog --lang pt-BR`; no lo edites a mano.
 - **pt-conectivo-em-ultima-analise** (2): Calque frequente de 'ultimately'.
   - Ejemplo: Em última análise, a decisão é sua.
   - Mejor: No fim, quem decide é você.
-- **pt-conectivo-dito-isso** (2): Transição calcada de 'that said'.
+- **pt-conectivo-dito-isso** (2): Anglicismo de transição; em português basta 'mesmo assim'.
   - Ejemplo: Dito isso, o produto tem falhas.
   - Mejor: Mesmo assim, o produto tem falhas.
 - **pt-conectivo-nesse-sentido** (1): Conectivo coringa que não explica a relação entre as ideias.
@@ -110,7 +110,7 @@ Archivo generado con `suena-humano catalog --lang pt-BR`; no lo edites a mano.
 - **pt-vocab-fascinante-mundo** (2): Enfeite vazio antes do tema.
   - Ejemplo: Bem-vindo ao fascinante mundo da fotografia.
   - Mejor: Este guia é para quem está começando na fotografia.
-- **pt-vocab-tapecaria** (3): Calque de 'rich tapestry', muito típico de modelos.
+- **pt-vocab-tapecaria** (3): Anglicismo muito típico de modelos.
   - Ejemplo: A cidade é uma rica tapeçaria de culturas.
   - Mejor: Na cidade convivem japoneses, italianos e nordestinos.
 - **pt-vocab-papel-crucial** (2): Fórmula inchada; diga o que faz exatamente.
@@ -125,7 +125,7 @@ Archivo generado con `suena-humano catalog --lang pt-BR`; no lo edites a mano.
 - **pt-vocab-potencial** (3): Linguagem de autoajuda publicitária.
   - Ejemplo: Desbloqueie todo o seu potencial com este curso.
   - Mejor: Este curso ensina Python em oito semanas.
-- **pt-vocab-proximo-nivel** (2): Promessa vaga calcada do inglês.
+- **pt-vocab-proximo-nivel** (2): Promessa vaga; é um anglicismo.
   - Ejemplo: Leve seu negócio ao próximo nível.
   - Mejor: Conquiste seus primeiros cem clientes.
 - **pt-vocab-alavancar** (2): Jargão de marketing que substitui o verbo concreto.
@@ -146,19 +146,19 @@ Archivo generado con `suena-humano catalog --lang pt-BR`; no lo edites a mano.
 - **pt-vocab-holistico** (2): Jargão de consultoria que soa genérico.
   - Ejemplo: Oferecemos uma abordagem holística.
   - Mejor: Olhamos sua alimentação, seu sono e seus treinos.
-- **pt-vocab-navegar** (2): Calque de 'navigate the challenges'.
+- **pt-vocab-navegar** (2): Anglicismo: em português os desafios se enfrentam, não se navegam.
   - Ejemplo: Ajudamos você a navegar pelos desafios do mercado.
   - Mejor: Ajudamos você a vender quando o mercado está fraco.
 - **pt-vocab-no-coracao** (2): Metáfora de folheto.
   - Ejemplo: A inovação está no coração da nossa empresa.
   - Mejor: Lançamos dois produtos novos por ano.
-- **pt-vocab-testemunho** (3): Calque de 'is a testament to'.
+- **pt-vocab-testemunho** (3): Anglicismo: 'ser um testemunho de' quase nunca se diz assim em português.
   - Ejemplo: Este prédio é um testemunho da habilidade dos construtores.
   - Mejor: Este prédio continua de pé depois de três terremotos.
 - **pt-vocab-meticuloso** (1): Adjetivo favorito dos modelos; mostre o cuidado com um dado.
   - Ejemplo: Um trabalho meticuloso e detalhado.
   - Mejor: Conferimos as 400 notas uma a uma.
-- **pt-vocab-ressoar** (2): Calque de 'resonates with'.
+- **pt-vocab-ressoar** (2): Anglicismo: em português algo 'agrada' ou 'conecta', não 'ressoa'.
   - Ejemplo: Esta mensagem ressoa com os jovens.
   - Mejor: Os jovens gostaram da mensagem: compartilharam mil vezes.
 - **pt-vocab-ampla-gama** (1): Quantificador vago; dê o número ou dois exemplos.
@@ -193,7 +193,7 @@ Archivo generado con `suena-humano catalog --lang pt-BR`; no lo edites a mano.
 - **pt-estrutura-aqui-esta-o-segredo** (2): Suspense artificial antes do dado.
   - Ejemplo: Mas aqui está o pulo do gato: ninguém revisa.
   - Mejor: Ninguém revisa.
-- **pt-estrutura-e-aqui-que-entra** (2): Calque de 'this is where X comes in'.
+- **pt-estrutura-e-aqui-que-entra** (2): Anglicismo para apresentar uma solução.
   - Ejemplo: É aqui que entra a automação.
   - Mejor: A automação resolve exatamente isso.
 - **pt-estrutura-a-chave-esta** (1): Muleta para apresentar a ideia principal.
@@ -202,7 +202,7 @@ Archivo generado con `suena-humano catalog --lang pt-BR`; no lo edites a mano.
 - **pt-estrutura-pergunta-resposta** (2): Pergunta retórica que se responde sozinha na frase seguinte.
   - Ejemplo: O resultado? Vendas recordes.
   - Mejor: Vendemos o dobro de março.
-- **pt-estrutura-spoiler** (1): Recurso de rede social calcado do inglês.
+- **pt-estrutura-spoiler** (1): Recurso de rede social; é um anglicismo.
   - Ejemplo: Spoiler: não funcionou.
   - Mejor: Não funcionou.
 - **pt-estrutura-nao-e-coincidencia** (1): Dramatiza uma relação causal sem provar.
@@ -225,7 +225,7 @@ Archivo generado con `suena-humano catalog --lang pt-BR`; no lo edites a mano.
   - Mejor: Primeiro, abra o app.
 ## formato
 
-- **pt-formato-travessao-com-espacos** (2): Travessão usado como pausa dramática a cada frase, ao estilo do inglês gerado; prefira vírgula ou ponto.
+- **pt-formato-travessao-com-espacos** (2): Travessão usado como pausa dramática a cada frase, comum em texto gerado; prefira vírgula ou ponto.
   - Ejemplo: O plano é simples — e funciona.
   - Mejor: O plano é simples. E funciona.
 - **pt-formato-rotulo-em-negrito** (1): Rótulos em negrito em cada linha ('**Vantagem:**') fazem o texto parecer gerado.
@@ -234,51 +234,51 @@ Archivo generado con `suena-humano catalog --lang pt-BR`; no lo edites a mano.
 - **pt-formato-marcador-emoji** (2): Listas com emoji como marcador, muito típicas de texto gerado.
   - Ejemplo: 🚀 Lance sua loja em um dia
   - Mejor: - Lance sua loja em um dia
-- **pt-formato-titulo-em-maiusculas** (1): Títulos Com Cada Palavra Em Maiúscula seguem a norma inglesa.
+- **pt-formato-titulo-em-maiusculas** (1): Títulos Com Cada Palavra Em Maiúscula: em português só a primeira palavra e os nomes próprios levam maiúscula.
   - Ejemplo: ## Como Melhorar Sua Produtividade
   - Mejor: ## Como melhorar sua produtividade
 - **pt-formato-exclamacoes-duplas** (1): Entusiasmo forçado.
   - Ejemplo: Não perca!!
   - Mejor: Não perca!
-## calque do inglês
+## anglicismo
 
-- **pt-calque-sinta-se-livre** (3): Calque literal de 'feel free to'.
+- **pt-calque-sinta-se-livre** (3): Anglicismo literal; em português basta 'pode'.
   - Ejemplo: Sinta-se livre para compartilhar.
   - Mejor: Pode compartilhar à vontade.
-- **pt-calque-seja-voce** (2): Calque de 'whether you are...'.
+- **pt-calque-seja-voce** (2): Anglicismo; em português se reformula.
   - Ejemplo: Seja você iniciante ou experiente, este guia é para você.
   - Mejor: Este guia serve para quem começa e para quem já tem experiência.
-- **pt-calque-no-final-do-dia** (2): Calque de 'at the end of the day' (quando não fala do dia).
+- **pt-calque-no-final-do-dia** (2): Anglicismo quando não fala do dia; em português: 'no fim das contas'.
   - Ejemplo: No final do dia, o que importa é o cliente.
   - Mejor: No fim das contas, o que importa é o cliente.
-- **pt-calque-aplicar-para** (2): Calque de 'apply for'; em português: 'candidatar-se a'.
+- **pt-calque-aplicar-para** (2): Anglicismo; em português: 'candidatar-se a'.
   - Ejemplo: Quero aplicar para uma vaga em São Paulo.
   - Mejor: Quero me candidatar a uma vaga em São Paulo.
-- **pt-calque-tomar-vantagem** (2): Calque de 'take advantage of'; em português: 'aproveitar'.
+- **pt-calque-tomar-vantagem** (2): Anglicismo; em português: 'aproveitar'.
   - Ejemplo: Tome vantagem desta oferta.
   - Mejor: Aproveite esta oferta.
-- **pt-calque-interessantemente** (2): Advérbio de opinião calcado do inglês ('Interestingly,').
+- **pt-calque-interessantemente** (2): Advérbio de opinião que é um anglicismo; em português: 'o curioso é que'.
   - Ejemplo: Interessantemente, ninguém reclamou.
   - Mejor: O curioso é que ninguém reclamou.
 - **pt-calque-a-nivel-de** (1): Muleta burocrática; a norma prefere 'em nível de' ou só 'em'.
   - Ejemplo: A nível de vendas, foi um bom mês.
   - Mejor: Em vendas, foi um bom mês.
-- **pt-calque-em-termos-de** (1): Calque de 'in terms of'.
+- **pt-calque-em-termos-de** (1): Anglicismo; quase sempre sobra.
   - Ejemplo: Em termos de preço, é a melhor.
   - Mejor: É a mais barata.
 - **pt-calque-permite-que-os-usuarios** (1): Estrutura de ficha de produto traduzida.
   - Ejemplo: O app permite que os usuários criem listas.
   - Mejor: Com o app você cria listas.
-- **pt-calque-certifique-se** (1): Calque frequente de 'make sure to'; às vezes basta o imperativo.
+- **pt-calque-certifique-se** (1): Anglicismo frequente; às vezes basta o imperativo.
   - Ejemplo: Certifique-se de salvar as alterações.
   - Mejor: Salve as alterações.
-- **pt-calque-passiva** (1): Passiva com 'ser' calcada do inglês; prefira a ativa.
+- **pt-calque-passiva** (1): Passiva com 'ser', um anglicismo; prefira a ativa.
   - Ejemplo: O sistema foi desenvolvido por nossa equipe.
   - Mejor: Nossa equipe desenvolveu o sistema.
 - **pt-calque-eventualmente** (1): Em português 'eventualmente' é 'de vez em quando', não 'no fim'.
   - Ejemplo: Eventualmente, todos vamos migrar para a nuvem.
   - Mejor: Mais cedo ou mais tarde, todos vamos migrar para a nuvem.
-- **pt-calque-gerundismo** (2): Gerundismo ('vou estar enviando'), calque de 'will be sending'.
+- **pt-calque-gerundismo** (2): Gerundismo ('vou estar enviando'), um anglicismo.
   - Ejemplo: Vou estar enviando o relatório amanhã.
   - Mejor: Envio o relatório amanhã.
 ## variante

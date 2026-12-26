@@ -3,7 +3,7 @@
 Este repositorio es el número 1 de un plan de diez herramientas pequeñas y abiertas que se construyen en tres olas. Todas comparten las mismas reglas para que se vean como una familia y sea fácil contribuir:
 
 - Licencia MIT, código propio y ninguna dependencia GPL o AGPL.
-- README en español e inglés, con instalación en una línea y una tabla de qué hace y qué no hace.
+- README en español y portugués, con instalación en una línea y una tabla de qué hace y qué no hace.
 - Privacidad por defecto: nada sale de la máquina del usuario y no hay telemetría.
 - Escaneo de secretos, tests y lint en CI con GitHub Actions.
 - CONTRIBUTING corto y plantillas de issue para falsos positivos y aportes por país.

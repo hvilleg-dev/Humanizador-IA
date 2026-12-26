@@ -12,7 +12,7 @@ license = "MIT"
 license-files = ["LICENSE"]
 authors = [{ name = "hvilleg-dev" }]
 keywords = [
-  "humanizador-ia", "humanizador", "humanizer", "español", "português",
+  "humanizador-ia", "humanizador", "español", "português",
   "linter", "estilo", "escritura", "claude-code", "llm",
 ]
 classifiers = [

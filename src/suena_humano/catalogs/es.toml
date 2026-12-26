@@ -213,7 +213,7 @@ id = "es-conector-dicho-esto"
 category = "conector"
 severity = 2
 pattern = '''\bdicho (esto|eso|lo anterior),'''
-why = "Transición calcada de 'that said'."
+why = "Anglicismo de transición; en español basta 'aun así'."
 example = "Dicho esto, el producto tiene fallas."
 better = "Aun así, el producto tiene fallas."
 
@@ -313,7 +313,7 @@ id = "es-vocab-tapiz"
 category = "vocabulario inflado"
 severity = 3
 pattern = '''\b(rico|vibrante|complejo) tapiz\b|\btapiz (rico|vibrante|de)\b'''
-why = "Calco de 'rich tapestry', muy característico de modelos."
+why = "Anglicismo muy característico de los modelos."
 example = "La ciudad es un rico tapiz de culturas."
 better = "En la ciudad conviven quechuas, chinos y afroperuanos."
 
@@ -358,7 +358,7 @@ id = "es-vocab-siguiente-nivel"
 category = "vocabulario inflado"
 severity = 2
 pattern = '''\b(al|a un) (siguiente|próximo|otro) nivel\b'''
-why = "Promesa vaga calcada del inglés."
+why = "Promesa vaga; es un anglicismo."
 example = "Lleva tu negocio al siguiente nivel."
 better = "Consigue tus primeros cien clientes."
 
@@ -394,7 +394,7 @@ id = "es-vocab-cambio-de-juego"
 category = "vocabulario inflado"
 severity = 3
 pattern = '''\b(un )?cambi(o|a|ador) (de|el) (juego|reglas del juego)\b|\bcambio de paradigma\b'''
-why = "Calco de 'game changer' y cliché de consultoría."
+why = "Anglicismo y cliché de consultoría."
 example = "Esta herramienta es un cambio de juego."
 better = "Esta herramienta te ahorra una hora diaria."
 
@@ -412,7 +412,7 @@ id = "es-vocab-navegar"
 category = "vocabulario inflado"
 severity = 2
 pattern = '''\bnaveg(ar|a|amos|ando) (por )?(los|las|el|la|este|estos) (desafíos|retos|complejidades|incertidumbre|aguas|complejo)'''
-why = "Calco de 'navigate the challenges'."
+why = "Anglicismo: en español los desafíos se enfrentan, no se navegan."
 example = "Te ayudamos a navegar los desafíos del mercado."
 better = "Te ayudamos a vender cuando el mercado está flojo."
 
@@ -430,7 +430,7 @@ id = "es-vocab-testimonio"
 category = "vocabulario inflado"
 severity = 3
 pattern = '''\bes (un|una) (claro |verdadero )?(testimonio|testamento|prueba viviente) de\b'''
-why = "Calco de 'is a testament to'."
+why = "Anglicismo: 'ser testimonio de' casi nunca se dice así en español."
 example = "Este edificio es un testimonio de la habilidad de sus constructores."
 better = "Este edificio sigue en pie tras tres terremotos."
 
@@ -448,7 +448,7 @@ id = "es-vocab-resonar"
 category = "vocabulario inflado"
 severity = 2
 pattern = '''\bresuen(a|an|e|en) (con|en|profundamente)\b'''
-why = "Calco de 'resonates with'."
+why = "Anglicismo: en español algo 'gusta' o 'conecta', no 'resuena'."
 example = "Este mensaje resuena con los jóvenes."
 better = "A los jóvenes les gustó este mensaje: lo compartieron mil veces."
 
@@ -557,7 +557,7 @@ id = "es-estructura-aqui-entra-en-juego"
 category = "estructura"
 severity = 2
 pattern = '''\b(aquí|acá|ahí) es donde (entra|entran) (en juego)?'''
-why = "Calco de 'this is where X comes in'."
+why = "Anglicismo para presentar una solución."
 example = "Aquí es donde entra en juego la automatización."
 better = "La automatización resuelve justo eso."
 
@@ -584,7 +584,7 @@ id = "es-estructura-spoiler"
 category = "estructura"
 severity = 1
 pattern = '''\bspoiler:'''
-why = "Recurso de redes calcado del inglés."
+why = "Recurso de redes; es un anglicismo."
 example = "Spoiler: no funcionó."
 better = "No funcionó."
 
@@ -639,7 +639,7 @@ id = "es-formato-raya-con-espacios"
 category = "formato"
 severity = 2
 pattern = ''' — '''
-why = "Raya con espacios a ambos lados, al estilo inglés. En español el inciso va pegado: 'texto —inciso— texto'; mejor aún, usa comas."
+why = "Raya con espacios a ambos lados, ajena a la norma del español. En español el inciso va pegado: 'texto —inciso— texto'; mejor aún, usa comas."
 example = "El plan es simple — y funciona."
 better = "El plan es simple, y funciona."
 
@@ -667,7 +667,7 @@ category = "formato"
 severity = 1
 case_sensitive = true
 pattern = '''(?m)^#{1,6} (\w+ )*[A-ZÁÉÍÓÚÑ]\w+ [A-ZÁÉÍÓÚÑ]\w+ [A-ZÁÉÍÓÚÑ]\w+'''
-why = "Títulos con Cada Palabra En Mayúscula siguen la norma inglesa, no la española."
+why = "Títulos con Cada Palabra En Mayúscula: en español solo va mayúscula la primera palabra y los nombres propios."
 example = "## Cómo Mejorar Tu Productividad"
 better = "## Cómo mejorar tu productividad"
 
@@ -680,82 +680,82 @@ why = "Entusiasmo forzado."
 example = "¡No te lo pierdas!!"
 better = "¡No te lo pierdas!"
 
-# ------------------------------------------------------------ calcos del inglés
+# ------------------------------------------------------------ anglicismos
 [[patterns]]
 id = "es-calco-sientete-libre"
-category = "calco del inglés"
+category = "anglicismo"
 severity = 3
 pattern = '''\bsi[ée]nte(te|se|nse) libre(s)? de\b'''
-why = "Calco literal de 'feel free to'."
+why = "Anglicismo literal; en español basta 'puedes'."
 example = "Siéntete libre de compartir este artículo."
 better = "Puedes compartir este artículo."
 
 [[patterns]]
 id = "es-calco-ya-sea-que"
-category = "calco del inglés"
+category = "anglicismo"
 severity = 2
 pattern = '''\bya sea que\b'''
-why = "Calco de 'whether you...'."
+why = "Anglicismo; en español se usa 'tanto si... como si...' o se reformula."
 example = "Ya sea que estés empezando o seas experto, esta guía es para ti."
 better = "Esta guía sirve si empiezas y también si ya tienes experiencia."
 
 [[patterns]]
 id = "es-calco-al-final-del-dia"
-category = "calco del inglés"
+category = "anglicismo"
 severity = 2
 pattern = '''\bal final del día,'''
-why = "Calco de 'at the end of the day' (cuando no habla del día)."
+why = "Anglicismo cuando no habla del día; en español: 'al final'."
 example = "Al final del día, lo que importa es el cliente."
 better = "Al final, lo que importa es el cliente."
 
 [[patterns]]
 id = "es-calco-hacer-sentido"
-category = "calco del inglés"
+category = "anglicismo"
 severity = 2
 pattern = '''\b(hace|hacen|hizo|hacer) sentido\b'''
-why = "Calco de 'make sense'; en español: 'tener sentido'."
+why = "Anglicismo; en español: 'tener sentido'."
 example = "Esto hace sentido para nosotros."
 better = "Esto tiene sentido para nosotros."
 
 [[patterns]]
 id = "es-calco-aplicar-para"
-category = "calco del inglés"
+category = "anglicismo"
 severity = 2
 pattern = '''\baplic(ar|a|o|é|aste|ó|amos|an|aron) (para|a) (un|una|el|la|este|esta) (trabajo|empleo|puesto|beca|vacante|visa)\b'''
-why = "Calco de 'apply for'; mejor 'postular a' o 'solicitar'."
+why = "Anglicismo; mejor 'postular a' o 'solicitar'."
 example = "Quiero aplicar para un trabajo en Lima."
 better = "Quiero postular a un trabajo en Lima."
 
 [[patterns]]
 id = "es-calco-tomar-ventaja"
-category = "calco del inglés"
+category = "anglicismo"
 severity = 2
 pattern = '''\btom(ar|a|e|en|ó|aron) ventaja de\b'''
-why = "Calco de 'take advantage of'; mejor 'aprovechar'."
+why = "Anglicismo; mejor 'aprovechar'."
 example = "Toma ventaja de esta oferta."
 better = "Aprovecha esta oferta."
 
 [[patterns]]
 id = "es-calco-en-orden-de"
-category = "calco del inglés"
+category = "anglicismo"
 severity = 2
 pattern = '''\ben orden (de|a) (\w+(ar|er|ir))\b'''
-why = "Calco de 'in order to'; en español: 'para'."
+why = "Anglicismo; en español: 'para'."
 example = "Lo hicimos en orden de mejorar el servicio."
 better = "Lo hicimos para mejorar el servicio."
 
 [[patterns]]
 id = "es-calco-interesantemente"
-category = "calco del inglés"
+category = "anglicismo"
 severity = 2
 pattern = '''\b(interesantemente|notablemente|honestamente),'''
-why = "Adverbio de opinión calcado del inglés ('Interestingly,')."
+why = "Adverbio de opinión que es un anglicismo; en español: 'lo curioso es que'."
 example = "Interesantemente, nadie se quejó."
 better = "Lo curioso es que nadie se quejó."
 
 [[patterns]]
 id = "es-calco-a-nivel-de"
-category = "calco del inglés"
+category = "anglicismo"
 severity = 1
 pattern = '''\ba nivel (de|del)\b'''
 why = "Muletilla burocrática; casi siempre sobra o basta 'en'."
@@ -764,16 +764,16 @@ better = "En ventas fue un buen mes."
 
 [[patterns]]
 id = "es-calco-en-terminos-de"
-category = "calco del inglés"
+category = "anglicismo"
 severity = 1
 pattern = '''\ben términos de\b'''
-why = "Calco de 'in terms of'."
+why = "Anglicismo; casi siempre sobra."
 example = "En términos de precio, es la mejor."
 better = "Es la más barata."
 
 [[patterns]]
 id = "es-calco-permite-a-los-usuarios"
-category = "calco del inglés"
+category = "anglicismo"
 severity = 1
 pattern = '''\bpermit(e|en|irá|irán) a (los|las|sus) (usuarios|clientes|equipos|personas) \w+(ar|er|ir)\b'''
 why = "Estructura de ficha de producto traducida."
@@ -782,25 +782,25 @@ better = "Con la app creas listas."
 
 [[patterns]]
 id = "es-calco-asegurate-de"
-category = "calco del inglés"
+category = "anglicismo"
 severity = 1
 pattern = '''\b(asegúrate|asegúrese|asegúrense) de\b'''
-why = "Calco frecuente de 'make sure to'; a veces basta el imperativo."
+why = "Anglicismo frecuente; a veces basta el imperativo."
 example = "Asegúrate de guardar los cambios."
 better = "Guarda los cambios."
 
 [[patterns]]
 id = "es-calco-pasiva"
-category = "calco del inglés"
+category = "anglicismo"
 severity = 1
 pattern = '''\b(es|fue|son|fueron|será|serán) (utilizad|realizad|implementad|desarrollad|diseñad)(o|a|os|as) por\b'''
-why = "Pasiva con 'ser' calcada del inglés; el español prefiere la activa."
+why = "Pasiva con 'ser', un anglicismo; el español prefiere la activa."
 example = "El sistema fue desarrollado por nuestro equipo."
 better = "Nuestro equipo desarrolló el sistema."
 
 [[patterns]]
 id = "es-calco-eventualmente"
-category = "calco del inglés"
+category = "anglicismo"
 severity = 1
 pattern = '''\beventualmente,'''
 why = "En español 'eventualmente' es 'quizá, ocasionalmente', no 'al final'."

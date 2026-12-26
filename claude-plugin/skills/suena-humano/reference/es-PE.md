@@ -75,7 +75,7 @@ Archivo generado con `suena-humano catalog --lang es-PE`; no lo edites a mano.
 - **es-conector-en-ultima-instancia** (2): Calco frecuente de 'ultimately'.
   - Ejemplo: En última instancia, la decisión es tuya.
   - Mejor: Al final, decides tú.
-- **es-conector-dicho-esto** (2): Transición calcada de 'that said'.
+- **es-conector-dicho-esto** (2): Anglicismo de transición; en español basta 'aun así'.
   - Ejemplo: Dicho esto, el producto tiene fallas.
   - Mejor: Aun así, el producto tiene fallas.
 - **es-conector-teniendo-en-cuenta** (1): Transición larga que rara vez hace falta.
@@ -110,7 +110,7 @@ Archivo generado con `suena-humano catalog --lang es-PE`; no lo edites a mano.
 - **es-vocab-fascinante-mundo** (2): Adorno vacío antes del tema.
   - Ejemplo: Bienvenido al fascinante mundo de la fotografía.
   - Mejor: Esta guía es para quien empieza en fotografía.
-- **es-vocab-tapiz** (3): Calco de 'rich tapestry', muy característico de modelos.
+- **es-vocab-tapiz** (3): Anglicismo muy característico de los modelos.
   - Ejemplo: La ciudad es un rico tapiz de culturas.
   - Mejor: En la ciudad conviven quechuas, chinos y afroperuanos.
 - **es-vocab-papel-crucial** (2): Fórmula hinchada; di qué hace exactamente.
@@ -125,7 +125,7 @@ Archivo generado con `suena-humano catalog --lang es-PE`; no lo edites a mano.
 - **es-vocab-potencial** (3): Lenguaje de autoayuda publicitaria.
   - Ejemplo: Desbloquea todo tu potencial con este curso.
   - Mejor: Este curso te enseña a programar en Python en ocho semanas.
-- **es-vocab-siguiente-nivel** (2): Promesa vaga calcada del inglés.
+- **es-vocab-siguiente-nivel** (2): Promesa vaga; es un anglicismo.
   - Ejemplo: Lleva tu negocio al siguiente nivel.
   - Mejor: Consigue tus primeros cien clientes.
 - **es-vocab-revolucionar** (2): Exageración que el lector ya no cree.
@@ -137,25 +137,25 @@ Archivo generado con `suena-humano catalog --lang es-PE`; no lo edites a mano.
 - **es-vocab-vanguardia** (1): Adjetivo de folleto; nombra la característica concreta.
   - Ejemplo: Usamos tecnología de vanguardia.
   - Mejor: Usamos sensores que miden cada 5 segundos.
-- **es-vocab-cambio-de-juego** (3): Calco de 'game changer' y cliché de consultoría.
+- **es-vocab-cambio-de-juego** (3): Anglicismo y cliché de consultoría.
   - Ejemplo: Esta herramienta es un cambio de juego.
   - Mejor: Esta herramienta te ahorra una hora diaria.
 - **es-vocab-holistico** (2): Jerga de consultoría que suena genérica.
   - Ejemplo: Ofrecemos un enfoque holístico.
   - Mejor: Revisamos tu alimentación, tu sueño y tu ejercicio.
-- **es-vocab-navegar** (2): Calco de 'navigate the challenges'.
+- **es-vocab-navegar** (2): Anglicismo: en español los desafíos se enfrentan, no se navegan.
   - Ejemplo: Te ayudamos a navegar los desafíos del mercado.
   - Mejor: Te ayudamos a vender cuando el mercado está flojo.
 - **es-vocab-en-el-corazon** (2): Metáfora de folleto (muy usada fuera de la geografía).
   - Ejemplo: La innovación está en el corazón de nuestra empresa.
   - Mejor: Cada año lanzamos dos productos nuevos.
-- **es-vocab-testimonio** (3): Calco de 'is a testament to'.
+- **es-vocab-testimonio** (3): Anglicismo: 'ser testimonio de' casi nunca se dice así en español.
   - Ejemplo: Este edificio es un testimonio de la habilidad de sus constructores.
   - Mejor: Este edificio sigue en pie tras tres terremotos.
 - **es-vocab-meticuloso** (1): Adjetivo favorito de los modelos; muestra el cuidado con un dato.
   - Ejemplo: Un trabajo meticuloso y detallado.
   - Mejor: Revisamos las 400 facturas una por una.
-- **es-vocab-resonar** (2): Calco de 'resonates with'.
+- **es-vocab-resonar** (2): Anglicismo: en español algo 'gusta' o 'conecta', no 'resuena'.
   - Ejemplo: Este mensaje resuena con los jóvenes.
   - Mejor: A los jóvenes les gustó este mensaje: lo compartieron mil veces.
 - **es-vocab-amplia-gama** (1): Cuantificador vago; da el número o dos ejemplos.
@@ -193,7 +193,7 @@ Archivo generado con `suena-humano catalog --lang es-PE`; no lo edites a mano.
 - **es-estructura-aqui-esta-el-truco** (2): Suspenso artificial antes del dato.
   - Ejemplo: Pero aquí está el truco: nadie lo revisa.
   - Mejor: Nadie lo revisa.
-- **es-estructura-aqui-entra-en-juego** (2): Calco de 'this is where X comes in'.
+- **es-estructura-aqui-entra-en-juego** (2): Anglicismo para presentar una solución.
   - Ejemplo: Aquí es donde entra en juego la automatización.
   - Mejor: La automatización resuelve justo eso.
 - **es-estructura-la-clave-esta** (1): Muletilla para presentar la idea principal.
@@ -202,7 +202,7 @@ Archivo generado con `suena-humano catalog --lang es-PE`; no lo edites a mano.
 - **es-estructura-pregunta-respuesta** (2): Pregunta retórica que se contesta sola en la frase siguiente.
   - Ejemplo: ¿El resultado? Ventas récord.
   - Mejor: Vendimos el doble que en marzo.
-- **es-estructura-spoiler** (1): Recurso de redes calcado del inglés.
+- **es-estructura-spoiler** (1): Recurso de redes; es un anglicismo.
   - Ejemplo: Spoiler: no funcionó.
   - Mejor: No funcionó.
 - **es-estructura-no-es-casualidad** (1): Dramatiza una relación causal sin probarla.
@@ -222,7 +222,7 @@ Archivo generado con `suena-humano catalog --lang es-PE`; no lo edites a mano.
   - Mejor: Caminar veinte minutos baja el estrés.
 ## formato
 
-- **es-formato-raya-con-espacios** (2): Raya con espacios a ambos lados, al estilo inglés. En español el inciso va pegado: 'texto —inciso— texto'; mejor aún, usa comas.
+- **es-formato-raya-con-espacios** (2): Raya con espacios a ambos lados, ajena a la norma del español. En español el inciso va pegado: 'texto —inciso— texto'; mejor aún, usa comas.
   - Ejemplo: El plan es simple — y funciona.
   - Mejor: El plan es simple, y funciona.
 - **es-formato-etiqueta-en-negrita** (1): Etiquetas en negrita en cada línea ('**Ventaja:**') hacen que el texto parezca generado.
@@ -231,51 +231,51 @@ Archivo generado con `suena-humano catalog --lang es-PE`; no lo edites a mano.
 - **es-formato-viñeta-emoji** (2): Listas con emoji como viñeta, muy típicas de texto generado.
   - Ejemplo: 🚀 Lanza tu tienda en un día
   - Mejor: - Lanza tu tienda en un día
-- **es-formato-titulo-en-mayusculas** (1): Títulos con Cada Palabra En Mayúscula siguen la norma inglesa, no la española.
+- **es-formato-titulo-en-mayusculas** (1): Títulos con Cada Palabra En Mayúscula: en español solo va mayúscula la primera palabra y los nombres propios.
   - Ejemplo: ## Cómo Mejorar Tu Productividad
   - Mejor: ## Cómo mejorar tu productividad
 - **es-formato-exclamaciones-dobles** (1): Entusiasmo forzado.
   - Ejemplo: ¡No te lo pierdas!!
   - Mejor: ¡No te lo pierdas!
-## calco del inglés
+## anglicismo
 
-- **es-calco-sientete-libre** (3): Calco literal de 'feel free to'.
+- **es-calco-sientete-libre** (3): Anglicismo literal; en español basta 'puedes'.
   - Ejemplo: Siéntete libre de compartir este artículo.
   - Mejor: Puedes compartir este artículo.
-- **es-calco-ya-sea-que** (2): Calco de 'whether you...'.
+- **es-calco-ya-sea-que** (2): Anglicismo; en español se usa 'tanto si... como si...' o se reformula.
   - Ejemplo: Ya sea que estés empezando o seas experto, esta guía es para ti.
   - Mejor: Esta guía sirve si empiezas y también si ya tienes experiencia.
-- **es-calco-al-final-del-dia** (2): Calco de 'at the end of the day' (cuando no habla del día).
+- **es-calco-al-final-del-dia** (2): Anglicismo cuando no habla del día; en español: 'al final'.
   - Ejemplo: Al final del día, lo que importa es el cliente.
   - Mejor: Al final, lo que importa es el cliente.
-- **es-calco-hacer-sentido** (2): Calco de 'make sense'; en español: 'tener sentido'.
+- **es-calco-hacer-sentido** (2): Anglicismo; en español: 'tener sentido'.
   - Ejemplo: Esto hace sentido para nosotros.
   - Mejor: Esto tiene sentido para nosotros.
-- **es-calco-aplicar-para** (2): Calco de 'apply for'; mejor 'postular a' o 'solicitar'.
+- **es-calco-aplicar-para** (2): Anglicismo; mejor 'postular a' o 'solicitar'.
   - Ejemplo: Quiero aplicar para un trabajo en Lima.
   - Mejor: Quiero postular a un trabajo en Lima.
-- **es-calco-tomar-ventaja** (2): Calco de 'take advantage of'; mejor 'aprovechar'.
+- **es-calco-tomar-ventaja** (2): Anglicismo; mejor 'aprovechar'.
   - Ejemplo: Toma ventaja de esta oferta.
   - Mejor: Aprovecha esta oferta.
-- **es-calco-en-orden-de** (2): Calco de 'in order to'; en español: 'para'.
+- **es-calco-en-orden-de** (2): Anglicismo; en español: 'para'.
   - Ejemplo: Lo hicimos en orden de mejorar el servicio.
   - Mejor: Lo hicimos para mejorar el servicio.
-- **es-calco-interesantemente** (2): Adverbio de opinión calcado del inglés ('Interestingly,').
+- **es-calco-interesantemente** (2): Adverbio de opinión que es un anglicismo; en español: 'lo curioso es que'.
   - Ejemplo: Interesantemente, nadie se quejó.
   - Mejor: Lo curioso es que nadie se quejó.
 - **es-calco-a-nivel-de** (1): Muletilla burocrática; casi siempre sobra o basta 'en'.
   - Ejemplo: A nivel de ventas, fue un buen mes.
   - Mejor: En ventas fue un buen mes.
-- **es-calco-en-terminos-de** (1): Calco de 'in terms of'.
+- **es-calco-en-terminos-de** (1): Anglicismo; casi siempre sobra.
   - Ejemplo: En términos de precio, es la mejor.
   - Mejor: Es la más barata.
 - **es-calco-permite-a-los-usuarios** (1): Estructura de ficha de producto traducida.
   - Ejemplo: La app permite a los usuarios crear listas.
   - Mejor: Con la app creas listas.
-- **es-calco-asegurate-de** (1): Calco frecuente de 'make sure to'; a veces basta el imperativo.
+- **es-calco-asegurate-de** (1): Anglicismo frecuente; a veces basta el imperativo.
   - Ejemplo: Asegúrate de guardar los cambios.
   - Mejor: Guarda los cambios.
-- **es-calco-pasiva** (1): Pasiva con 'ser' calcada del inglés; el español prefiere la activa.
+- **es-calco-pasiva** (1): Pasiva con 'ser', un anglicismo; el español prefiere la activa.
   - Ejemplo: El sistema fue desarrollado por nuestro equipo.
   - Mejor: Nuestro equipo desarrolló el sistema.
 - **es-calco-eventualmente** (1): En español 'eventualmente' es 'quizá, ocasionalmente', no 'al final'.
