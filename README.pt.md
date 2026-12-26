@@ -9,7 +9,7 @@ Humanizador IA é um humanizador de IA de código aberto para espanhol e portugu
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)
 ![es-PE · es-MX · es-CO · es-AR · pt-BR](https://img.shields.io/badge/variantes-es--PE%20%C2%B7%20es--MX%20%C2%B7%20es--CO%20%C2%B7%20es--AR%20%C2%B7%20pt--BR-orange)
 
-![Demo: suena-humano pontua um texto antes e depois](docs/demo.gif)
+![Demonstração do Humanizador IA: pontuação de um texto antes e depois](docs/demo.pt.gif)
 
 `suena-humano` detecta os tiques que denunciam um texto gerado por IA ("No mundo atual…", "Vale destacar que…", "Vamos mergulhar…", "O resultado?", travessões dramáticos, marcadores com emoji, anglicismos, gerundismo e formas de Portugal em textos brasileiros) e mostra como escrever melhor. São cerca de 100 padrões por variante, cada um com exemplo e alternativa, e uma pontuação por 1000 palavras para medir o antes e o depois.
 

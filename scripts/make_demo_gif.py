@@ -1,7 +1,7 @@
-"""Genera docs/demo.gif a partir de una sesión de terminal guionizada.
+"""Genera los GIF de demo (docs/demo.gif en español y docs/demo.pt.gif en portugués).
 
 Corre el CLI de verdad sobre examples/ y dibuja la salida cuadro por cuadro,
-así el GIF siempre coincide con lo que hace la versión actual.
+así cada GIF siempre coincide con lo que hace la versión actual.
 
 Uso (Pillow solo hace falta para este script, no es dependencia del paquete):
     uv run --with pillow python scripts/make_demo_gif.py
@@ -17,7 +17,27 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "docs" / "demo.gif"
+TITLE = "Humanizador IA"
+
+# Textos de cada versión del GIF.
+SCENES = {
+    "es": {
+        "out": ROOT / "docs" / "demo.gif",
+        "before": "examples/antes.md",
+        "after": "examples/despues.md",
+        "step1": ["# 1. Puntúa un texto que suena a IA"],
+        "step2": ["# 2. La versión reescrita, a mano o con la skill de Claude Code"],
+        "step3": ["# 3. Antes y después"],
+    },
+    "pt": {
+        "out": ROOT / "docs" / "demo.pt.gif",
+        "before": "examples/antes.pt.md",
+        "after": "examples/depois.pt.md",
+        "step1": ["# 1. Pontua um texto que soa como IA"],
+        "step2": ["# 2. A versão reescrita, à mão ou com a skill do Claude Code"],
+        "step3": ["# 3. Antes e depois"],
+    },
+}
 
 FONT_PATHS = [
     "/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf",
@@ -26,7 +46,7 @@ FONT_PATHS = [
 ]
 FALLBACK_PATHS = ["/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"]
 FONT_SIZE = 15
-COLS, ROWS = 108, 22
+COLS, ROWS = 120, 22
 PAD = 18
 
 BG = (30, 30, 46)
@@ -63,12 +83,12 @@ def colorize(line: str) -> list[tuple[str, tuple[int, int, int]]]:
     """Parte una línea de salida en tramos con color."""
     if line.startswith("$ "):
         return [("$ ", GREEN), (line[2:], FG)]
-    m = re.match(r"^(\S+?:\d+:\d+: )\[(fuerte|media|leve)\] (\S+: )(.*)$", line)
+    m = re.match(r"^(\S+?:\d+:\d+: )\[(fuerte|forte|media|média|leve)\] (\S+: )(.*)$", line)
     if m:
-        color = {"fuerte": RED, "media": YELLOW, "leve": BLUE}[m.group(2)]
+        color = {"fuerte": RED, "forte": RED, "media": YELLOW, "média": YELLOW, "leve": BLUE}[m.group(2)]
         return [(m.group(1), DIM), (f"[{m.group(2)}] ", color), (m.group(3), MAUVE), (m.group(4), FG)]
-    if "por 1000 palabras" in line:
-        color = GREEN if "suena humano" in line else RED
+    if "por 1000 palabras" in line or "por 1000 palavras" in line:
+        color = GREEN if ("suena humano" in line or "soa humano" in line) else RED
         return [(line, color)]
     if line.startswith(("cambio", "mudança", "  queda", "  resta")):
         return [(line, GREEN)]
@@ -83,7 +103,7 @@ def frame(lines: list[str], cursor: bool = False) -> Image.Image:
     # Barra de ventana
     for i, c in enumerate([(243, 139, 168), (249, 226, 175), (166, 227, 161)]):
         d.ellipse((PAD + i * 20, 10, PAD + i * 20 + 12, 22), fill=c)
-    d.text((W // 2, 16), "suena-humano", font=FONT, fill=DIM, anchor="mm")
+    d.text((W // 2, 16), TITLE, font=FONT, fill=DIM, anchor="mm")
     y0 = PAD + 28
     visible = lines[-ROWS:]
     for row, line in enumerate(visible):
@@ -104,7 +124,7 @@ def frame(lines: list[str], cursor: bool = False) -> Image.Image:
     return img
 
 
-def build() -> tuple[list[Image.Image], list[int]]:
+def build(scene: dict) -> tuple[list[Image.Image], list[int]]:
     frames: list[Image.Image] = []
     durations: list[int] = []
 
@@ -125,43 +145,47 @@ def build() -> tuple[list[Image.Image], list[int]]:
         add([*screen, "$ "], hold, cursor=True)
         return screen
 
-    intro = ["# 1. Puntúa un texto que suena a IA / Pontua um texto que soa como IA"]
+    before, after = scene["before"], scene["after"]
+    intro = scene["step1"]
     add([*intro, "$ "], 1200, cursor=True)
-    s = type_cmd(intro, "suena-humano check examples/antes.md -q")
-    show_output(s, run("check", "examples/antes.md", "-q"), 3200)
+    s = type_cmd(intro, f"suena-humano check {before} -q")
+    show_output(s, run("check", before, "-q"), 3200)
 
-    intro = [
-        "# 2. La versión reescrita, a mano o con la skill de Claude Code",
-        "#    A versão reescrita, à mão ou com a skill do Claude Code",
-    ]
+    intro = scene["step2"]
     add([*intro, "$ "], 900, cursor=True)
-    s = type_cmd(intro, "cat examples/despues.md")
-    text = (ROOT / "examples" / "despues.md").read_text(encoding="utf-8").rstrip("\n").splitlines()
+    s = type_cmd(intro, f"cat {after}")
+    text = (ROOT / after).read_text(encoding="utf-8").rstrip("\n").splitlines()
     show_output(s, text, 2600)
 
-    intro = ["# 3. Antes y después / Antes e depois"]
+    intro = scene["step3"]
     add([*intro, "$ "], 900, cursor=True)
-    s = type_cmd(intro, "suena-humano compare examples/antes.md examples/despues.md")
-    show_output(s, run("compare", "examples/antes.md", "examples/despues.md"), 4500)
+    s = type_cmd(intro, f"suena-humano compare {before} {after}")
+    show_output(s, run("compare", before, after), 4500)
     return frames, durations
 
 
-def main() -> None:
-    frames, durations = build()
+def save(scene: dict) -> None:
+    frames, durations = build(scene)
+    out = scene["out"]
     # Paleta común sacada de varios cuadros para que ningún color se pierda.
     sample = Image.new("RGB", (W, H * 3))
     for i, f in enumerate((frames[0], frames[len(frames) // 3], frames[-1])):
         sample.paste(f, (0, H * i))
     palette = sample.quantize(colors=48, method=Image.Quantize.MEDIANCUT)
     quantized = [f.quantize(palette=palette, dither=Image.Dither.NONE) for f in frames]
-    OUT.parent.mkdir(parents=True, exist_ok=True)
+    out.parent.mkdir(parents=True, exist_ok=True)
     quantized[0].save(
-        OUT, save_all=True, append_images=quantized[1:], duration=durations, loop=0, optimize=True, disposal=1
+        out, save_all=True, append_images=quantized[1:], duration=durations, loop=0, optimize=True, disposal=1
     )
     print(
-        f"{OUT.relative_to(ROOT)}: {len(frames)} cuadros, "
-        f"{sum(durations) / 1000:.1f} s, {OUT.stat().st_size // 1024} KB"
+        f"{out.relative_to(ROOT)}: {len(frames)} cuadros, "
+        f"{sum(durations) / 1000:.1f} s, {out.stat().st_size // 1024} KB"
     )
+
+
+def main() -> None:
+    for scene in SCENES.values():
+        save(scene)
 
 
 if __name__ == "__main__":

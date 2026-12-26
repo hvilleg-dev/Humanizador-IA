@@ -43,7 +43,7 @@ Usa la plantilla "Falso positivo" con la frase, la variante y por qué es natura
 
 ## GIF de demo
 
-Si cambias la salida del CLI o los ejemplos, regenera `docs/demo.gif` con `uv run --with pillow python scripts/make_demo_gif.py`.
+Si cambias la salida del CLI o los ejemplos, regenera `docs/demo.gif` y `docs/demo.pt.gif` con `uv run --with pillow python scripts/make_demo_gif.py`.
 
 ## Código
 

@@ -9,7 +9,7 @@ Humanizador IA es un humanizador de IA de código abierto para español y portug
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)
 ![es-PE · es-MX · es-CO · es-AR · pt-BR](https://img.shields.io/badge/variantes-es--PE%20%C2%B7%20es--MX%20%C2%B7%20es--CO%20%C2%B7%20es--AR%20%C2%B7%20pt--BR-orange)
 
-![Demo: suena-humano puntúa un texto antes y después](docs/demo.gif)
+![Demostración de Humanizador IA: puntaje de un texto antes y después](docs/demo.gif)
 
 `suena-humano` detecta los tics que delatan un texto generado por IA ("En el mundo actual…", "Cabe destacar que…", "Sumerjámonos…", "¿El resultado?", rayas con espacios, viñetas con emoji, anglicismos, palabras de España en textos latinoamericanos) y te dice cómo escribirlo mejor. Trae unos 100 patrones por variante, cada uno con ejemplo y alternativa, y un puntaje por cada 1000 palabras para medir el antes y el después.
 

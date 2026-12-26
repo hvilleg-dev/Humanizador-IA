@@ -15,7 +15,7 @@ Todos los cambios notables. Formato basado en [Keep a Changelog](https://keepach
 ### Agregado
 
 - Variantes `es-CO` (Colombia, 101 patrones) y `es-AR` (Argentina, 103 patrones, marca el tuteo donde se espera voseo).
-- GIF de demo (`docs/demo.gif`) generado con `scripts/make_demo_gif.py` a partir de la salida real del CLI.
+- GIF de demo en español (`docs/demo.gif`) y en portugués (`docs/demo.pt.gif`), con el nombre Humanizador IA, generados con `scripts/make_demo_gif.py` a partir de la salida real del linter; ejemplos en portugués en `examples/antes.pt.md` y `examples/depois.pt.md`.
 - Plantilla de issue "Nueva variante" y etiquetas: `falso positivo`, `patrón nuevo`, `new-variant`, una por catálogo (ahora también `es-CO` y `es-AR`) y una por área.
 
 ## [0.1.0] - 2026-12-22
