@@ -44,3 +44,27 @@ def test_variants_inherit_base():
     base = {p.id for p in load_catalog("es")}
     for lang in ("es-PE", "es-MX", "es-CO", "es-AR"):
         assert base <= {p.id for p in load_catalog(lang)}
+
+
+@pytest.mark.parametrize("lang", ["es-AR", "pt-BR"])
+def test_no_slow_regexes_on_blank_lines(lang):
+    import time
+
+    from humanizador_ia import lint
+
+    text = "\n" * 20000 + " \n" * 20000
+    start = time.perf_counter()
+    lint(text, lang)
+    assert time.perf_counter() - start < 2.0
+
+
+def test_large_text_is_fast():
+    import time
+
+    from humanizador_ia import lint
+
+    text = "Cabe destacar que en el mundo actual todo cambia.\n" * 20000
+    start = time.perf_counter()
+    report = lint(text, "es")
+    assert time.perf_counter() - start < 10.0
+    assert report.findings[-1].line == 20000

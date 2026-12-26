@@ -86,3 +86,11 @@ def test_colombia_flags_spain_words():
 def test_guess_lang():
     assert guess_lang(AI_PT) == "pt-BR"
     assert guess_lang(AI_ES) == "es"
+    assert guess_lang("O livro está no carro e o carro está no estacionamento do prédio.") == "pt-BR"
+    code = "El script copia los archivos.\n```bash\nfor f in *; do echo $f; done\n```\nLuego los revisa y los ordena."
+    assert guess_lang(code) == "es"
+
+
+def test_unclosed_and_indented_fences_are_masked():
+    assert lint("Texto.\n  ```\n  Cabe destacar que\n  ```\n", "es").findings == []
+    assert lint("Texto.\n```\nCabe destacar que nada\n", "es").findings == []

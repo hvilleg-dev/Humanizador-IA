@@ -8,3 +8,7 @@ build/
 *.egg-info/
 .env
 .env.*
+.coverage
+htmlcov/
+coverage.xml
+.mypy_cache/

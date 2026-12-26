@@ -32,7 +32,7 @@ Archivo generado con `humanizador-ia catalog --lang es-PE`; no lo edites a mano.
 - **es-apertura-sin-mas-preambulos** (2): Anuncia que va a ir al grano, que es justo lo que no hace.
   - Ejemplo: Sin más preámbulos, empecemos.
   - Mejor: Primer paso: abre la app.
-- **es-apertura-vamos-a-sumergirnos** (3): Calco de 'let's dive in'; es una de las marcas más reconocibles.
+- **es-apertura-vamos-a-sumergirnos** (3): Anglicismo; es una de las marcas más reconocibles del texto generado.
   - Ejemplo: Sumerjámonos en el mundo de las finanzas personales.
   - Mejor: Empecemos por tu presupuesto mensual.
 ## restos de chat
@@ -72,7 +72,7 @@ Archivo generado con `humanizador-ia catalog --lang es-PE`; no lo edites a mano.
 - **es-conector-en-conclusion** (1): Cierre escolar; si el texto es corto, sobra.
   - Ejemplo: En conclusión, el plan funciona.
   - Mejor: El plan funciona, y los números lo muestran.
-- **es-conector-en-ultima-instancia** (2): Calco frecuente de 'ultimately'.
+- **es-conector-en-ultima-instancia** (2): Anglicismo frecuente; casi siempre basta 'al final'.
   - Ejemplo: En última instancia, la decisión es tuya.
   - Mejor: Al final, decides tú.
 - **es-conector-dicho-esto** (2): Anglicismo de transición; en español basta 'aun así'.
@@ -116,7 +116,7 @@ Archivo generado con `humanizador-ia catalog --lang es-PE`; no lo edites a mano.
 - **es-vocab-papel-crucial** (2): Fórmula hinchada; di qué hace exactamente.
   - Ejemplo: El agua juega un papel crucial en la salud.
   - Mejor: Sin agua, el cuerpo no regula su temperatura.
-- **es-vocab-panorama** (2): Calco de 'landscape'; vago.
+- **es-vocab-panorama** (2): Anglicismo vago; di qué cambia y dónde.
   - Ejemplo: El panorama digital cambia cada año.
   - Mejor: Las redes sociales cambian sus reglas cada año.
 - **es-vocab-constante-evolucion** (2): Frase hecha que no informa.

@@ -10,39 +10,75 @@ permissions:
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    defaults:
+      run:
+        shell: bash
     strategy:
       fail-fast: false
       matrix:
-        python-version: ["3.11", "3.12", "3.13"]
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        python-version: ["3.11", "3.12", "3.13", "3.14"]
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: astral-sh/setup-uv@v6
         with:
           python-version: ${{ matrix.python-version }}
       - name: Instalar
-        run: uv sync --group dev
-      - name: Lint
+        run: uv sync --locked --group dev
+      - name: Lint y tipos
+        if: runner.os == 'Linux'
         run: |
           uv run ruff check .
           uv run ruff format --check .
+          uv run mypy
       - name: Tests
         run: uv run pytest -q
       - name: Referencia de la skill al día
+        if: runner.os == 'Linux'
         run: |
           uv run python scripts/gen_skill_refs.py
           git diff --exit-code claude-plugin/
-      - name: Demo
-        run: uv run humanizador-ia compare examples/antes.md examples/despues.md
+      - name: Demo (con salida por tubería, prueba la codificación)
+        run: |
+          uv run humanizador-ia check examples/antes.md examples/antes.pt.md -q > salida.txt
+          uv run humanizador-ia compare examples/antes.md examples/despues.md
+          uv run humanizador-ia compare examples/antes.pt.md examples/depois.pt.md
 
-  secrets:
+  paquete:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@v6
+      - name: Construir e instalar el paquete
+        run: |
+          uv build
+          uv venv /tmp/v
+          uv pip install --python /tmp/v dist/*.whl
+          /tmp/v/bin/humanizador-ia langs
+
+  secretos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+          persist-credentials: false
       - name: Escaneo de secretos (gitleaks, MIT)
+        env:
+          GITLEAKS_VERSION: 8.18.4
         run: |
-          curl -sSfL https://github.com/gitleaks/gitleaks/releases/download/v8.18.4/gitleaks_8.18.4_linux_x64.tar.gz \
-            | tar -xz gitleaks
+          base="https://github.com/gitleaks/gitleaks/releases/download/v${GITLEAKS_VERSION}"
+          tarball="gitleaks_${GITLEAKS_VERSION}_linux_x64.tar.gz"
+          curl -sSfLO "${base}/${tarball}"
+          curl -sSfLO "${base}/gitleaks_${GITLEAKS_VERSION}_checksums.txt"
+          sha256sum --check --ignore-missing "gitleaks_${GITLEAKS_VERSION}_checksums.txt"
+          tar -xzf "${tarball}" gitleaks
           ./gitleaks detect --source . --redact --verbose

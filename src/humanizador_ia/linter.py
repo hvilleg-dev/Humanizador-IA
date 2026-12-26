@@ -3,12 +3,13 @@
 from __future__ import annotations
 
 import re
+from bisect import bisect_right
 from dataclasses import dataclass, field
 
 from .catalog import Pattern, load_catalog
 
 WORD_RE = re.compile(r"\w+(?:[-']\w+)*", re.UNICODE)
-FENCE_RE = re.compile(r"^(```|~~~).*?^\1[^\n]*$", re.MULTILINE | re.DOTALL)
+FENCE_RE = re.compile(r"^[ \t]*(?P<f>`{3,}|~{3,})[^\n]*$.*?(?:^[ \t]*(?P=f)[`~]*[ \t]*$|\Z)", re.MULTILINE | re.DOTALL)
 INLINE_CODE_RE = re.compile(r"`[^`\n]+`")
 URL_RE = re.compile(r"https?://\S+")
 
@@ -103,10 +104,13 @@ def count_words(text: str) -> int:
     return len(WORD_RE.findall(text))
 
 
-def _position(text: str, offset: int) -> tuple[int, int]:
-    line = text.count("\n", 0, offset) + 1
-    start = text.rfind("\n", 0, offset) + 1
-    return line, offset - start + 1
+def _line_starts(text: str) -> list[int]:
+    return [0, *(m.end() for m in re.finditer("\n", text))]
+
+
+def _position(starts: list[int], offset: int) -> tuple[int, int]:
+    line = bisect_right(starts, offset)
+    return line, offset - starts[line - 1] + 1
 
 
 def lint(text: str, lang: str = "es", patterns: tuple[Pattern, ...] | None = None) -> Report:
@@ -114,6 +118,7 @@ def lint(text: str, lang: str = "es", patterns: tuple[Pattern, ...] | None = Non
     catalog = patterns if patterns is not None else load_catalog(lang)
     masked = mask_code(text)
     report = Report(lang=lang, words=count_words(masked))
+    starts = _line_starts(masked)
     hits: list[tuple[int, Finding]] = []
     for pattern in catalog:
         for match in pattern.regex.finditer(masked):
@@ -125,7 +130,7 @@ def lint(text: str, lang: str = "es", patterns: tuple[Pattern, ...] | None = Non
             snippet = " ".join(stripped.split())
             if len(snippet) > 80:
                 snippet = snippet[:77] + "..."
-            line, column = _position(masked, start)
+            line, column = _position(starts, start)
             hits.append((start, Finding(pattern, line, column, snippet)))
     hits.sort(key=lambda item: (item[0], item[1].pattern.id))
     report.findings = [f for _, f in hits]

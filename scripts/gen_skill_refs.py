@@ -9,5 +9,5 @@ OUT = Path(__file__).resolve().parent.parent / "claude-plugin" / "skills" / "hum
 
 for lang in available_langs():
     OUT.mkdir(parents=True, exist_ok=True)
-    (OUT / f"{lang}.md").write_text(catalog_markdown(lang), encoding="utf-8")
+    (OUT / f"{lang}.md").write_text(catalog_markdown(lang), encoding="utf-8", newline="\n")
     print(f"escrito {OUT / (lang + '.md')}")

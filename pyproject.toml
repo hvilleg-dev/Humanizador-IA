@@ -1,5 +1,5 @@
 [build-system]
-requires = ["hatchling>=1.24"]
+requires = ["hatchling>=1.27"]
 build-backend = "hatchling.build"
 
 [project]
@@ -12,8 +12,9 @@ license = "MIT"
 license-files = ["LICENSE"]
 authors = [{ name = "hvilleg-dev" }]
 keywords = [
-  "humanizador-ia", "humanizador", "español", "português",
-  "linter", "estilo", "escritura", "claude-code", "llm",
+  "humanizador-ia", "humanizador de ia", "humanizador de texto", "humanizar texto",
+  "escritura con ia", "escrita com ia", "editor de estilo", "linter de estilo",
+  "español", "português", "pt-br", "latam", "claude-code", "chatgpt",
 ]
 classifiers = [
   "Development Status :: 3 - Alpha",
@@ -22,13 +23,21 @@ classifiers = [
   "Intended Audience :: End Users/Desktop",
   "Natural Language :: Spanish",
   "Natural Language :: Portuguese (Brazilian)",
+  "Operating System :: OS Independent",
   "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Typing :: Typed",
   "Topic :: Text Processing :: Linguistic",
 ]
 dependencies = []
 
 [project.urls]
 Homepage = "https://github.com/hvilleg-dev/Humanizador-IA"
+Repository = "https://github.com/hvilleg-dev/Humanizador-IA"
+Documentation = "https://github.com/hvilleg-dev/Humanizador-IA#readme"
 Issues = "https://github.com/hvilleg-dev/Humanizador-IA/issues"
 Changelog = "https://github.com/hvilleg-dev/Humanizador-IA/blob/main/CHANGELOG.md"
 
@@ -36,10 +45,17 @@ Changelog = "https://github.com/hvilleg-dev/Humanizador-IA/blob/main/CHANGELOG.m
 humanizador-ia = "humanizador_ia.cli:main"
 
 [dependency-groups]
-dev = ["pytest>=8", "ruff>=0.6"]
+dev = ["pytest>=8", "ruff>=0.6", "mypy>=1.10"]
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/humanizador_ia"]
+
+[tool.hatch.build.targets.sdist]
+exclude = ["/docs/*.gif", "/docs/*.png", "/.github"]
+
+[tool.mypy]
+strict = true
+files = ["src"]
 
 [tool.ruff]
 line-length = 120

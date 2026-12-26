@@ -1,306 +1,306 @@
-# Catálogo de Humanizador IA: pt-BR
+# Catálogo do Humanizador IA: pt-BR
 
-95 patrones. Severidad: 1 leve, 2 media, 3 fuerte.
-Archivo generado con `humanizador-ia catalog --lang pt-BR`; no lo edites a mano.
+95 padrões. Gravidade: 1 leve, 2 média, 3 forte.
+Arquivo gerado com `humanizador-ia catalog --lang pt-BR`; não edite à mão.
 
 ## abertura
 
 - **pt-abertura-mundo-atual** (2): Abertura de enchimento que não diz nada do assunto.
-  - Ejemplo: No mundo atual, toda empresa precisa de um site.
-  - Mejor: Toda empresa precisa de um site.
+  - Exemplo: No mundo atual, toda empresa precisa de um site.
+  - Melhor: Toda empresa precisa de um site.
 - **pt-abertura-era-digital** (2): Fórmula de época genérica.
-  - Ejemplo: Na era digital, tudo acontece pelo celular.
-  - Mejor: Quase tudo acontece pelo celular.
+  - Exemplo: Na era digital, tudo acontece pelo celular.
+  - Melhor: Quase tudo acontece pelo celular.
 - **pt-abertura-mundo-cada-vez-mais** (2): Muleta de abertura que adia a ideia principal.
-  - Ejemplo: Em um mundo cada vez mais conectado, a privacidade importa.
-  - Mejor: A privacidade importa, ainda mais agora que tudo está conectado.
+  - Exemplo: Em um mundo cada vez mais conectado, a privacidade importa.
+  - Melhor: A privacidade importa, ainda mais agora que tudo está conectado.
 - **pt-abertura-hoje-em-dia** (1): Começo temporal vago.
-  - Ejemplo: Hoje em dia, ninguém lê manual.
-  - Mejor: Quase ninguém lê o manual que vem na caixa.
+  - Exemplo: Hoje em dia, ninguém lê manual.
+  - Melhor: Quase ninguém lê o manual que vem na caixa.
 - **pt-abertura-imagine** (2): Gancho publicitário muito repetido.
-  - Ejemplo: Imagine um mundo onde seu e-mail se organiza sozinho.
-  - Mejor: Seu e-mail pode se organizar sozinho com duas regras.
+  - Exemplo: Imagine um mundo onde seu e-mail se organiza sozinho.
+  - Melhor: Seu e-mail pode se organizar sozinho com duas regras.
 - **pt-abertura-ja-se-perguntou** (2): Pergunta retórica de manual para abrir texto.
-  - Ejemplo: Você já se perguntou por que o pão endurece?
-  - Mejor: O pão endurece porque o amido perde água.
+  - Exemplo: Você já se perguntou por que o pão endurece?
+  - Melhor: O pão endurece porque o amido perde água.
 - **pt-abertura-neste-artigo** (2): Anuncia o que vem em vez de dizer.
-  - Ejemplo: Neste artigo, vamos explorar cinco formas de economizar.
-  - Mejor: Há cinco formas simples de economizar.
+  - Exemplo: Neste artigo, vamos explorar cinco formas de economizar.
+  - Melhor: Há cinco formas simples de economizar.
 - **pt-abertura-ao-longo** (1): Metatexto que alonga sem acrescentar.
-  - Ejemplo: Ao longo deste artigo você verá exemplos reais.
-  - Mejor: Abaixo há exemplos reais.
+  - Exemplo: Ao longo deste artigo você verá exemplos reais.
+  - Melhor: Abaixo há exemplos reais.
 - **pt-abertura-sem-mais-delongas** (2): Anuncia que vai direto ao ponto, que é justamente o que não faz.
-  - Ejemplo: Sem mais delongas, vamos começar.
-  - Mejor: Primeiro passo: abra o app.
-- **pt-abertura-mergulhar** (3): Calque de 'let's dive in'; uma das marcas mais reconhecíveis.
-  - Ejemplo: Vamos mergulhar no universo das finanças pessoais.
-  - Mejor: Vamos começar pelo seu orçamento do mês.
+  - Exemplo: Sem mais delongas, vamos começar.
+  - Melhor: Primeiro passo: abra o app.
+- **pt-abertura-mergulhar** (3): Anglicismo; uma das marcas mais reconhecíveis do texto gerado.
+  - Exemplo: Vamos mergulhar no universo das finanças pessoais.
+  - Melhor: Vamos começar pelo seu orçamento do mês.
 - **pt-abertura-aprofundar** (1): Promessa de profundidade que vira enchimento.
-  - Ejemplo: Agora vamos nos aprofundar no tema.
-  - Mejor: O ponto principal é o prazo.
+  - Exemplo: Agora vamos nos aprofundar no tema.
+  - Melhor: O ponto principal é o prazo.
 ## restos de chat
 
 - **pt-chat-claro** (3): Resposta de assistente que ficou grudada no começo do texto.
-  - Ejemplo: Claro! Aqui vai o resumo.
-  - Mejor: Resumo da reunião:
+  - Exemplo: Claro! Aqui vai o resumo.
+  - Melhor: Resumo da reunião:
 - **pt-chat-otima-pergunta** (3): Elogio automático de chatbot.
-  - Ejemplo: Ótima pergunta! Depende do clima.
-  - Mejor: Depende do clima.
+  - Exemplo: Ótima pergunta! Depende do clima.
+  - Melhor: Depende do clima.
 - **pt-chat-como-ia** (3): Ressalva do modelo que não pertence ao texto final.
-  - Ejemplo: Como modelo de linguagem, não tenho opiniões.
-  - Mejor: Não tenho posição sobre isso.
+  - Exemplo: Como modelo de linguagem, não tenho opiniões.
+  - Melhor: Não tenho posição sobre isso.
 - **pt-chat-espero-que-ajude** (3): Fechamento de chatbot.
-  - Ejemplo: Espero que isso ajude!
-  - Mejor: Qualquer ajuste, me fala.
+  - Exemplo: Espero que isso ajude!
+  - Melhor: Qualquer ajuste, me fala.
 - **pt-chat-nao-hesite** (2): Fórmula de atendimento; soa impessoal e traduzida.
-  - Ejemplo: Não hesite em entrar em contato.
-  - Mejor: Se algo não ficar claro, escreva para a gente.
+  - Exemplo: Não hesite em entrar em contato.
+  - Melhor: Se algo não ficar claro, escreva para a gente.
 - **pt-chat-aqui-esta** (2): Entrega de assistente ('Aqui está...:') no começo.
-  - Ejemplo: Aqui está uma versão melhorada do texto:
-  - Mejor: Versão revisada do texto:
+  - Exemplo: Aqui está uma versão melhorada do texto:
+  - Melhor: Versão revisada do texto:
 - **pt-chat-se-tiver-duvidas** (2): Fechamento padrão de chatbot.
-  - Ejemplo: Se tiver mais dúvidas, estou aqui.
-  - Mejor: Qualquer coisa, me avisa.
+  - Exemplo: Se tiver mais dúvidas, estou aqui.
+  - Melhor: Qualquer coisa, me avisa.
 - **pt-chat-sinta-se-a-vontade** (1): Natural em português, mas virou fechamento de chatbot.
-  - Ejemplo: Sinta-se à vontade para comentar.
-  - Mejor: Comente aí embaixo.
+  - Exemplo: Sinta-se à vontade para comentar.
+  - Melhor: Comente aí embaixo.
 ## conectivo
 
 - **pt-conectivo-vale-destacar** (2): Enchimento: se vale destacar, só diga.
-  - Ejemplo: Vale destacar que o prazo termina sexta.
-  - Mejor: O prazo termina sexta.
+  - Exemplo: Vale destacar que o prazo termina sexta.
+  - Melhor: O prazo termina sexta.
 - **pt-conectivo-e-importante** (2): Avisa que algo é importante em vez de mostrar.
-  - Ejemplo: É importante lembrar que o seguro não cobre roubo.
-  - Mejor: Atenção: o seguro não cobre roubo.
+  - Exemplo: É importante lembrar que o seguro não cobre roubo.
+  - Melhor: Atenção: o seguro não cobre roubo.
 - **pt-conectivo-cabe-ressaltar** (2): Muleta de transição.
-  - Ejemplo: Cabe ressaltar que há estacionamento.
-  - Mejor: Tem estacionamento.
+  - Exemplo: Cabe ressaltar que há estacionamento.
+  - Melhor: Tem estacionamento.
 - **pt-conectivo-em-resumo** (1): Fechamento escolar; em texto curto, sobra.
-  - Ejemplo: Em resumo, o plano funciona.
-  - Mejor: O plano funciona, e os números mostram isso.
-- **pt-conectivo-em-ultima-analise** (2): Calque frequente de 'ultimately'.
-  - Ejemplo: Em última análise, a decisão é sua.
-  - Mejor: No fim, quem decide é você.
+  - Exemplo: Em resumo, o plano funciona.
+  - Melhor: O plano funciona, e os números mostram isso.
+- **pt-conectivo-em-ultima-analise** (2): Anglicismo frequente; quase sempre basta 'no fim'.
+  - Exemplo: Em última análise, a decisão é sua.
+  - Melhor: No fim, quem decide é você.
 - **pt-conectivo-dito-isso** (2): Anglicismo de transição; em português basta 'mesmo assim'.
-  - Ejemplo: Dito isso, o produto tem falhas.
-  - Mejor: Mesmo assim, o produto tem falhas.
+  - Exemplo: Dito isso, o produto tem falhas.
+  - Melhor: Mesmo assim, o produto tem falhas.
 - **pt-conectivo-nesse-sentido** (1): Conectivo coringa que não explica a relação entre as ideias.
-  - Ejemplo: Nesse sentido, a empresa investiu em treinamento.
-  - Mejor: Por isso a empresa investiu em treinamento.
+  - Exemplo: Nesse sentido, a empresa investiu em treinamento.
+  - Melhor: Por isso a empresa investiu em treinamento.
 - **pt-conectivo-dessa-forma** (1): Usado como cola entre frases sem relação clara.
-  - Ejemplo: Dessa forma, alcançamos melhores resultados.
-  - Mejor: Assim vendemos 20% a mais.
+  - Exemplo: Dessa forma, alcançamos melhores resultados.
+  - Melhor: Assim vendemos 20% a mais.
 - **pt-conectivo-por-outro-lado** (1): Válido, mas repetido sem haver um 'lado' oposto.
-  - Ejemplo: Por outro lado, a equipe cresceu.
-  - Mejor: A equipe também cresceu.
+  - Exemplo: Por outro lado, a equipe cresceu.
+  - Melhor: A equipe também cresceu.
 - **pt-conectivo-alem-disso** (1): Repetido no início de cada parágrafo denuncia texto gerado.
-  - Ejemplo: Além disso, o app é gratuito.
-  - Mejor: E o app é gratuito.
+  - Exemplo: Além disso, o app é gratuito.
+  - Melhor: E o app é gratuito.
 - **pt-conectivo-diante-disso** (1): Transição longa que raramente faz falta.
-  - Ejemplo: Diante disso, escolhemos a opção B.
-  - Mejor: Por isso escolhemos a opção B.
+  - Exemplo: Diante disso, escolhemos a opção B.
+  - Melhor: Por isso escolhemos a opção B.
 - **pt-conectivo-em-poucas-palavras** (1): Promete brevidade em vez de praticar.
-  - Ejemplo: Em poucas palavras, funciona.
-  - Mejor: Funciona.
+  - Exemplo: Em poucas palavras, funciona.
+  - Melhor: Funciona.
 ## vocabulário inflado
 
 - **pt-vocab-jornada** (3): Metáfora da jornada usada para qualquer tema.
-  - Ejemplo: Aprender Excel é uma jornada fascinante.
-  - Mejor: Aprender Excel leva algumas semanas de prática.
+  - Exemplo: Aprender Excel é uma jornada fascinante.
+  - Melhor: Aprender Excel leva algumas semanas de prática.
 - **pt-vocab-fascinante-mundo** (2): Enfeite vazio antes do tema.
-  - Ejemplo: Bem-vindo ao fascinante mundo da fotografia.
-  - Mejor: Este guia é para quem está começando na fotografia.
+  - Exemplo: Bem-vindo ao fascinante mundo da fotografia.
+  - Melhor: Este guia é para quem está começando na fotografia.
 - **pt-vocab-tapecaria** (3): Anglicismo muito típico de modelos.
-  - Ejemplo: A cidade é uma rica tapeçaria de culturas.
-  - Mejor: Na cidade convivem japoneses, italianos e nordestinos.
+  - Exemplo: A cidade é uma rica tapeçaria de culturas.
+  - Melhor: Na cidade convivem japoneses, italianos e nordestinos.
 - **pt-vocab-papel-crucial** (2): Fórmula inchada; diga o que faz exatamente.
-  - Ejemplo: A água desempenha um papel crucial na saúde.
-  - Mejor: Sem água, o corpo não regula a temperatura.
-- **pt-vocab-cenario** (2): Calque de 'landscape'; vago.
-  - Ejemplo: O cenário digital muda todo ano.
-  - Mejor: As redes sociais mudam as regras todo ano.
+  - Exemplo: A água desempenha um papel crucial na saúde.
+  - Melhor: Sem água, o corpo não regula a temperatura.
+- **pt-vocab-cenario** (2): Anglicismo vago; diga o que muda e onde.
+  - Exemplo: O cenário digital muda todo ano.
+  - Melhor: As redes sociais mudam as regras todo ano.
 - **pt-vocab-constante-evolucao** (2): Frase feita que não informa.
-  - Ejemplo: A tecnologia está em constante evolução.
-  - Mejor: Seu celular de três anos atrás já não recebe atualizações.
+  - Exemplo: A tecnologia está em constante evolução.
+  - Melhor: Seu celular de três anos atrás já não recebe atualizações.
 - **pt-vocab-potencial** (3): Linguagem de autoajuda publicitária.
-  - Ejemplo: Desbloqueie todo o seu potencial com este curso.
-  - Mejor: Este curso ensina Python em oito semanas.
+  - Exemplo: Desbloqueie todo o seu potencial com este curso.
+  - Melhor: Este curso ensina Python em oito semanas.
 - **pt-vocab-proximo-nivel** (2): Promessa vaga; é um anglicismo.
-  - Ejemplo: Leve seu negócio ao próximo nível.
-  - Mejor: Conquiste seus primeiros cem clientes.
+  - Exemplo: Leve seu negócio ao próximo nível.
+  - Melhor: Conquiste seus primeiros cem clientes.
 - **pt-vocab-alavancar** (2): Jargão de marketing que substitui o verbo concreto.
-  - Ejemplo: Use dados para alavancar suas vendas.
-  - Mejor: Use dados para vender mais.
+  - Exemplo: Use dados para alavancar suas vendas.
+  - Melhor: Use dados para vender mais.
 - **pt-vocab-revolucionar** (2): Exagero em que o leitor já não acredita.
-  - Ejemplo: Este app vai revolucionar a forma como você cozinha.
-  - Mejor: Este app monta a lista do mercado com as suas receitas.
+  - Exemplo: Este app vai revolucionar a forma como você cozinha.
+  - Melhor: Este app monta a lista do mercado com as suas receitas.
 - **pt-vocab-sem-precedentes** (2): Superlativo gasto.
-  - Ejemplo: Vivemos uma mudança sem precedentes.
-  - Mejor: Em dois anos mudou o jeito como buscamos informação.
+  - Exemplo: Vivemos uma mudança sem precedentes.
+  - Melhor: Em dois anos mudou o jeito como buscamos informação.
 - **pt-vocab-de-ponta** (1): Adjetivo de folheto; nomeie a característica.
-  - Ejemplo: Usamos tecnologia de ponta.
-  - Mejor: Usamos sensores que medem a cada 5 segundos.
+  - Exemplo: Usamos tecnologia de ponta.
+  - Melhor: Usamos sensores que medem a cada 5 segundos.
 - **pt-vocab-divisor-de-aguas** (3): Clichê de consultoria.
-  - Ejemplo: Esta ferramenta é um divisor de águas.
-  - Mejor: Esta ferramenta economiza uma hora por dia.
+  - Exemplo: Esta ferramenta é um divisor de águas.
+  - Melhor: Esta ferramenta economiza uma hora por dia.
 - **pt-vocab-holistico** (2): Jargão de consultoria que soa genérico.
-  - Ejemplo: Oferecemos uma abordagem holística.
-  - Mejor: Olhamos sua alimentação, seu sono e seus treinos.
+  - Exemplo: Oferecemos uma abordagem holística.
+  - Melhor: Olhamos sua alimentação, seu sono e seus treinos.
 - **pt-vocab-navegar** (2): Anglicismo: em português os desafios se enfrentam, não se navegam.
-  - Ejemplo: Ajudamos você a navegar pelos desafios do mercado.
-  - Mejor: Ajudamos você a vender quando o mercado está fraco.
+  - Exemplo: Ajudamos você a navegar pelos desafios do mercado.
+  - Melhor: Ajudamos você a vender quando o mercado está fraco.
 - **pt-vocab-no-coracao** (2): Metáfora de folheto.
-  - Ejemplo: A inovação está no coração da nossa empresa.
-  - Mejor: Lançamos dois produtos novos por ano.
+  - Exemplo: A inovação está no coração da nossa empresa.
+  - Melhor: Lançamos dois produtos novos por ano.
 - **pt-vocab-testemunho** (3): Anglicismo: 'ser um testemunho de' quase nunca se diz assim em português.
-  - Ejemplo: Este prédio é um testemunho da habilidade dos construtores.
-  - Mejor: Este prédio continua de pé depois de três terremotos.
+  - Exemplo: Este prédio é um testemunho da habilidade dos construtores.
+  - Melhor: Este prédio continua de pé depois de três terremotos.
 - **pt-vocab-meticuloso** (1): Adjetivo favorito dos modelos; mostre o cuidado com um dado.
-  - Ejemplo: Um trabalho meticuloso e detalhado.
-  - Mejor: Conferimos as 400 notas uma a uma.
+  - Exemplo: Um trabalho meticuloso e detalhado.
+  - Melhor: Conferimos as 400 notas uma a uma.
 - **pt-vocab-ressoar** (2): Anglicismo: em português algo 'agrada' ou 'conecta', não 'ressoa'.
-  - Ejemplo: Esta mensagem ressoa com os jovens.
-  - Mejor: Os jovens gostaram da mensagem: compartilharam mil vezes.
+  - Exemplo: Esta mensagem ressoa com os jovens.
+  - Melhor: Os jovens gostaram da mensagem: compartilharam mil vezes.
 - **pt-vocab-ampla-gama** (1): Quantificador vago; dê o número ou dois exemplos.
-  - Ejemplo: Oferecemos uma ampla gama de serviços.
-  - Mejor: Fazemos auditoria, folha de pagamento e imposto de renda.
+  - Exemplo: Oferecemos uma ampla gama de serviços.
+  - Melhor: Fazemos auditoria, folha de pagamento e imposto de renda.
 - **pt-vocab-transformador** (1): Adjetivos de propaganda que não descrevem nada.
-  - Ejemplo: Uma solução inovadora e transformadora.
-  - Mejor: Um app que avisa quando sua planta precisa de água.
+  - Exemplo: Uma solução inovadora e transformadora.
+  - Melhor: Um app que avisa quando sua planta precisa de água.
 - **pt-vocab-sem-sombra-de-duvida** (1): Ênfase que enfraquece a afirmação.
-  - Ejemplo: É, sem sombra de dúvida, o melhor plano.
-  - Mejor: É o plano mais barato e o mais rápido.
+  - Exemplo: É, sem sombra de dúvida, o melhor plano.
+  - Melhor: É o plano mais barato e o mais rápido.
 - **pt-vocab-de-forma-eficaz** (1): Advérbio longo de enchimento.
-  - Ejemplo: Gerencie seu tempo de forma eficaz.
-  - Mejor: Faça primeiro a tarefa mais difícil do dia.
+  - Exemplo: Gerencie seu tempo de forma eficaz.
+  - Melhor: Faça primeiro a tarefa mais difícil do dia.
 - **pt-vocab-significativamente** (1): Vago: quanto? Dê o número.
-  - Ejemplo: As vendas aumentaram significativamente.
-  - Mejor: As vendas subiram 30%.
+  - Exemplo: As vendas aumentaram significativamente.
+  - Melhor: As vendas subiram 30%.
 - **pt-vocab-aproveitar-ao-maximo** (1): Frase feita de folheto.
-  - Ejemplo: Aproveite ao máximo sua assinatura.
-  - Mejor: Sua assinatura inclui frete grátis: use.
+  - Exemplo: Aproveite ao máximo sua assinatura.
+  - Melhor: Sua assinatura inclui frete grátis: use.
 ## estrutura
 
 - **pt-estrutura-nao-so-mas-tambem** (1): Correto, mas os modelos usam em todo parágrafo.
-  - Ejemplo: Não só economiza tempo, mas também dinheiro.
-  - Mejor: Economiza tempo e dinheiro.
+  - Exemplo: Não só economiza tempo, mas também dinheiro.
+  - Melhor: Economiza tempo e dinheiro.
 - **pt-estrutura-nao-se-trata-de** (2): Contraste dramático ('não é X, é Y') que virou marca de IA.
-  - Ejemplo: Não se trata de trabalhar mais, mas sim de trabalhar melhor.
-  - Mejor: Trabalhe menos horas e escolha melhor onde gastá-las.
+  - Exemplo: Não se trata de trabalhar mais, mas sim de trabalhar melhor.
+  - Melhor: Trabalhe menos horas e escolha melhor onde gastá-las.
 - **pt-estrutura-nao-e-so-e** (2): Fórmula 'não é só um X, é um Y'.
-  - Ejemplo: Não é só um app, é um estilo de vida.
-  - Mejor: O app lembra você de beber água a cada hora.
+  - Exemplo: Não é só um app, é um estilo de vida.
+  - Melhor: O app lembra você de beber água a cada hora.
 - **pt-estrutura-aqui-esta-o-segredo** (2): Suspense artificial antes do dado.
-  - Ejemplo: Mas aqui está o pulo do gato: ninguém revisa.
-  - Mejor: Ninguém revisa.
+  - Exemplo: Mas aqui está o pulo do gato: ninguém revisa.
+  - Melhor: Ninguém revisa.
 - **pt-estrutura-e-aqui-que-entra** (2): Anglicismo para apresentar uma solução.
-  - Ejemplo: É aqui que entra a automação.
-  - Mejor: A automação resolve exatamente isso.
+  - Exemplo: É aqui que entra a automação.
+  - Melhor: A automação resolve exatamente isso.
 - **pt-estrutura-a-chave-esta** (1): Muleta para apresentar a ideia principal.
-  - Ejemplo: A chave está na constância.
-  - Mejor: Pratique dez minutos por dia.
+  - Exemplo: A chave está na constância.
+  - Melhor: Pratique dez minutos por dia.
 - **pt-estrutura-pergunta-resposta** (2): Pergunta retórica que se responde sozinha na frase seguinte.
-  - Ejemplo: O resultado? Vendas recordes.
-  - Mejor: Vendemos o dobro de março.
+  - Exemplo: O resultado? Vendas recordes.
+  - Melhor: Vendemos o dobro de março.
 - **pt-estrutura-spoiler** (1): Recurso de rede social; é um anglicismo.
-  - Ejemplo: Spoiler: não funcionou.
-  - Mejor: Não funcionou.
+  - Exemplo: Spoiler: não funcionou.
+  - Melhor: Não funcionou.
 - **pt-estrutura-nao-e-coincidencia** (1): Dramatiza uma relação causal sem provar.
-  - Ejemplo: Isso não é coincidência.
-  - Mejor: Planejamos assim desde janeiro.
+  - Exemplo: Isso não é coincidência.
+  - Melhor: Planejamos assim desde janeiro.
 - **pt-estrutura-a-medida-que-avancamos** (1): Metatexto de percurso.
-  - Ejemplo: À medida que avançamos, veremos mais exemplos.
-  - Mejor: Mais abaixo há mais exemplos.
+  - Exemplo: À medida que avançamos, veremos mais exemplos.
+  - Melhor: Mais abaixo há mais exemplos.
 - **pt-estrutura-pronto-para** (2): Chamada para ação de modelo.
-  - Ejemplo: Está pronto para transformar sua vida?
-  - Mejor: As inscrições fecham na sexta.
+  - Exemplo: Está pronto para transformar sua vida?
+  - Melhor: As inscrições fecham na sexta.
 - **pt-estrutura-lembre-se** (1): Fechamento moralizante típico.
-  - Ejemplo: Lembre-se: a prática leva à perfeição.
-  - Mejor: Pratique todos os dias.
+  - Exemplo: Lembre-se: a prática leva à perfeição.
+  - Melhor: Pratique todos os dias.
 - **pt-estrutura-otima-maneira** (1): Avaliação genérica sem motivo.
-  - Ejemplo: Caminhar é uma ótima maneira de relaxar.
-  - Mejor: Caminhar vinte minutos baixa o estresse.
+  - Exemplo: Caminhar é uma ótima maneira de relaxar.
+  - Melhor: Caminhar vinte minutos baixa o estresse.
 - **pt-estrutura-vamos-la** (1): Empolgação de modelo no fim da introdução.
-  - Ejemplo: Vamos lá!
-  - Mejor: Primeiro, abra o app.
+  - Exemplo: Vamos lá!
+  - Melhor: Primeiro, abra o app.
 ## formato
 
 - **pt-formato-travessao-com-espacos** (2): Travessão usado como pausa dramática a cada frase, comum em texto gerado; prefira vírgula ou ponto.
-  - Ejemplo: O plano é simples — e funciona.
-  - Mejor: O plano é simples. E funciona.
+  - Exemplo: O plano é simples — e funciona.
+  - Melhor: O plano é simples. E funciona.
 - **pt-formato-rotulo-em-negrito** (1): Rótulos em negrito em cada linha ('**Vantagem:**') fazem o texto parecer gerado.
-  - Ejemplo: **Vantagem:** é barato.
-  - Mejor: É barato.
+  - Exemplo: **Vantagem:** é barato.
+  - Melhor: É barato.
 - **pt-formato-marcador-emoji** (2): Listas com emoji como marcador, muito típicas de texto gerado.
-  - Ejemplo: 🚀 Lance sua loja em um dia
-  - Mejor: - Lance sua loja em um dia
+  - Exemplo: 🚀 Lance sua loja em um dia
+  - Melhor: - Lance sua loja em um dia
 - **pt-formato-titulo-em-maiusculas** (1): Títulos Com Cada Palavra Em Maiúscula: em português só a primeira palavra e os nomes próprios levam maiúscula.
-  - Ejemplo: ## Como Melhorar Sua Produtividade
-  - Mejor: ## Como melhorar sua produtividade
+  - Exemplo: ## Como Melhorar Sua Produtividade
+  - Melhor: ## Como melhorar sua produtividade
 - **pt-formato-exclamacoes-duplas** (1): Entusiasmo forçado.
-  - Ejemplo: Não perca!!
-  - Mejor: Não perca!
+  - Exemplo: Não perca!!
+  - Melhor: Não perca!
 ## anglicismo
 
 - **pt-calque-sinta-se-livre** (3): Anglicismo literal; em português basta 'pode'.
-  - Ejemplo: Sinta-se livre para compartilhar.
-  - Mejor: Pode compartilhar à vontade.
+  - Exemplo: Sinta-se livre para compartilhar.
+  - Melhor: Pode compartilhar à vontade.
 - **pt-calque-seja-voce** (2): Anglicismo; em português se reformula.
-  - Ejemplo: Seja você iniciante ou experiente, este guia é para você.
-  - Mejor: Este guia serve para quem começa e para quem já tem experiência.
+  - Exemplo: Seja você iniciante ou experiente, este guia é para você.
+  - Melhor: Este guia serve para quem começa e para quem já tem experiência.
 - **pt-calque-no-final-do-dia** (2): Anglicismo quando não fala do dia; em português: 'no fim das contas'.
-  - Ejemplo: No final do dia, o que importa é o cliente.
-  - Mejor: No fim das contas, o que importa é o cliente.
+  - Exemplo: No final do dia, o que importa é o cliente.
+  - Melhor: No fim das contas, o que importa é o cliente.
 - **pt-calque-aplicar-para** (2): Anglicismo; em português: 'candidatar-se a'.
-  - Ejemplo: Quero aplicar para uma vaga em São Paulo.
-  - Mejor: Quero me candidatar a uma vaga em São Paulo.
+  - Exemplo: Quero aplicar para uma vaga em São Paulo.
+  - Melhor: Quero me candidatar a uma vaga em São Paulo.
 - **pt-calque-tomar-vantagem** (2): Anglicismo; em português: 'aproveitar'.
-  - Ejemplo: Tome vantagem desta oferta.
-  - Mejor: Aproveite esta oferta.
+  - Exemplo: Tome vantagem desta oferta.
+  - Melhor: Aproveite esta oferta.
 - **pt-calque-interessantemente** (2): Advérbio de opinião que é um anglicismo; em português: 'o curioso é que'.
-  - Ejemplo: Interessantemente, ninguém reclamou.
-  - Mejor: O curioso é que ninguém reclamou.
+  - Exemplo: Interessantemente, ninguém reclamou.
+  - Melhor: O curioso é que ninguém reclamou.
 - **pt-calque-a-nivel-de** (1): Muleta burocrática; a norma prefere 'em nível de' ou só 'em'.
-  - Ejemplo: A nível de vendas, foi um bom mês.
-  - Mejor: Em vendas, foi um bom mês.
+  - Exemplo: A nível de vendas, foi um bom mês.
+  - Melhor: Em vendas, foi um bom mês.
 - **pt-calque-em-termos-de** (1): Anglicismo; quase sempre sobra.
-  - Ejemplo: Em termos de preço, é a melhor.
-  - Mejor: É a mais barata.
+  - Exemplo: Em termos de preço, é a melhor.
+  - Melhor: É a mais barata.
 - **pt-calque-permite-que-os-usuarios** (1): Estrutura de ficha de produto traduzida.
-  - Ejemplo: O app permite que os usuários criem listas.
-  - Mejor: Com o app você cria listas.
+  - Exemplo: O app permite que os usuários criem listas.
+  - Melhor: Com o app você cria listas.
 - **pt-calque-certifique-se** (1): Anglicismo frequente; às vezes basta o imperativo.
-  - Ejemplo: Certifique-se de salvar as alterações.
-  - Mejor: Salve as alterações.
+  - Exemplo: Certifique-se de salvar as alterações.
+  - Melhor: Salve as alterações.
 - **pt-calque-passiva** (1): Passiva com 'ser', um anglicismo; prefira a ativa.
-  - Ejemplo: O sistema foi desenvolvido por nossa equipe.
-  - Mejor: Nossa equipe desenvolveu o sistema.
+  - Exemplo: O sistema foi desenvolvido por nossa equipe.
+  - Melhor: Nossa equipe desenvolveu o sistema.
 - **pt-calque-eventualmente** (1): Em português 'eventualmente' é 'de vez em quando', não 'no fim'.
-  - Ejemplo: Eventualmente, todos vamos migrar para a nuvem.
-  - Mejor: Mais cedo ou mais tarde, todos vamos migrar para a nuvem.
+  - Exemplo: Eventualmente, todos vamos migrar para a nuvem.
+  - Melhor: Mais cedo ou mais tarde, todos vamos migrar para a nuvem.
 - **pt-calque-gerundismo** (2): Gerundismo ('vou estar enviando'), um anglicismo.
-  - Ejemplo: Vou estar enviando o relatório amanhã.
-  - Mejor: Envio o relatório amanhã.
+  - Exemplo: Vou estar enviando o relatório amanhã.
+  - Melhor: Envio o relatório amanhã.
 ## variante
 
 - **pt-br-progressivo-europeu** (2): 'Estou a fazer' é português europeu; no Brasil: 'estou fazendo'.
-  - Ejemplo: Estou a preparar o relatório.
-  - Mejor: Estou preparando o relatório.
+  - Exemplo: Estou a preparar o relatório.
+  - Melhor: Estou preparando o relatório.
 - **pt-br-telemovel** (3): No Brasil se diz 'celular'.
-  - Ejemplo: Ligue para o meu telemóvel.
-  - Mejor: Ligue para o meu celular.
+  - Exemplo: Ligue para o meu telemóvel.
+  - Melhor: Ligue para o meu celular.
 - **pt-br-ecra** (3): No Brasil se diz 'tela'.
-  - Ejemplo: Toque no ecrã para continuar.
-  - Mejor: Toque na tela para continuar.
+  - Exemplo: Toque no ecrã para continuar.
+  - Melhor: Toque na tela para continuar.
 - **pt-br-utilizador** (2): No Brasil se diz 'usuário'.
-  - Ejemplo: Cada utilizador tem uma senha.
-  - Mejor: Cada usuário tem uma senha.
+  - Exemplo: Cada utilizador tem uma senha.
+  - Melhor: Cada usuário tem uma senha.
 - **pt-br-equipa** (2): No Brasil se diz 'equipe' ou 'time'.
-  - Ejemplo: A nossa equipa cresceu.
-  - Mejor: Nossa equipe cresceu.
+  - Exemplo: A nossa equipa cresceu.
+  - Melhor: Nossa equipe cresceu.
 - **pt-br-autocarro** (3): Palavras de Portugal; no Brasil: ônibus, trem, café da manhã, banheiro.
-  - Ejemplo: Fui de autocarro ao trabalho.
-  - Mejor: Fui de ônibus para o trabalho.
+  - Exemplo: Fui de autocarro ao trabalho.
+  - Melhor: Fui de ônibus para o trabalho.
 - **pt-br-ortografia-europeia** (1): Grafia de Portugal; no Brasil: fato, contato, registro, recepção, atual, ação, ótimo.
-  - Ejemplo: Entre em contacto pelo formulário.
-  - Mejor: Entre em contato pelo formulário.
+  - Exemplo: Entre em contacto pelo formulário.
+  - Melhor: Entre em contato pelo formulário.
