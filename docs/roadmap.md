@@ -1,6 +1,6 @@
-# Roadmap
+# Hoja de ruta
 
-Versiones con [SemVer](https://semver.org/lang/es/). Lo hecho queda en el [CHANGELOG](../CHANGELOG.md).
+Versiones con [SemVer](https://semver.org/lang/es/). Lo hecho queda en el [registro de cambios](../CHANGELOG.md).
 
 ## v0.1.0 (hecho)
 
@@ -9,18 +9,20 @@ Versiones con [SemVer](https://semver.org/lang/es/). Lo hecho queda en el [CHANG
 - Detección automática español o portugués.
 - Skill y plugin de Claude Code con el catálogo de referencia incluido.
 
-## v0.2 (siguiente)
+## v0.2.0 (hecho)
 
-- GIF de demo de 20 segundos en el README (hecho, sin publicar).
-- Variantes es-CO (101 patrones) y es-AR (103, con voseo) (hecho, sin publicar).
-- README y plantillas en español y portugués; salida del linter en el idioma del texto (hecho, sin publicar).
+- GIF de demo en español y en portugués.
+- Variantes es-CO (101 patrones) y es-AR (103, con voseo).
+- README y plantillas en español y portugués; salida del linter en el idioma del texto.
+- Nombre único: repositorio Humanizador-IA, comando, paquete y skill `humanizador-ia`.
+- CI en Linux, Windows y macOS.
+
+## v0.3 (siguiente)
+
 - Comentario `<!-- humanizador-ia: ignore -->` para saltar un párrafo o un patrón.
 - Archivo de configuración (`.humanizador-ia.toml`) para desactivar patrones por proyecto.
 - Detectores de estructura que no caben en una regex: tríadas repetidas, párrafos con el mismo arranque y exceso de frases de igual largo.
 - Publicación en PyPI desde CI con cada tag.
-
-## v0.3
-
 - Más variantes: es-CL, es-VE, es-EC y pt-PT.
 - Acción de GitHub que comenta en el PR los tics de los archivos Markdown cambiados.
 - Corpus pequeño de textos humanos para medir falsos positivos en CI.

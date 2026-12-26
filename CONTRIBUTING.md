@@ -36,9 +36,9 @@ Usa la plantilla "Falso positivo" con la frase, la variante y por qué es natura
 
 ## Etiquetas
 
-- `falso positivo`, `patrón nuevo` y `new-variant` dicen de qué trata el issue.
+- `falso positivo`, `patrón nuevo`, `nueva variante`, `error` y `mejora` dicen de qué trata el issue.
 - `es`, `es-PE`, `es-MX`, `es-CO`, `es-AR` y `pt-BR` dicen a qué catálogo afecta.
-- `catalog`, `cli` y `claude-skill` dicen qué parte del código toca.
+- `catálogo`, `cli` y `skill` dicen qué parte del código toca.
 - `good first issue` marca lo que se puede resolver sin conocer el proyecto.
 
 ## GIF de demo

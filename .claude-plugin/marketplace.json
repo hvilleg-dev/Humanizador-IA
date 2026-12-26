@@ -11,14 +11,16 @@
       "name": "humanizador-ia",
       "source": "./claude-plugin",
       "description": "Reescribe textos en español y portugués para quitar los tics de IA con un catálogo abierto / Reescreve textos em espanhol e português para tirar os tiques de IA",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "license": "MIT",
       "keywords": [
-        "humanizador",
+        "humanizador-ia",
+        "humanizador-de-ia",
+        "humanizar-texto",
+        "editor-de-estilo",
         "español",
         "português",
-        "escritura",
-        "estilo"
+        "claude-code"
       ]
     }
   ]

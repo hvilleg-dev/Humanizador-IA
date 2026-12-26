@@ -1,11 +1,11 @@
 Texto para el boletín:
 
-Un buen mensaje ahorra tres correos. Por eso este mes probamos tres reglas sencillas:
+Para comunicarnos mejor no hace falta enviar más correos: hacen falta mensajes más claros. Tres ideas para lograrlo:
 
 - Escribe para una sola persona.
 - Di lo importante en la primera línea.
 - Cierra con una acción concreta.
 
-En marzo, el equipo de ventas las aplicó y las respuestas de clientes llegaron en la mitad de tiempo.
+Con eso los equipos se coordinan mejor y los clientes quedan más contentos. Es de los cambios más baratos que puede hacer tu negocio.
 
-¿Dudas? Escríbeme.
+Si algo no queda claro, escríbeme.

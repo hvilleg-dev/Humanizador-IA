@@ -1,1 +1,5 @@
 blank_issues_enabled: true
+contact_links:
+  - name: "Reportar una vulnerabilidad / Reportar uma vulnerabilidade"
+    url: https://github.com/hvilleg-dev/Humanizador-IA/security/advisories/new
+    about: "Para problemas de seguridad, en privado / Para problemas de segurança, em privado"

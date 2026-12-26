@@ -1,6 +1,6 @@
 name: "Nueva variante / Nova variante"
 description: "Propón una variante nueva (es-CL, es-VE, pt-PT…) / Proponha uma variante nova"
-labels: ["new-variant", "catalog", "help wanted"]
+labels: ["nueva variante", "catálogo", "help wanted"]
 body:
   - type: input
     id: code

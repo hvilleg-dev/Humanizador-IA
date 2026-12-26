@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "humanizador-ia"
-version = "0.1.0"
+version = "0.2.0"
 description = "Humanizador IA: humanizador de IA para español y portugués con linter de estilo, catálogo de patrones y skill de Claude Code / Humanizador de IA para espanhol e português"
 readme = "README.md"
 requires-python = ">=3.11"

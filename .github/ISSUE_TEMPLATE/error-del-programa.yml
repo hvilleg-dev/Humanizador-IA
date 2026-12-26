@@ -1,0 +1,39 @@
+name: "Error del programa / Erro do programa"
+description: "El linter falla o hace algo inesperado / O linter falha ou faz algo inesperado"
+labels: ["error"]
+body:
+  - type: input
+    id: command
+    attributes:
+      label: "Comando / Comando"
+      placeholder: "humanizador-ia check texto.md --lang es-PE"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Qué esperabas / O que você esperava"
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: "Qué pasó / O que aconteceu"
+      description: "Pega la salida, sin datos personales / Cole a saída, sem dados pessoais"
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "Versión / Versão"
+      description: "Salida de / Saída de: humanizador-ia --version"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: "Sistema / Sistema"
+      options: ["Windows", "macOS", "Linux", "otro / outro"]
+    validations:
+      required: true

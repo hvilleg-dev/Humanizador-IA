@@ -3,7 +3,7 @@
 from .catalog import Pattern, available_langs, load_catalog
 from .linter import Finding, Report, lint, score_text
 
-__version__ = "0.1.0"
+__version__ = "0.2.0"
 
 __all__ = [
     "Finding",

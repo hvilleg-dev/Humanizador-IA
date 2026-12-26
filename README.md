@@ -1,8 +1,8 @@
-# Humanizador IA
+# Humanizador IA: humanizador de IA gratis para español y portugués
 
 **Español** · [Português](README.pt.md)
 
-Humanizador IA es un humanizador de IA de código abierto para español y portugués: linter de estilo, catálogo de patrones de escritura de IA y skill de Claude Code para que el texto escrito con IA suene humano. Cubre Perú, México, Colombia, Argentina y Brasil. Su comando es `humanizador-ia`.
+Humanizador IA es un humanizador de texto de IA gratis y de código abierto. Detecta los tics que dejan ChatGPT, Claude, Gemini y otras IA en textos en español y portugués, te dice cómo escribirlo mejor y puntúa el texto antes y después para que suene humano. Tiene variantes para Perú, México, Colombia, Argentina y Brasil, corre 100 % en tu computadora y trae una skill de Claude Code que reescribe el texto. Comando: `humanizador-ia`.
 
 [![CI](https://github.com/hvilleg-dev/Humanizador-IA/actions/workflows/ci.yml/badge.svg)](https://github.com/hvilleg-dev/Humanizador-IA/actions/workflows/ci.yml)
 ![Licencia: MIT](https://img.shields.io/badge/licencia-MIT-green)
@@ -11,9 +11,9 @@ Humanizador IA es un humanizador de IA de código abierto para español y portug
 
 ![Demostración de Humanizador IA: puntaje de un texto antes y después](docs/demo.gif)
 
-`humanizador-ia` detecta los tics que delatan un texto generado por IA ("En el mundo actual…", "Cabe destacar que…", "Sumerjámonos…", "¿El resultado?", rayas con espacios, viñetas con emoji, anglicismos, palabras de España en textos latinoamericanos) y te dice cómo escribirlo mejor. Trae unos 100 patrones por variante, cada uno con ejemplo y alternativa, y un puntaje por cada 1000 palabras para medir el antes y el después.
+Marca aperturas de relleno ("En el mundo actual…"), conectores inflados ("Cabe destacar que…"), metáforas gastadas ("Sumerjámonos…"), preguntas retóricas ("¿El resultado?"), rayas con espacios, viñetas con emoji, anglicismos y palabras de España en textos latinoamericanos. Trae entre 88 y 103 patrones por variante, cada uno con ejemplo y alternativa.
 
-### Instalar (una línea)
+## Instalar (una línea)
 
 ```bash
 uv tool install git+https://github.com/hvilleg-dev/Humanizador-IA
@@ -21,12 +21,12 @@ uv tool install git+https://github.com/hvilleg-dev/Humanizador-IA
 
 Con pipx: `pipx install git+https://github.com/hvilleg-dev/Humanizador-IA`. Sin instalar nada: `uvx --from git+https://github.com/hvilleg-dev/Humanizador-IA humanizador-ia check texto.md`.
 
-### Usar
+## Cómo humanizar un texto en la terminal
 
 ```bash
-humanizador-ia check texto.md                  # detecta solo si es español o portugués
+humanizador-ia check texto.md                  # detecta por sí mismo si es español o portugués
 humanizador-ia check texto.md --lang es-AR     # español de Argentina (voseo)
-humanizador-ia check texto.md --format json    # para scripts y CI
+humanizador-ia check texto.md --format json    # para scripts y CI (siempre una lista)
 humanizador-ia check docs/*.md --max-score 20  # falla en CI si algún archivo pasa de 20
 humanizador-ia compare antes.md despues.md     # puntaje antes y después
 humanizador-ia catalog --lang es-CO            # ver el catálogo
@@ -36,9 +36,10 @@ humanizador-ia langs                           # variantes disponibles
 La salida sale en español o en portugués según el idioma del texto. Ejemplo con [examples/antes.md](examples/antes.md):
 
 ```text
+$ humanizador-ia check examples/antes.md -q
+examples/antes.md:1:2: [fuerte] es-chat-claro: «Claro!»
 examples/antes.md:3:1: [media] es-apertura-mundo-actual: «En el mundo actual»
-examples/antes.md:3:87: [media] es-conector-cabe-destacar: «Cabe destacar que»
-examples/antes.md:5:1: [fuerte] es-apertura-vamos-a-sumergirnos: «Sumerjámonos»
+examples/antes.md:3:37: [media] es-vocab-papel-crucial: «juega un papel crucial»
 ...
 examples/antes.md: 97 palabras, 17 hallazgos, puntaje 175.0 por 1000 palabras (suena a IA) [es]
 
@@ -48,7 +49,7 @@ después:     0.0 por 1000 palabras, 0 hallazgos (suena humano)
 cambio:   -175.0
 ```
 
-### Skill para Claude Code
+## Humanizar textos con Claude Code (skill)
 
 En Claude Code:
 
@@ -59,21 +60,21 @@ En Claude Code:
 
 Luego pide, por ejemplo, "humaniza este texto para Colombia". La skill mide con el linter, reescribe siguiendo el catálogo sin cambiar los hechos y te muestra el puntaje antes y después. Para instalarla a mano, copia `claude-plugin/skills/humanizador-ia` en `~/.claude/skills/`.
 
-### Qué hace y qué no hace
+## Qué hace y qué no hace
 
 | Hace | No hace |
 | --- | --- |
 | Marca muletillas, anglicismos, formato de chatbot, tuteo en textos para Argentina y palabras de España que suenan ajenas en Latinoamérica | No reescribe solo: el linter señala y sugiere; la reescritura la haces tú o la skill |
 | Da un puntaje por cada 1000 palabras para comparar antes y después | No dice si un texto lo escribió una IA: mide estilo, no autoría |
-| Corre 100 % local, sin red y sin telemetría | No sirve para engañar detectores ni para presentar como propio un trabajo que lo prohíbe |
+| El linter corre 100 % local, sin red y sin telemetría | No sirve para engañar detectores ni para presentar como propio un trabajo que lo prohíbe |
 | Ignora bloques de código, código en línea y URLs | No revisa gramática ni ortografía en general (para eso, un corrector) |
 | Explica cada patrón con un ejemplo y una alternativa | No es infalible: hay falsos positivos, y para eso está la plantilla de issue |
 
-### Cómo se calcula el puntaje
+## Cómo se calcula el puntaje
 
 Cada hallazgo pesa según su severidad (1 leve, 2 media, 3 fuerte). El puntaje es la suma de pesos por cada 1000 palabras; los textos de menos de 200 palabras se cuentan como 200 para que un solo hallazgo no dispare el número. Bandas: menos de 8 "suena humano", menos de 20 "algunos tics", menos de 40 "se nota la IA", y desde 40 "suena a IA".
 
-### Variantes
+## Variantes por país
 
 | Código | Patrones | Qué agrega |
 | --- | --- | --- |
@@ -84,16 +85,29 @@ Cada hallazgo pesa según su severidad (1 leve, 2 media, 3 fuerte). El puntaje e
 | `es-AR` | 103 | Tuteo en lugar de voseo (tienes, puedes, tú) y palabras de España (autobús, nevera, fresa…) |
 | `pt-BR` | 95 | Portugués de Brasil, incluido el gerundismo y formas de Portugal |
 
-¿Tu país no está? Abre un issue "Agrega un patrón de tu país" o "Nueva variante", o manda un PR: cada patrón es un bloque de 8 líneas en `src/humanizador_ia/catalogs/`. Ver [CONTRIBUTING.md](CONTRIBUTING.md).
+¿Tu país no está? Abre un issue "Agrega un patrón de tu país" o "Nueva variante", o manda un PR: cada patrón es un bloque de 8 líneas en `src/humanizador_ia/catalogs/`. Ver [Cómo contribuir](CONTRIBUTING.md).
 
-### Privacidad
+## Preguntas frecuentes
 
-Nada sale de tu máquina. El paquete no tiene dependencias de ejecución, no hace llamadas de red y no tiene telemetría.
+**¿Es gratis?** Sí. Es código abierto con licencia MIT.
+
+**¿Sirve para engañar a los detectores de IA o a Turnitin?** No. Mide estilo, no autoría, y no está hecho para eso. Úsalo para que tus textos se lean mejor, no para ocultar cómo se escribieron donde eso está prohibido.
+
+**¿Sube mi texto a internet?** El linter no: corre en tu computadora y no hace llamadas de red. Si usas la skill, el texto lo procesa Claude, como en cualquier conversación con Claude Code.
+
+**¿Funciona con textos de ChatGPT, Gemini o Claude?** Sí. Los patrones vienen de tics comunes a todos esos modelos.
+
+**¿Puedo usarlo en CI?** Sí: `humanizador-ia check docs/*.md --max-score 20` sale con código 1 si algún archivo pasa el límite.
+
+## Privacidad
+
+El linter no tiene dependencias de ejecución, no hace llamadas de red y no tiene telemetría.
 
 ## Proyecto
 
-- [Resumen ejecutivo](docs/resumen-ejecutivo.md) · [Roadmap](docs/roadmap.md) · [Contexto del portafolio](docs/contexto-portafolio.md)
-- [CHANGELOG](CHANGELOG.md) · [Cómo contribuir](CONTRIBUTING.md) · [Seguridad](SECURITY.md)
-- Inspirado en la idea de los humanizadores para otros idiomas; el código y el catálogo de este repo son propios y no copian texto ni código de esos proyectos.
+- [Resumen ejecutivo](docs/resumen-ejecutivo.md) · [Hoja de ruta](docs/roadmap.md) · [Registro de cambios](CHANGELOG.md)
+- [Cómo contribuir](CONTRIBUTING.md) · [Código de conducta](CODE_OF_CONDUCT.md) · [Seguridad](SECURITY.md)
+- Inspirado en la idea de [blader/humanizer](https://github.com/blader/humanizer); el código y el catálogo de este repo son propios y no copian texto ni código de ese proyecto.
+- Proyecto independiente, sin afiliación con Anthropic. Claude y Claude Code son marcas de Anthropic.
 
 Licencia: [MIT](LICENSE).

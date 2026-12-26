@@ -1,6 +1,6 @@
 name: "Agrega un patrón de tu país / Adicione um padrão"
 description: "Un tic de IA que ves en textos de tu país / Um tique de IA que você vê no seu país"
-labels: ["patrón nuevo", "catalog", "good first issue"]
+labels: ["patrón nuevo", "catálogo", "good first issue"]
 body:
   - type: input
     id: country

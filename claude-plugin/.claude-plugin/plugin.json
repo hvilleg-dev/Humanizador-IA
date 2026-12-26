@@ -1,6 +1,6 @@
 {
   "name": "humanizador-ia",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Reescribe textos en español y portugués para quitar los tics de IA con un catálogo abierto / Reescreve textos em espanhol e português para tirar os tiques de IA",
   "author": {
     "name": "hvilleg-dev"
@@ -8,9 +8,12 @@
   "homepage": "https://github.com/hvilleg-dev/Humanizador-IA",
   "license": "MIT",
   "keywords": [
-    "humanizador",
+    "humanizador-ia",
+    "humanizador-de-ia",
+    "humanizar-texto",
+    "editor-de-estilo",
     "español",
     "português",
-    "escritura"
+    "claude-code"
   ]
 }

@@ -14,12 +14,14 @@ Tu trabajo es editar el estilo de un texto para que suene escrito por una person
 2. **Medir antes.** Si el comando `humanizador-ia` (el linter de Humanizador IA) existe (o `uvx`), guarda el texto original en un archivo temporal y corre:
 
    ```bash
-   humanizador-ia check original.md --lang es-PE --format json
+   humanizador-ia check original.md --lang <variante> --format json
    ```
+
+   La salida JSON es una lista con un objeto por archivo; cada objeto trae `findings` con `id`, `line`, `text`, `why` y `better`.
 
    Si no está instalado, puedes usar
    `uvx --from git+https://github.com/hvilleg-dev/Humanizador-IA humanizador-ia check original.md --format json`.
-   Si no hay forma de correrlo, lee el catálogo de la variante en `reference/<variante>.md` (junto a este archivo) y búscalos a mano.
+   Si no hay forma de correrlo, lee el catálogo de la variante en `reference/<variante>.md` (junto a este archivo) y busca esos patrones a mano.
 
 3. **Reescribir.** Para cada hallazgo, aplica la idea de su campo `better`, no su texto literal. Además:
    - Conserva todos los hechos, cifras, nombres, enlaces, citas y el orden de las ideas. No inventes datos para "concretar".
@@ -33,7 +35,7 @@ Tu trabajo es editar el estilo de un texto para que suene escrito por una person
 4. **Medir después.** Guarda tu versión y corre:
 
    ```bash
-   humanizador-ia compare original.md nuevo.md --lang es-PE
+   humanizador-ia compare original.md nuevo.md --lang <variante>
    ```
 
    Si quedan hallazgos que sí son tics, corrígelos y vuelve a medir. Un hallazgo puede ser un falso positivo (por ejemplo "por otro lado" con dos lados reales): déjalo y dilo.
@@ -44,4 +46,4 @@ Tu trabajo es editar el estilo de un texto para que suene escrito por una person
 
 - No cambies el contenido, la postura ni las conclusiones del autor.
 - No prometas que el texto "pasará" un detector de IA; el puntaje mide estilo, no autoría.
-- No envíes el texto a ningún servicio externo: el linter corre local y no tiene telemetría.
+- No envíes el texto a ningún servicio externo más allá de esta conversación: el linter corre local y no tiene telemetría.

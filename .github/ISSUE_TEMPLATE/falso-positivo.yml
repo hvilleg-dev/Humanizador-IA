@@ -1,6 +1,6 @@
 name: "Falso positivo"
 description: "Una frase natural marcada como tic de IA / Uma frase natural marcada como tique de IA"
-labels: ["falso positivo", "catalog", "good first issue"]
+labels: ["falso positivo", "catálogo", "good first issue"]
 body:
   - type: input
     id: pattern
