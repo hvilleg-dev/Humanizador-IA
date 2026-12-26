@@ -1,7 +1,7 @@
-# Catálogo suena-humano: es-CO
+# Catálogo de Humanizador IA: es-PE
 
-101 patrones. Severidad: 1 leve, 2 media, 3 fuerte.
-Archivo generado con `suena-humano catalog --lang es-CO`; no lo edites a mano.
+100 patrones. Severidad: 1 leve, 2 media, 3 fuerte.
+Archivo generado con `suena-humano catalog --lang es-PE`; no lo edites a mano.
 
 ## apertura
 
@@ -283,42 +283,39 @@ Archivo generado con `suena-humano catalog --lang es-CO`; no lo edites a mano.
   - Mejor: Tarde o temprano, todos migraremos a la nube.
 ## variante
 
-- **es-co-vosotros** (3): En Colombia no se usa 'vosotros'; se dice 'ustedes'.
-  - Ejemplo: ¿Vosotros ya tenéis la invitación?
-  - Mejor: ¿Ustedes ya tienen la invitación?
-- **es-co-ordenador** (2): En Colombia se dice 'computador' o 'portátil'.
-  - Ejemplo: Prende el ordenador y abre el correo.
-  - Mejor: Prende el computador y abre el correo.
-- **es-co-movil** (2): En Colombia se dice 'celular'.
-  - Ejemplo: Te mando el código al móvil.
-  - Mejor: Te mando el código al celular.
-- **es-co-coche** (2): En Colombia se dice 'carro'.
-  - Ejemplo: Dejé el coche en el centro comercial.
-  - Mejor: Dejé el carro en el centro comercial.
-- **es-co-aparcar** (2): En Colombia se dice 'parquear' y 'parqueadero'.
-  - Ejemplo: No encontré aparcamiento cerca de la oficina.
-  - Mejor: No encontré parqueadero cerca de la oficina.
-- **es-co-conducir** (1): En Colombia es más natural 'manejar'.
-  - Ejemplo: Me da miedo conducir en la autopista.
-  - Mejor: Me da miedo manejar en la autopista.
-- **es-co-zumo** (2): En Colombia se dice 'jugo'.
-  - Ejemplo: Un zumo de lulo, por favor.
-  - Mejor: Un jugo de lulo, por favor.
-- **es-co-patata** (2): En Colombia se dice 'papa' (y 'papas criollas').
-  - Ejemplo: El ajiaco lleva tres tipos de patata.
-  - Mejor: El ajiaco lleva tres tipos de papa.
-- **es-co-piso** (1): En Colombia se dice 'apartamento' o 'apto'.
-  - Ejemplo: Estamos buscando un piso en Chapinero.
-  - Mejor: Estamos buscando un apartamento en Chapinero.
-- **es-co-billete-avion** (2): En Colombia se dice 'tiquete' o 'pasaje'.
-  - Ejemplo: Ya compré el billete de avión a Cartagena.
-  - Mejor: Ya compré el tiquete a Cartagena.
-- **es-co-camarero** (2): En Colombia se dice 'mesero'.
-  - Ejemplo: Le pedimos la cuenta al camarero.
-  - Mejor: Le pedimos la cuenta al mesero.
-- **es-co-cacahuete** (2): Palabras de España; en Colombia: maní, durazno, habichuelas.
-  - Ejemplo: La ensalada lleva judías verdes.
-  - Mejor: La ensalada lleva habichuelas.
-- **es-co-vale-guay** (2): Interjecciones de España que en Colombia suenan importadas.
-  - Ejemplo: ¡Vale, quedamos a las ocho!
-  - Mejor: ¡Listo, quedamos a las ocho!
+- **es-pe-vosotros** (3): En Perú no se usa 'vosotros'; se dice 'ustedes'.
+  - Ejemplo: ¿Vosotros habéis probado la app?
+  - Mejor: ¿Ustedes ya probaron la app?
+- **es-pe-ordenador** (2): En Perú se dice 'computadora' o 'laptop'.
+  - Ejemplo: Abre el ordenador y entra al correo.
+  - Mejor: Abre la computadora y entra al correo.
+- **es-pe-movil** (2): En Perú se dice 'celular'.
+  - Ejemplo: Descarga la app en tu móvil.
+  - Mejor: Descarga la app en tu celular.
+- **es-pe-coche** (2): En Perú se dice 'carro' o 'auto'.
+  - Ejemplo: Deja el coche en la cochera.
+  - Mejor: Deja el carro en la cochera.
+- **es-pe-conducir** (1): En Perú es más natural 'manejar'.
+  - Ejemplo: No es bueno conducir de noche por la carretera.
+  - Mejor: No es bueno manejar de noche por la carretera.
+- **es-pe-aparcar** (2): En Perú se dice 'estacionar' o 'cuadrar'.
+  - Ejemplo: No hay donde aparcar cerca del mercado.
+  - Mejor: No hay donde estacionar cerca del mercado.
+- **es-pe-zumo** (2): En Perú se dice 'jugo'.
+  - Ejemplo: Un zumo de naranja, por favor.
+  - Mejor: Un jugo de naranja, por favor.
+- **es-pe-patata** (3): En Perú, tierra de la papa, nadie dice 'patata'.
+  - Ejemplo: Pela las patatas y córtalas en cubos.
+  - Mejor: Pela las papas y córtalas en cubos.
+- **es-pe-piso** (1): En Perú se dice 'departamento' para la vivienda.
+  - Ejemplo: Quiero alquilar un piso en Miraflores.
+  - Mejor: Quiero alquilar un departamento en Miraflores.
+- **es-pe-billete-avion** (2): En Perú se dice 'pasaje'.
+  - Ejemplo: Compré el billete de avión a Cusco.
+  - Mejor: Compré el pasaje a Cusco.
+- **es-pe-gafas** (1): En Perú se dice 'lentes'.
+  - Ejemplo: Olvidé mis gafas de sol.
+  - Mejor: Olvidé mis lentes de sol.
+- **es-pe-vale-guay** (2): Interjecciones de España que en Perú suenan importadas.
+  - Ejemplo: ¡Vale, nos vemos mañana!
+  - Mejor: ¡Ya, nos vemos mañana!

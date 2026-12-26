@@ -1,7 +1,7 @@
-# Catálogo suena-humano: es-MX
+# Catálogo de Humanizador IA: es-CO
 
 101 patrones. Severidad: 1 leve, 2 media, 3 fuerte.
-Archivo generado con `suena-humano catalog --lang es-MX`; no lo edites a mano.
+Archivo generado con `suena-humano catalog --lang es-CO`; no lo edites a mano.
 
 ## apertura
 
@@ -283,42 +283,42 @@ Archivo generado con `suena-humano catalog --lang es-MX`; no lo edites a mano.
   - Mejor: Tarde o temprano, todos migraremos a la nube.
 ## variante
 
-- **es-mx-vosotros** (3): En México no se usa 'vosotros'; se dice 'ustedes'.
-  - Ejemplo: ¿Vosotros sabéis dónde queda?
-  - Mejor: ¿Ustedes saben dónde queda?
-- **es-mx-ordenador** (2): En México se dice 'computadora' o 'compu'.
-  - Ejemplo: Reinicia el ordenador.
-  - Mejor: Reinicia la computadora.
-- **es-mx-movil** (2): En México se dice 'celular' o 'cel'.
-  - Ejemplo: Te mando el enlace al móvil.
-  - Mejor: Te mando el enlace al celular.
-- **es-mx-coche** (1): En México es más común 'carro' o 'auto'.
-  - Ejemplo: Lavé el coche el domingo.
-  - Mejor: Lavé el carro el domingo.
-- **es-mx-conducir** (1): En México es más natural 'manejar'.
-  - Ejemplo: Aprendí a conducir a los 18.
-  - Mejor: Aprendí a manejar a los 18.
-- **es-mx-aparcar** (2): En México se dice 'estacionar'.
-  - Ejemplo: El aparcamiento está lleno.
-  - Mejor: El estacionamiento está lleno.
-- **es-mx-zumo** (2): En México se dice 'jugo'.
-  - Ejemplo: Un zumo verde para empezar el día.
-  - Mejor: Un jugo verde para empezar el día.
-- **es-mx-patata** (2): En México se dice 'papa'.
-  - Ejemplo: Unas patatas fritas, por favor.
-  - Mejor: Unas papas a la francesa, por favor.
-- **es-mx-piso** (1): En México se dice 'departamento' o 'depa'.
-  - Ejemplo: Busco un piso en la Roma.
-  - Mejor: Busco un depa en la Roma.
-- **es-mx-alquilar** (1): En México se dice más 'rentar'.
-  - Ejemplo: Vamos a alquilar una casa en la playa.
-  - Mejor: Vamos a rentar una casa en la playa.
-- **es-mx-billete** (2): En México se dice 'boleto'.
-  - Ejemplo: Ya tengo el billete de autobús.
-  - Mejor: Ya tengo el boleto de camión.
-- **es-mx-nevera** (1): En México se dice 'refri' o 'refrigerador'.
-  - Ejemplo: Guarda la leche en la nevera.
-  - Mejor: Guarda la leche en el refri.
-- **es-mx-vale-guay** (2): Interjecciones de España que en México suenan importadas.
-  - Ejemplo: ¡Guay, me encanta!
-  - Mejor: ¡Qué padre, me encanta!
+- **es-co-vosotros** (3): En Colombia no se usa 'vosotros'; se dice 'ustedes'.
+  - Ejemplo: ¿Vosotros ya tenéis la invitación?
+  - Mejor: ¿Ustedes ya tienen la invitación?
+- **es-co-ordenador** (2): En Colombia se dice 'computador' o 'portátil'.
+  - Ejemplo: Prende el ordenador y abre el correo.
+  - Mejor: Prende el computador y abre el correo.
+- **es-co-movil** (2): En Colombia se dice 'celular'.
+  - Ejemplo: Te mando el código al móvil.
+  - Mejor: Te mando el código al celular.
+- **es-co-coche** (2): En Colombia se dice 'carro'.
+  - Ejemplo: Dejé el coche en el centro comercial.
+  - Mejor: Dejé el carro en el centro comercial.
+- **es-co-aparcar** (2): En Colombia se dice 'parquear' y 'parqueadero'.
+  - Ejemplo: No encontré aparcamiento cerca de la oficina.
+  - Mejor: No encontré parqueadero cerca de la oficina.
+- **es-co-conducir** (1): En Colombia es más natural 'manejar'.
+  - Ejemplo: Me da miedo conducir en la autopista.
+  - Mejor: Me da miedo manejar en la autopista.
+- **es-co-zumo** (2): En Colombia se dice 'jugo'.
+  - Ejemplo: Un zumo de lulo, por favor.
+  - Mejor: Un jugo de lulo, por favor.
+- **es-co-patata** (2): En Colombia se dice 'papa' (y 'papas criollas').
+  - Ejemplo: El ajiaco lleva tres tipos de patata.
+  - Mejor: El ajiaco lleva tres tipos de papa.
+- **es-co-piso** (1): En Colombia se dice 'apartamento' o 'apto'.
+  - Ejemplo: Estamos buscando un piso en Chapinero.
+  - Mejor: Estamos buscando un apartamento en Chapinero.
+- **es-co-billete-avion** (2): En Colombia se dice 'tiquete' o 'pasaje'.
+  - Ejemplo: Ya compré el billete de avión a Cartagena.
+  - Mejor: Ya compré el tiquete a Cartagena.
+- **es-co-camarero** (2): En Colombia se dice 'mesero'.
+  - Ejemplo: Le pedimos la cuenta al camarero.
+  - Mejor: Le pedimos la cuenta al mesero.
+- **es-co-cacahuete** (2): Palabras de España; en Colombia: maní, durazno, habichuelas.
+  - Ejemplo: La ensalada lleva judías verdes.
+  - Mejor: La ensalada lleva habichuelas.
+- **es-co-vale-guay** (2): Interjecciones de España que en Colombia suenan importadas.
+  - Ejemplo: ¡Vale, quedamos a las ocho!
+  - Mejor: ¡Listo, quedamos a las ocho!

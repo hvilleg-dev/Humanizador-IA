@@ -44,7 +44,7 @@ Com um texto em português, a saída sai em português:
 
 ```text
 /plugin marketplace add hvilleg-dev/Humanizador-IA
-/plugin install suena-humano@humanizador-ia
+/plugin install humanizador-ia@humanizador-ia
 ```
 
 Depois peça, por exemplo, "deixa este texto mais natural". A skill mede o texto, reescreve com o catálogo sem mudar os fatos e mostra a pontuação antes e depois.

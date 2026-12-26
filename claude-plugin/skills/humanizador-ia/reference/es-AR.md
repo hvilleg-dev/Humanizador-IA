@@ -1,7 +1,7 @@
-# Catálogo suena-humano: es
+# Catálogo de Humanizador IA: es-AR
 
-88 patrones. Severidad: 1 leve, 2 media, 3 fuerte.
-Archivo generado con `suena-humano catalog --lang es`; no lo edites a mano.
+103 patrones. Severidad: 1 leve, 2 media, 3 fuerte.
+Archivo generado con `suena-humano catalog --lang es-AR`; no lo edites a mano.
 
 ## apertura
 
@@ -281,3 +281,50 @@ Archivo generado con `suena-humano catalog --lang es`; no lo edites a mano.
 - **es-calco-eventualmente** (1): En español 'eventualmente' es 'quizá, ocasionalmente', no 'al final'.
   - Ejemplo: Eventualmente, todos migraremos a la nube.
   - Mejor: Tarde o temprano, todos migraremos a la nube.
+## variante
+
+- **es-ar-tuteo** (2): En Argentina se usa el voseo: tenés, podés, querés, sabés, sos.
+  - Ejemplo: Si tienes dudas, escribinos.
+  - Mejor: Si tenés dudas, escribinos.
+- **es-ar-tu-pronombre** (1): En Argentina el pronombre es 'vos'.
+  - Ejemplo: ¿Y tú qué opinás?
+  - Mejor: ¿Y vos qué opinás?
+- **es-ar-vosotros** (3): En Argentina no se usa 'vosotros'; se dice 'ustedes'.
+  - Ejemplo: ¿Vosotros sabéis a qué hora abre?
+  - Mejor: ¿Ustedes saben a qué hora abre?
+- **es-ar-ordenador** (2): En Argentina se dice 'computadora', 'compu' o 'notebook'.
+  - Ejemplo: Reiniciá el ordenador.
+  - Mejor: Reiniciá la compu.
+- **es-ar-movil** (2): En Argentina se dice 'celular' o 'cel'.
+  - Ejemplo: Te paso el link al móvil.
+  - Mejor: Te paso el link al celular.
+- **es-ar-coche** (2): En Argentina se dice 'auto'.
+  - Ejemplo: Vamos en coche hasta Mar del Plata.
+  - Mejor: Vamos en auto hasta Mar del Plata.
+- **es-ar-conducir** (1): En Argentina es más natural 'manejar'.
+  - Ejemplo: Aprendí a conducir con mi viejo.
+  - Mejor: Aprendí a manejar con mi viejo.
+- **es-ar-aparcar** (2): En Argentina se dice 'estacionar' y 'estacionamiento'.
+  - Ejemplo: No hay donde aparcar en Palermo.
+  - Mejor: No hay donde estacionar en Palermo.
+- **es-ar-zumo** (2): En Argentina se dice 'jugo'.
+  - Ejemplo: Un zumo de naranja exprimido.
+  - Mejor: Un jugo de naranja exprimido.
+- **es-ar-patata** (2): En Argentina se dice 'papa'.
+  - Ejemplo: Milanesa con patatas fritas.
+  - Mejor: Milanesa con papas fritas.
+- **es-ar-piso** (1): En Argentina se dice 'departamento' o 'depto'.
+  - Ejemplo: Busco un piso de dos ambientes.
+  - Mejor: Busco un depto de dos ambientes.
+- **es-ar-autobus** (2): En Argentina se dice 'colectivo' y 'pasaje'.
+  - Ejemplo: Tomé el autobús en Corrientes.
+  - Mejor: Tomé el colectivo en Corrientes.
+- **es-ar-nevera-gafas** (2): En Argentina se dice 'heladera', 'anteojos' y 'mozo'.
+  - Ejemplo: Dejé el agua en la nevera.
+  - Mejor: Dejé el agua en la heladera.
+- **es-ar-cacahuete** (2): Palabras de España; en Argentina: maní, durazno, chauchas, frutillas.
+  - Ejemplo: Un licuado de fresa.
+  - Mejor: Un licuado de frutilla.
+- **es-ar-vale-guay** (2): Interjecciones de España que en Argentina suenan importadas.
+  - Ejemplo: ¡Vale, nos vemos el sábado!
+  - Mejor: ¡Dale, nos vemos el sábado!

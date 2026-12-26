@@ -54,10 +54,10 @@ En Claude Code:
 
 ```text
 /plugin marketplace add hvilleg-dev/Humanizador-IA
-/plugin install suena-humano@humanizador-ia
+/plugin install humanizador-ia@humanizador-ia
 ```
 
-Luego pide, por ejemplo, "humaniza este texto para Colombia". La skill mide con el linter, reescribe siguiendo el catálogo sin cambiar los hechos y te muestra el puntaje antes y después. Para instalarla a mano, copia `claude-plugin/skills/suena-humano` en `~/.claude/skills/`.
+Luego pide, por ejemplo, "humaniza este texto para Colombia". La skill mide con el linter, reescribe siguiendo el catálogo sin cambiar los hechos y te muestra el puntaje antes y después. Para instalarla a mano, copia `claude-plugin/skills/humanizador-ia` en `~/.claude/skills/`.
 
 ### Qué hace y qué no hace
 

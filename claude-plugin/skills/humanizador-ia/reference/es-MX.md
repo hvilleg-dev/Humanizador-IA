@@ -1,7 +1,7 @@
-# Catálogo suena-humano: es-AR
+# Catálogo de Humanizador IA: es-MX
 
-103 patrones. Severidad: 1 leve, 2 media, 3 fuerte.
-Archivo generado con `suena-humano catalog --lang es-AR`; no lo edites a mano.
+101 patrones. Severidad: 1 leve, 2 media, 3 fuerte.
+Archivo generado con `suena-humano catalog --lang es-MX`; no lo edites a mano.
 
 ## apertura
 
@@ -283,48 +283,42 @@ Archivo generado con `suena-humano catalog --lang es-AR`; no lo edites a mano.
   - Mejor: Tarde o temprano, todos migraremos a la nube.
 ## variante
 
-- **es-ar-tuteo** (2): En Argentina se usa el voseo: tenés, podés, querés, sabés, sos.
-  - Ejemplo: Si tienes dudas, escribinos.
-  - Mejor: Si tenés dudas, escribinos.
-- **es-ar-tu-pronombre** (1): En Argentina el pronombre es 'vos'.
-  - Ejemplo: ¿Y tú qué opinás?
-  - Mejor: ¿Y vos qué opinás?
-- **es-ar-vosotros** (3): En Argentina no se usa 'vosotros'; se dice 'ustedes'.
-  - Ejemplo: ¿Vosotros sabéis a qué hora abre?
-  - Mejor: ¿Ustedes saben a qué hora abre?
-- **es-ar-ordenador** (2): En Argentina se dice 'computadora', 'compu' o 'notebook'.
-  - Ejemplo: Reiniciá el ordenador.
-  - Mejor: Reiniciá la compu.
-- **es-ar-movil** (2): En Argentina se dice 'celular' o 'cel'.
-  - Ejemplo: Te paso el link al móvil.
-  - Mejor: Te paso el link al celular.
-- **es-ar-coche** (2): En Argentina se dice 'auto'.
-  - Ejemplo: Vamos en coche hasta Mar del Plata.
-  - Mejor: Vamos en auto hasta Mar del Plata.
-- **es-ar-conducir** (1): En Argentina es más natural 'manejar'.
-  - Ejemplo: Aprendí a conducir con mi viejo.
-  - Mejor: Aprendí a manejar con mi viejo.
-- **es-ar-aparcar** (2): En Argentina se dice 'estacionar' y 'estacionamiento'.
-  - Ejemplo: No hay donde aparcar en Palermo.
-  - Mejor: No hay donde estacionar en Palermo.
-- **es-ar-zumo** (2): En Argentina se dice 'jugo'.
-  - Ejemplo: Un zumo de naranja exprimido.
-  - Mejor: Un jugo de naranja exprimido.
-- **es-ar-patata** (2): En Argentina se dice 'papa'.
-  - Ejemplo: Milanesa con patatas fritas.
-  - Mejor: Milanesa con papas fritas.
-- **es-ar-piso** (1): En Argentina se dice 'departamento' o 'depto'.
-  - Ejemplo: Busco un piso de dos ambientes.
-  - Mejor: Busco un depto de dos ambientes.
-- **es-ar-autobus** (2): En Argentina se dice 'colectivo' y 'pasaje'.
-  - Ejemplo: Tomé el autobús en Corrientes.
-  - Mejor: Tomé el colectivo en Corrientes.
-- **es-ar-nevera-gafas** (2): En Argentina se dice 'heladera', 'anteojos' y 'mozo'.
-  - Ejemplo: Dejé el agua en la nevera.
-  - Mejor: Dejé el agua en la heladera.
-- **es-ar-cacahuete** (2): Palabras de España; en Argentina: maní, durazno, chauchas, frutillas.
-  - Ejemplo: Un licuado de fresa.
-  - Mejor: Un licuado de frutilla.
-- **es-ar-vale-guay** (2): Interjecciones de España que en Argentina suenan importadas.
-  - Ejemplo: ¡Vale, nos vemos el sábado!
-  - Mejor: ¡Dale, nos vemos el sábado!
+- **es-mx-vosotros** (3): En México no se usa 'vosotros'; se dice 'ustedes'.
+  - Ejemplo: ¿Vosotros sabéis dónde queda?
+  - Mejor: ¿Ustedes saben dónde queda?
+- **es-mx-ordenador** (2): En México se dice 'computadora' o 'compu'.
+  - Ejemplo: Reinicia el ordenador.
+  - Mejor: Reinicia la computadora.
+- **es-mx-movil** (2): En México se dice 'celular' o 'cel'.
+  - Ejemplo: Te mando el enlace al móvil.
+  - Mejor: Te mando el enlace al celular.
+- **es-mx-coche** (1): En México es más común 'carro' o 'auto'.
+  - Ejemplo: Lavé el coche el domingo.
+  - Mejor: Lavé el carro el domingo.
+- **es-mx-conducir** (1): En México es más natural 'manejar'.
+  - Ejemplo: Aprendí a conducir a los 18.
+  - Mejor: Aprendí a manejar a los 18.
+- **es-mx-aparcar** (2): En México se dice 'estacionar'.
+  - Ejemplo: El aparcamiento está lleno.
+  - Mejor: El estacionamiento está lleno.
+- **es-mx-zumo** (2): En México se dice 'jugo'.
+  - Ejemplo: Un zumo verde para empezar el día.
+  - Mejor: Un jugo verde para empezar el día.
+- **es-mx-patata** (2): En México se dice 'papa'.
+  - Ejemplo: Unas patatas fritas, por favor.
+  - Mejor: Unas papas a la francesa, por favor.
+- **es-mx-piso** (1): En México se dice 'departamento' o 'depa'.
+  - Ejemplo: Busco un piso en la Roma.
+  - Mejor: Busco un depa en la Roma.
+- **es-mx-alquilar** (1): En México se dice más 'rentar'.
+  - Ejemplo: Vamos a alquilar una casa en la playa.
+  - Mejor: Vamos a rentar una casa en la playa.
+- **es-mx-billete** (2): En México se dice 'boleto'.
+  - Ejemplo: Ya tengo el billete de autobús.
+  - Mejor: Ya tengo el boleto de camión.
+- **es-mx-nevera** (1): En México se dice 'refri' o 'refrigerador'.
+  - Ejemplo: Guarda la leche en la nevera.
+  - Mejor: Guarda la leche en el refri.
+- **es-mx-vale-guay** (2): Interjecciones de España que en México suenan importadas.
+  - Ejemplo: ¡Guay, me encanta!
+  - Mejor: ¡Qué padre, me encanta!

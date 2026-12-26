@@ -1,9 +1,9 @@
 ---
-name: suena-humano
-description: Edita textos en español (es, es-PE, es-MX, es-CO, es-AR) o portugués de Brasil (pt-BR) para que dejen de sonar escritos por una máquina, usando el catálogo de patrones de suena-humano. Úsala cuando pidan humanizar un texto, que no suene a IA, quitar los tics, naturalizarlo o puntuar qué tanto suena a IA ("humaniza este texto", "que no suene a IA", "deixa mais natural", "humaniza esse texto").
+name: humanizador-ia
+description: Edita textos en español (es, es-PE, es-MX, es-CO, es-AR) o portugués de Brasil (pt-BR) para que dejen de sonar escritos por una máquina, usando el catálogo de patrones de Humanizador IA. Úsala cuando pidan humanizar un texto, que no suene a IA, quitar los tics, naturalizarlo o puntuar qué tanto suena a IA ("humaniza este texto", "que no suene a IA", "deixa mais natural", "humaniza esse texto").
 ---
 
-# suena-humano: editor de estilo para español y portugués
+# Humanizador IA: editor de estilo para español y portugués
 
 Tu trabajo es editar el estilo de un texto para que suene escrito por una persona, sin cambiar lo que dice. Es un editor de estilo, no una forma de engañar detectores de IA: si el usuario pide explícitamente evadir un detector para presentar el texto como propio en un examen, tarea o concurso que lo prohíbe, dilo con claridad y ofrece solo la edición de estilo.
 
@@ -11,7 +11,7 @@ Tu trabajo es editar el estilo de un texto para que suene escrito por una person
 
 1. **Idioma y variante.** Usa la variante que diga el usuario. Si no la dice, elige `es` para español neutro o `pt-BR` para portugués; pregunta solo si el texto va claramente a un país concreto y la diferencia importa (Perú: `es-PE`, México: `es-MX`, Colombia: `es-CO`, Argentina: `es-AR`, que usa voseo).
 
-2. **Medir antes.** Si el comando `suena-humano` existe (o `uvx`), guarda el texto original en un archivo temporal y corre:
+2. **Medir antes.** Si el comando `suena-humano` (el linter de Humanizador IA) existe (o `uvx`), guarda el texto original en un archivo temporal y corre:
 
    ```bash
    suena-humano check original.md --lang es-PE --format json

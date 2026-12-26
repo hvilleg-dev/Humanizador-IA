@@ -47,7 +47,7 @@ def test_missing_file(capsys):
 def test_skill_references_are_in_sync():
     from pathlib import Path
 
-    ref = Path(__file__).parent.parent / "claude-plugin" / "skills" / "suena-humano" / "reference"
+    ref = Path(__file__).parent.parent / "claude-plugin" / "skills" / "humanizador-ia" / "reference"
     from suena_humano import available_langs
 
     for lang in available_langs():

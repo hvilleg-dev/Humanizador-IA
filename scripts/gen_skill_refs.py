@@ -5,7 +5,7 @@ from pathlib import Path
 from suena_humano import available_langs
 from suena_humano.cli import catalog_markdown
 
-OUT = Path(__file__).resolve().parent.parent / "claude-plugin" / "skills" / "suena-humano" / "reference"
+OUT = Path(__file__).resolve().parent.parent / "claude-plugin" / "skills" / "humanizador-ia" / "reference"
 
 for lang in available_langs():
     OUT.mkdir(parents=True, exist_ok=True)

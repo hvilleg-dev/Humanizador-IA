@@ -8,7 +8,7 @@
   },
   "plugins": [
     {
-      "name": "suena-humano",
+      "name": "humanizador-ia",
       "source": "./claude-plugin",
       "description": "Reescribe textos en español y portugués para quitar los tics de IA con un catálogo abierto / Reescreve textos em espanhol e português para tirar os tiques de IA",
       "version": "0.1.0",

@@ -145,7 +145,7 @@ def catalog_markdown(lang: str) -> str:
     """Catálogo en Markdown; lo usa la skill de Claude Code como referencia."""
     patterns = load_catalog(lang)
     lines = [
-        f"# Catálogo suena-humano: {lang}",
+        f"# Catálogo de Humanizador IA: {lang}",
         "",
         f"{len(patterns)} patrones. Severidad: 1 leve, 2 media, 3 fuerte.",
         "Archivo generado con `suena-humano catalog --lang " + lang + "`; no lo edites a mano.",

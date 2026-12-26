@@ -1,7 +1,7 @@
-# Catálogo suena-humano: es-PE
+# Catálogo de Humanizador IA: es
 
-100 patrones. Severidad: 1 leve, 2 media, 3 fuerte.
-Archivo generado con `suena-humano catalog --lang es-PE`; no lo edites a mano.
+88 patrones. Severidad: 1 leve, 2 media, 3 fuerte.
+Archivo generado con `suena-humano catalog --lang es`; no lo edites a mano.
 
 ## apertura
 
@@ -281,41 +281,3 @@ Archivo generado con `suena-humano catalog --lang es-PE`; no lo edites a mano.
 - **es-calco-eventualmente** (1): En español 'eventualmente' es 'quizá, ocasionalmente', no 'al final'.
   - Ejemplo: Eventualmente, todos migraremos a la nube.
   - Mejor: Tarde o temprano, todos migraremos a la nube.
-## variante
-
-- **es-pe-vosotros** (3): En Perú no se usa 'vosotros'; se dice 'ustedes'.
-  - Ejemplo: ¿Vosotros habéis probado la app?
-  - Mejor: ¿Ustedes ya probaron la app?
-- **es-pe-ordenador** (2): En Perú se dice 'computadora' o 'laptop'.
-  - Ejemplo: Abre el ordenador y entra al correo.
-  - Mejor: Abre la computadora y entra al correo.
-- **es-pe-movil** (2): En Perú se dice 'celular'.
-  - Ejemplo: Descarga la app en tu móvil.
-  - Mejor: Descarga la app en tu celular.
-- **es-pe-coche** (2): En Perú se dice 'carro' o 'auto'.
-  - Ejemplo: Deja el coche en la cochera.
-  - Mejor: Deja el carro en la cochera.
-- **es-pe-conducir** (1): En Perú es más natural 'manejar'.
-  - Ejemplo: No es bueno conducir de noche por la carretera.
-  - Mejor: No es bueno manejar de noche por la carretera.
-- **es-pe-aparcar** (2): En Perú se dice 'estacionar' o 'cuadrar'.
-  - Ejemplo: No hay donde aparcar cerca del mercado.
-  - Mejor: No hay donde estacionar cerca del mercado.
-- **es-pe-zumo** (2): En Perú se dice 'jugo'.
-  - Ejemplo: Un zumo de naranja, por favor.
-  - Mejor: Un jugo de naranja, por favor.
-- **es-pe-patata** (3): En Perú, tierra de la papa, nadie dice 'patata'.
-  - Ejemplo: Pela las patatas y córtalas en cubos.
-  - Mejor: Pela las papas y córtalas en cubos.
-- **es-pe-piso** (1): En Perú se dice 'departamento' para la vivienda.
-  - Ejemplo: Quiero alquilar un piso en Miraflores.
-  - Mejor: Quiero alquilar un departamento en Miraflores.
-- **es-pe-billete-avion** (2): En Perú se dice 'pasaje'.
-  - Ejemplo: Compré el billete de avión a Cusco.
-  - Mejor: Compré el pasaje a Cusco.
-- **es-pe-gafas** (1): En Perú se dice 'lentes'.
-  - Ejemplo: Olvidé mis gafas de sol.
-  - Mejor: Olvidé mis lentes de sol.
-- **es-pe-vale-guay** (2): Interjecciones de España que en Perú suenan importadas.
-  - Ejemplo: ¡Vale, nos vemos mañana!
-  - Mejor: ¡Ya, nos vemos mañana!
