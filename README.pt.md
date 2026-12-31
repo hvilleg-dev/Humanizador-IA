@@ -13,11 +13,30 @@ Humanizador IA é um humanizador de texto de IA grátis e de código aberto. Enc
 
 Marca aberturas de enchimento ("No mundo atual…"), conectivos inflados ("Vale destacar que…"), metáforas gastas ("Vamos mergulhar…"), perguntas retóricas ("O resultado?"), travessões dramáticos, marcadores com emoji, anglicismos, gerundismo e formas de Portugal em textos brasileiros. São de 88 a 103 padrões por variante, cada um com exemplo e alternativa.
 
-## Instalar (uma linha)
+![Como o Humanizador IA funciona: seu texto, detecção do idioma, busca dos tiques, ocorrências com pontuação e reescrita](docs/diagrama.pt.svg)
 
-```bash
-uv tool install git+https://github.com/hvilleg-dev/Humanizador-IA
-```
+## Comece em um minuto
+
+1. Instale o [uv](https://docs.astral.sh/uv/getting-started/installation/), o instalador de Python que o projeto usa. Só precisa fazer uma vez.
+   - Windows (PowerShell): `powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"`
+   - macOS e Linux: `curl -LsSf https://astral.sh/uv/install.sh | sh`
+2. Instale o Humanizador IA:
+
+   ```bash
+   uv tool install git+https://github.com/hvilleg-dev/Humanizador-IA
+   ```
+
+3. Salve seu texto em um arquivo, por exemplo `texto.md`, e revise:
+
+   ```bash
+   humanizador-ia check texto.md
+   ```
+
+4. Corrija o que ele marca, à mão ou com a [skill do Claude Code](#humanizar-textos-com-o-claude-code-skill), e meça a mudança:
+
+   ```bash
+   humanizador-ia compare texto.md texto-novo.md
+   ```
 
 Com pipx: `pipx install git+https://github.com/hvilleg-dev/Humanizador-IA`. Sem instalar: `uvx --from git+https://github.com/hvilleg-dev/Humanizador-IA humanizador-ia check texto.md`.
 
@@ -48,6 +67,16 @@ antes:    175.0 por 1000 palavras, 17 ocorrências (soa como IA)
 depois:     0.0 por 1000 palavras, 0 ocorrências (soa humano)
 mudança: -175.0
 ```
+
+## Como fica
+
+Cada ocorrência mostra qual é a frase, por que soa como IA e como dizer melhor:
+
+![Saída do humanizador-ia check: cada tique com a linha, a severidade, a explicação e a alternativa](docs/captura-hallazgos.pt.png)
+
+O mesmo texto antes e depois da reescrita, com o que o linter marca destacado:
+
+![Texto de exemplo antes (pontuação 175, soa como IA) e depois (pontuação 0, soa humano)](docs/captura-antes-despues.pt.png)
 
 ## Humanizar textos com o Claude Code (skill)
 

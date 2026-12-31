@@ -51,7 +51,7 @@ dev = ["pytest>=8", "ruff>=0.6", "mypy>=1.10"]
 packages = ["src/humanizador_ia"]
 
 [tool.hatch.build.targets.sdist]
-exclude = ["/docs/*.gif", "/docs/*.png", "/.github"]
+exclude = ["/docs/*.gif", "/docs/*.png", "/docs/*.svg", "/.github"]
 
 [tool.mypy]
 strict = true
