@@ -4,6 +4,11 @@ Todos los cambios notables. Formato basado en [Keep a Changelog](https://keepach
 
 ## [Sin publicar]
 
+### Agregado
+
+- Diagrama de cómo funciona y capturas reales de la salida (hallazgos explicados y texto antes y después) en el README en español y en portugués, generados con `scripts/make_readme_images.py`.
+- Sección «Empieza en un minuto» / «Comece em um minuto» con la instalación paso a paso en Windows, macOS y Linux.
+
 ## [0.2.0] - 2026-12-26
 
 ### Cambiado (incompatible)

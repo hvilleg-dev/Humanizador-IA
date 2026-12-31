@@ -13,11 +13,30 @@ Humanizador IA es un humanizador de texto de IA gratis y de código abierto. Det
 
 Marca aperturas de relleno ("En el mundo actual…"), conectores inflados ("Cabe destacar que…"), metáforas gastadas ("Sumerjámonos…"), preguntas retóricas ("¿El resultado?"), rayas con espacios, viñetas con emoji, anglicismos y palabras de España en textos latinoamericanos. Trae entre 88 y 103 patrones por variante, cada uno con ejemplo y alternativa.
 
-## Instalar (una línea)
+![Cómo funciona Humanizador IA: tu texto, detección del idioma, búsqueda de tics, hallazgos con puntaje y reescritura](docs/diagrama.svg)
 
-```bash
-uv tool install git+https://github.com/hvilleg-dev/Humanizador-IA
-```
+## Empieza en un minuto
+
+1. Instala [uv](https://docs.astral.sh/uv/getting-started/installation/), el instalador de Python que usa el proyecto. Solo se hace una vez.
+   - Windows (PowerShell): `powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"`
+   - macOS y Linux: `curl -LsSf https://astral.sh/uv/install.sh | sh`
+2. Instala Humanizador IA:
+
+   ```bash
+   uv tool install git+https://github.com/hvilleg-dev/Humanizador-IA
+   ```
+
+3. Guarda tu texto en un archivo, por ejemplo `texto.md`, y revísalo:
+
+   ```bash
+   humanizador-ia check texto.md
+   ```
+
+4. Corrige lo que marca, a mano o con la [skill de Claude Code](#humanizar-textos-con-claude-code-skill), y mide el cambio:
+
+   ```bash
+   humanizador-ia compare texto.md texto-nuevo.md
+   ```
 
 Con pipx: `pipx install git+https://github.com/hvilleg-dev/Humanizador-IA`. Sin instalar nada: `uvx --from git+https://github.com/hvilleg-dev/Humanizador-IA humanizador-ia check texto.md`.
 
@@ -48,6 +67,16 @@ antes:     175.0 por 1000 palabras, 17 hallazgos (suena a IA)
 después:     0.0 por 1000 palabras, 0 hallazgos (suena humano)
 cambio:   -175.0
 ```
+
+## Así se ve
+
+Cada hallazgo dice qué frase es, por qué suena a IA y cómo decirlo mejor:
+
+![Salida de humanizador-ia check: cada tic con su línea, severidad, explicación y alternativa](docs/captura-hallazgos.png)
+
+El mismo texto antes y después de reescribirlo, con lo que marca el linter resaltado:
+
+![Texto de ejemplo antes (puntaje 175, suena a IA) y después (puntaje 0, suena humano)](docs/captura-antes-despues.png)
 
 ## Humanizar textos con Claude Code (skill)
 

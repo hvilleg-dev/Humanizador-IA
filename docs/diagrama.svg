@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<title>Cómo funciona Humanizador IA</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect x="1" y="1" width="1278" height="398" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="640" y="52" text-anchor="middle" font-size="26" font-weight="700" fill="#0f172a">Cómo funciona Humanizador IA</text>
+<rect x="40" y="92" width="208" height="150" rx="12" fill="#ffffff" stroke="#64748b" stroke-width="2"/>
+<rect x="40" y="92" width="208" height="8" rx="4" fill="#64748b"/>
+<circle cx="144" cy="130" r="16" fill="#64748b"/>
+<text x="144" y="136" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">1</text>
+<text x="144" y="176" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">Tu texto</text>
+<text x="144" y="202" text-anchor="middle" font-size="14" fill="#475569">De ChatGPT, Gemini,</text>
+<text x="144" y="222" text-anchor="middle" font-size="14" fill="#475569">Claude u otra IA</text>
+<line x1="252" y1="167" x2="284" y2="167" stroke="#475569" stroke-width="2.5" marker-end="url(#f)"/>
+<rect x="288" y="92" width="208" height="150" rx="12" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<rect x="288" y="92" width="208" height="8" rx="4" fill="#2563eb"/>
+<circle cx="392" cy="130" r="16" fill="#2563eb"/>
+<text x="392" y="136" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">2</text>
+<text x="392" y="176" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">Detecta el idioma</text>
+<text x="392" y="202" text-anchor="middle" font-size="14" fill="#475569">es, es-PE, es-MX,</text>
+<text x="392" y="222" text-anchor="middle" font-size="14" fill="#475569">es-CO, es-AR, pt-BR</text>
+<line x1="500" y1="167" x2="532" y2="167" stroke="#475569" stroke-width="2.5" marker-end="url(#f)"/>
+<rect x="536" y="92" width="208" height="150" rx="12" fill="#ffffff" stroke="#d97706" stroke-width="2"/>
+<rect x="536" y="92" width="208" height="8" rx="4" fill="#d97706"/>
+<circle cx="640" cy="130" r="16" fill="#d97706"/>
+<text x="640" y="136" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">3</text>
+<text x="640" y="176" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">Busca los tics</text>
+<text x="640" y="202" text-anchor="middle" font-size="14" fill="#475569">88 a 103 patrones</text>
+<text x="640" y="222" text-anchor="middle" font-size="14" fill="#475569">por variante</text>
+<line x1="748" y1="167" x2="780" y2="167" stroke="#475569" stroke-width="2.5" marker-end="url(#f)"/>
+<rect x="784" y="92" width="208" height="150" rx="12" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+<rect x="784" y="92" width="208" height="8" rx="4" fill="#dc2626"/>
+<circle cx="888" cy="130" r="16" fill="#dc2626"/>
+<text x="888" y="136" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">4</text>
+<text x="888" y="176" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">Hallazgos y puntaje</text>
+<text x="888" y="202" text-anchor="middle" font-size="14" fill="#475569">por qué suena a IA</text>
+<text x="888" y="222" text-anchor="middle" font-size="14" fill="#475569">y cómo decirlo mejor</text>
+<line x1="996" y1="167" x2="1028" y2="167" stroke="#475569" stroke-width="2.5" marker-end="url(#f)"/>
+<rect x="1032" y="92" width="208" height="150" rx="12" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
+<rect x="1032" y="92" width="208" height="8" rx="4" fill="#16a34a"/>
+<circle cx="1136" cy="130" r="16" fill="#16a34a"/>
+<text x="1136" y="136" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">5</text>
+<text x="1136" y="176" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">Reescribes</text>
+<text x="1136" y="202" text-anchor="middle" font-size="14" fill="#475569">a mano o con la skill</text>
+<text x="1136" y="222" text-anchor="middle" font-size="14" fill="#475569">de Claude Code</text>
+<path d="M1136,246 V286 H640 V250" fill="none" stroke="#16a34a" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#f)"/>
+<text x="888" y="310" text-anchor="middle" font-size="15" fill="#166534">Mides otra vez con compare hasta que suene humano</text>
+<text x="640" y="378" text-anchor="middle" font-size="14" fill="#64748b">El linter corre 100 % en tu computadora: sin red y sin telemetría.</text>
+</svg>

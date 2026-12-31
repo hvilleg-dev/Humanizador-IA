@@ -43,7 +43,7 @@ Use o modelo de issue "Falso positivo" com a frase, a variante e por que ela é 
 
 ## GIF de demonstração
 
-Se você mudar a saída do linter ou os exemplos, gere de novo `docs/demo.gif` e `docs/demo.pt.gif` com `uv run --with pillow python scripts/make_demo_gif.py`.
+Se você mudar a saída do linter ou os exemplos, gere de novo `docs/demo.gif` e `docs/demo.pt.gif` com `uv run --with pillow python scripts/make_demo_gif.py`, e o diagrama e as capturas do README com `uv run --with pillow python scripts/make_readme_images.py`.
 
 ## Código
 
